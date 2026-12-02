@@ -61,7 +61,7 @@
   city: Detroit
   country: USA
   timezone: America/Detroit
-  aliases: []
+  aliases: ["Detroit Street Circuit"]
 
 - id: fuji
   name: Fuji Speedway
@@ -159,7 +159,7 @@
   city: Long Beach
   country: USA
   timezone: America/Los_Angeles
-  aliases: []
+  aliases: ["Long Beach Street Circuit"]
 
 - id: lusail
   name: Lusail International Circuit
@@ -224,6 +224,13 @@
   timezone: Europe/Rome
   aliases: [italian, Monza]
 
+- id: mosport
+  name: Canadian Tire Motorsport Park
+  city: Bowmanville
+  country: Canada
+  timezone: America/Toronto
+  aliases: []
+
 - id: mount_panorama
   name: Mount Panorama Circuit
   city: Bathurst
@@ -273,6 +280,20 @@
   timezone: America/Chicago
   aliases: []
 
+- id: road_atlanta
+  name: Michelin Raceway Road Atlanta
+  city: Braselton
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
+- id: sebring
+  name: Sebring International Raceway
+  city: Sebring
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: sepang
   name: Sepang International Circuit
   city: Sepang
@@ -314,6 +335,20 @@
   country: Japan
   timezone: Asia/Tokyo
   aliases: [japanese]
+
+- id: vir
+  name: Virginia International Raceway
+  city: Alton
+  country: USA
+  timezone: America/New_York
+  aliases: ["VIRginia International Raceway"]
+
+- id: watkins_glen
+  name: Watkins Glen International
+  city: Watkins Glen
+  country: USA
+  timezone: America/New_York
+  aliases: []
 
 - id: yas_marina
   name: Yas Marina Circuit
