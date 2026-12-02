@@ -1,0 +1,299 @@
+{
+  "seriesId": "gtwce",
+  "season": 2027,
+  "source": "gt-world-challenge-europe.com https://www.gt-world-challenge-europe.com/calendar (season 2027)",
+  "generatedAt": "2026-12-02T23:00:46.200454Z",
+  "events": [
+    {
+      "id": "gtwce-2027-r01",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 1,
+      "name": "Circuit Paul Ricard",
+      "tags": [
+        "endurance-cup"
+      ],
+      "circuit": {
+        "id": "paul_ricard",
+        "name": "Circuit Paul Ricard",
+        "city": "Le Castellet",
+        "country": "France",
+        "timezone": "Europe/Paris"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-15T00:00:00Z",
+          "endUtc": "2027-04-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r02",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 2,
+      "name": "Brands Hatch",
+      "tags": [
+        "sprint-cup"
+      ],
+      "circuit": {
+        "id": "brands_hatch",
+        "name": "Brands Hatch",
+        "city": "West Kingsdown",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-01T00:00:00Z",
+          "endUtc": "2027-05-02T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r03",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 3,
+      "name": "Imola",
+      "tags": [
+        "endurance-cup"
+      ],
+      "circuit": {
+        "id": "imola",
+        "name": "Autodromo Enzo e Dino Ferrari",
+        "city": "Imola",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-21T00:00:00Z",
+          "endUtc": "2027-05-23T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r04",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 4,
+      "name": "24 Hours of Spa",
+      "tags": [
+        "special",
+        "endurance-cup"
+      ],
+      "circuit": {
+        "id": "spa",
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-24T00:00:00Z",
+          "endUtc": "2027-06-27T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r05",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 5,
+      "name": "Misano",
+      "tags": [
+        "sprint-cup"
+      ],
+      "circuit": {
+        "id": "misano",
+        "name": "Misano World Circuit",
+        "city": "Misano Adriatico",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-16T00:00:00Z",
+          "endUtc": "2027-07-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r06",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 6,
+      "name": "Magny-Cours",
+      "tags": [
+        "sprint-cup"
+      ],
+      "circuit": {
+        "id": "magny_cours",
+        "name": "Circuit de Nevers Magny-Cours",
+        "city": "Magny-Cours",
+        "country": "France",
+        "timezone": "Europe/Paris"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-30T00:00:00Z",
+          "endUtc": "2027-08-01T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r07",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 7,
+      "name": "Nürburgring",
+      "tags": [
+        "endurance-cup"
+      ],
+      "circuit": {
+        "id": "nurburgring",
+        "name": "Nürburgring GP-Strecke",
+        "city": "Nürburg",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-27T00:00:00Z",
+          "endUtc": "2027-08-29T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r08",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 8,
+      "name": "Zandvoort",
+      "tags": [
+        "sprint-cup"
+      ],
+      "circuit": {
+        "id": "zandvoort",
+        "name": "Circuit Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands",
+        "timezone": "Europe/Amsterdam"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-17T00:00:00Z",
+          "endUtc": "2027-09-19T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r09",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 9,
+      "name": "Budapest",
+      "tags": [
+        "sprint-cup"
+      ],
+      "circuit": {
+        "id": "hungaroring",
+        "name": "Hungaroring",
+        "city": "Mogyoród",
+        "country": "Hungary",
+        "timezone": "Europe/Budapest"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-01T00:00:00Z",
+          "endUtc": "2027-10-03T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    },
+    {
+      "id": "gtwce-2027-r10",
+      "seriesId": "gtwce",
+      "season": 2027,
+      "round": 10,
+      "name": "Barcelona",
+      "tags": [
+        "endurance-cup"
+      ],
+      "circuit": {
+        "id": "catalunya",
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "gtwce-2027-r10-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-22T00:00:00Z",
+          "endUtc": "2027-10-24T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:00:11.934010Z"
+    }
+  ]
+}
