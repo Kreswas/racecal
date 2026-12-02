@@ -98,6 +98,13 @@
   timezone: America/Mexico_City
   aliases: [mexico, mexican, mexico-city, rodriguez]
 
+- id: hockenheim
+  name: Hockenheimring
+  city: Hockenheim
+  country: Germany
+  timezone: Europe/Berlin
+  aliases: []
+
 - id: hungaroring
   name: Hungaroring
   city: Mogyoród
@@ -153,6 +160,13 @@
   country: USA
   timezone: America/Los_Angeles
   aliases: [las-vegas, vegas]
+
+- id: lausitzring
+  name: DEKRA Lausitzring
+  city: Klettwitz
+  country: Germany
+  timezone: Europe/Berlin
+  aliases: ["DEKRA Lausitzring Sprint"]
 
 - id: le_mans
   name: Circuit de la Sarthe
@@ -266,12 +280,26 @@
   timezone: Europe/Berlin
   aliases: []
 
+- id: norisring
+  name: Norisring
+  city: Nuremberg
+  country: Germany
+  timezone: Europe/Berlin
+  aliases: []
+
 - id: nurburgring
   name: Nürburgring GP-Strecke
   city: Nürburg
   country: Germany
   timezone: Europe/Berlin
-  aliases: [nürburgring]
+  aliases: [nürburgring, "Nürburgring Sprint"]
+
+- id: oschersleben
+  name: Motorsport Arena Oschersleben
+  city: Oschersleben
+  country: Germany
+  timezone: Europe/Berlin
+  aliases: []
 
 - id: paul_ricard
   name: Circuit Paul Ricard
@@ -320,6 +348,13 @@
   city: Braselton
   country: USA
   timezone: America/New_York
+  aliases: []
+
+- id: sachsenring
+  name: Sachsenring
+  city: Hohenstein-Ernstthal
+  country: Germany
+  timezone: Europe/Berlin
   aliases: []
 
 - id: sebring

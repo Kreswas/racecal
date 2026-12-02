@@ -33,6 +33,8 @@ A failing source prints `FAILED`, keeps its previous file, and doesn't stop the 
 | F2, F3 | f1calendar dataset on GitHub (sportstimes/f1), then manual |
 | WEC | fiawec.com race pages (schema.org data), then manual |
 | IMSA | manual only: imsa.com blocks automated requests |
+| GT World Challenge Europe | gt-world-challenge-europe.com timetables, then manual |
+| DTM | api.dtm.com (the JSON API behind dtm.com), then manual |
 | everything else | manual (until it gets its own adapter) |
 
 ## Files you edit
@@ -90,6 +92,8 @@ Third-party **data** keeps its own license:
 | F1 schedules (`data/*/f1.json` from Jolpica, published F1 feed/JSON) | [Jolpica-F1 API](https://github.com/jolpica/jolpica-f1) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): non-commercial, share-alike, see [licenses/](licenses/jolpica-CC-BY-NC-SA-4.0.txt) |
 | F2/F3 schedules (`data/*/f2.json`, `f3.json`, test fixture) | [f1calendar.com dataset](https://github.com/sportstimes/f1) by Andrew Yates, Si Jobling, Andy Higgs | MIT, see [licenses/](licenses/f1calendar-MIT.txt) |
 | WEC schedules (`data/*/wec.json`, test fixture) | [fiawec.com](https://www.fiawec.com) | Dates and times are facts |
+| GT World Challenge Europe schedules (`data/*/gtwce.json`) | [gt-world-challenge-europe.com](https://www.gt-world-challenge-europe.com) | Dates and times are facts |
+| DTM schedules (`data/*/dtm.json`) | [dtm.com](https://www.dtm.com) | Dates and times are facts |
 | Hand-written schedules (`sources/`) | Official calendar announcements by the series and the FIA | Dates and times are facts |
 
 Because of the Jolpica terms, the F1 data here may only be used non-commercially. Anything

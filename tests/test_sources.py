@@ -139,7 +139,7 @@ def test_manual_errors_are_specific(ctx):
                                 "sessions: [{name: Race, start: '2027-05-01 14:00'}]}\n")
     with pytest.raises(manual.SourceError, match="duration"):
         manual.load("dtm", 2027, ctx)
-    write(ctx, "dtm/2027.yaml", "events:\n  - {round: 1, name: X, circuit: hockenheim, dates: [2027-05-01, 2027-05-02]}\n")
+    write(ctx, "dtm/2027.yaml", "events:\n  - {round: 1, name: X, circuit: no_such_circuit, dates: [2027-05-01, 2027-05-02]}\n")
     with pytest.raises(UnknownCircuit):
         manual.load("dtm", 2027, ctx)
 
