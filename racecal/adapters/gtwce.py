@@ -22,6 +22,7 @@ SERIES_ID = "gtwce"
 BASE_URL = "https://www.gt-world-challenge-europe.com"
 
 SKIP = ("test", "parade", "pit walk", "autograph", "grid walk", "pre-qualifying")
+_IN_RACE_MARKER = re.compile(r"\bafter\b", re.I)   # "Main Race after 1h 30": a point during the race
 SESSION_TYPES = [
     ("practice", SessionType.practice, timedelta(minutes=60)),
     ("qualifying", SessionType.qualifying, timedelta(minutes=20)),
@@ -146,7 +147,7 @@ def transform(cards: list[Card], season: int, ctx: Context) -> list[Event]:
         sessions = []
         for day, label, gmt in card.rows:
             lower = label.lower()
-            if any(w in lower for w in SKIP):
+            if any(w in lower for w in SKIP) or _IN_RACE_MARKER.search(label):
                 continue
             kind = next((k for k in SESSION_TYPES if k[0] in lower), None)
             if kind is None:

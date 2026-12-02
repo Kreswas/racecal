@@ -60,7 +60,7 @@ PAGES_2026 = {
                                ("Qualifying 4", "21:05", "19:05"), ("Qualifying Combined", "22:40", "20:40"),
                                ("Night Practice", "22:55", "20:55"), ("Pit Walk", "23:35", "21:35")]),
         ("Friday, 26 June", [("Superpole", "15:05", "13:05"), ("Pit Walk", "18:10", "16:10"), ("Warm-up", "19:20", "17:20")]),
-        ("Saturday, 27 June", [("Main Race", "16:30", "14:30")])]),
+        ("Saturday, 27 June", [("Main Race", "16:30", "14:30"), ("Main Race after 0.5 h", "17:00", "15:00")])]),
 }
 CAL_2027 = calendar(2027, [
     card("/event/258/crowdstrike-24-hours-of-spa", "24 Hours of Spa", ["Round 4", "Endurance Cup"], ("24", "JUN", "2027"), ("27", "JUN", "2027")),
