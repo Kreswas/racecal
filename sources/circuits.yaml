@@ -7,6 +7,13 @@
   timezone: Australia/Melbourne
   aliases: [melbourne]
 
+- id: arlington
+  name: Streets of Arlington
+  city: Arlington
+  country: USA
+  timezone: America/Chicago
+  aliases: []
+
 - id: bahrain
   name: Bahrain International Circuit
   city: Sakhir
@@ -20,6 +27,13 @@
   country: Azerbaijan
   timezone: Asia/Baku
   aliases: [azerbaijan]
+
+- id: barber
+  name: Barber Motorsports Park
+  city: Birmingham
+  country: USA
+  timezone: America/Chicago
+  aliases: []
 
 - id: catalunya
   name: Circuit de Barcelona-Catalunya
@@ -41,6 +55,20 @@
   country: USA
   timezone: America/New_York
   aliases: []
+
+- id: detroit
+  name: Streets of Detroit
+  city: Detroit
+  country: USA
+  timezone: America/Detroit
+  aliases: []
+
+- id: gateway
+  name: World Wide Technology Raceway
+  city: Madison
+  country: USA
+  timezone: America/Chicago
+  aliases: [wwt_raceway]
 
 - id: gilles_villeneuve
   name: Circuit Gilles Villeneuve
@@ -91,6 +119,13 @@
   timezone: Asia/Riyadh
   aliases: [saudi-arabian, jeddah]
 
+- id: laguna_seca
+  name: WeatherTech Raceway Laguna Seca
+  city: Monterey
+  country: USA
+  timezone: America/Los_Angeles
+  aliases: []
+
 - id: las_vegas
   name: Las Vegas Strip Circuit
   city: Las Vegas
@@ -103,6 +138,13 @@
   city: Le Mans
   country: France
   timezone: Europe/Paris
+  aliases: []
+
+- id: long_beach
+  name: Streets of Long Beach
+  city: Long Beach
+  country: USA
+  timezone: America/Los_Angeles
   aliases: []
 
 - id: lusail
@@ -126,12 +168,33 @@
   timezone: Asia/Singapore
   aliases: [singapore]
 
+- id: markham
+  name: Streets of Markham
+  city: Markham
+  country: Canada
+  timezone: America/Toronto
+  aliases: []
+
 - id: miami
   name: Miami International Autodrome
   city: Miami Gardens
   country: USA
   timezone: America/New_York
   aliases: [miami]
+
+- id: mid_ohio
+  name: Mid-Ohio Sports Car Course
+  city: Lexington
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
+- id: milwaukee
+  name: Milwaukee Mile
+  city: West Allis
+  country: USA
+  timezone: America/Chicago
+  aliases: []
 
 - id: monaco
   name: Circuit de Monaco
@@ -161,6 +224,13 @@
   timezone: Europe/Berlin
   aliases: []
 
+- id: phoenix
+  name: Phoenix Raceway
+  city: Avondale
+  country: USA
+  timezone: America/Phoenix
+  aliases: []
+
 - id: portimao
   name: Autódromo Internacional do Algarve
   city: Portimão
@@ -168,12 +238,26 @@
   timezone: Europe/Lisbon
   aliases: [portuguese]
 
+- id: portland
+  name: Portland International Raceway
+  city: Portland
+  country: USA
+  timezone: America/Los_Angeles
+  aliases: []
+
 - id: red_bull_ring
   name: Red Bull Ring
   city: Spielberg
   country: Austria
   timezone: Europe/Vienna
   aliases: [austrian]
+
+- id: road_america
+  name: Road America
+  city: Elkhart Lake
+  country: USA
+  timezone: America/Chicago
+  aliases: []
 
 - id: sepang
   name: Sepang International Circuit
@@ -202,6 +286,13 @@
   country: Belgium
   timezone: Europe/Brussels
   aliases: [belgian]
+
+- id: st_petersburg
+  name: Streets of St. Petersburg
+  city: St. Petersburg
+  country: USA
+  timezone: America/New_York
+  aliases: []
 
 - id: suzuka
   name: Suzuka International Racing Course

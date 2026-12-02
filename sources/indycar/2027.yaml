@@ -1,0 +1,30 @@
+# Dates only, from the official schedule (23 Oct 2026). Start times not announced yet.
+series: indycar
+season: 2027
+events:
+  - {round: 1,  name: St. Petersburg,           circuit: st_petersburg, dates: [2027-03-05, 2027-03-07]}
+  - {round: 2,  name: Phoenix,                  circuit: phoenix,       dates: [2027-03-12, 2027-03-13]}
+  - {round: 3,  name: Arlington,                circuit: arlington,     dates: [2027-03-19, 2027-03-21]}
+  - {round: 4,  name: Barber,                   circuit: barber,        dates: [2027-04-02, 2027-04-04]}
+  - {round: 5,  name: Long Beach,               circuit: long_beach,    dates: [2027-04-16, 2027-04-18]}
+  - {round: 6,  name: Indianapolis Road Course, circuit: indianapolis,  dates: [2027-05-14, 2027-05-15]}
+  - round: 7
+    name: Indianapolis 500
+    circuit: indianapolis
+    tags: [special]
+    sessions:
+      - {type: race, name: Race, date: 2027-05-30}
+  - {round: 8,  name: Detroit,                  circuit: detroit,       dates: [2027-06-04, 2027-06-06]}
+  - {round: 9,  name: World Wide Technology Raceway, circuit: gateway,  dates: [2027-06-12, 2027-06-13]}
+  - {round: 10, name: Road America,             circuit: road_america,  dates: [2027-06-25, 2027-06-27]}
+  - {round: 11, name: Mid-Ohio,                 circuit: mid_ohio,      dates: [2027-07-02, 2027-07-04]}
+  - {round: 12, name: Barcelona,                circuit: catalunya,     dates: [2027-07-16, 2027-07-18]}
+  - {round: 13, name: Portland,                 circuit: portland,      dates: [2027-07-30, 2027-08-01]}
+  - {round: 14, name: Markham,                  circuit: markham,       dates: [2027-08-13, 2027-08-15]}
+  - {round: 15, name: Milwaukee Race 1,         circuit: milwaukee,     dates: [2027-08-27, 2027-08-28]}
+  - round: 16
+    name: Milwaukee Race 2
+    circuit: milwaukee
+    sessions:
+      - {type: race, name: Race 2, date: 2027-08-29}
+  - {round: 17, name: Laguna Seca,              circuit: laguna_seca,   dates: [2027-09-03, 2027-09-05]}

@@ -1,0 +1,469 @@
+{
+  "seriesId": "indycar",
+  "season": 2027,
+  "source": "manual sources/indycar/2027.yaml",
+  "generatedAt": "2026-12-02T22:10:59.511338Z",
+  "events": [
+    {
+      "id": "indycar-2027-r01",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 1,
+      "name": "St. Petersburg",
+      "tags": [],
+      "circuit": {
+        "id": "st_petersburg",
+        "name": "Streets of St. Petersburg",
+        "city": "St. Petersburg",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-05T00:00:00Z",
+          "endUtc": "2027-03-07T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r02",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 2,
+      "name": "Phoenix",
+      "tags": [],
+      "circuit": {
+        "id": "phoenix",
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "USA",
+        "timezone": "America/Phoenix"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-12T00:00:00Z",
+          "endUtc": "2027-03-13T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r03",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 3,
+      "name": "Arlington",
+      "tags": [],
+      "circuit": {
+        "id": "arlington",
+        "name": "Streets of Arlington",
+        "city": "Arlington",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-19T00:00:00Z",
+          "endUtc": "2027-03-21T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r04",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 4,
+      "name": "Barber",
+      "tags": [],
+      "circuit": {
+        "id": "barber",
+        "name": "Barber Motorsports Park",
+        "city": "Birmingham",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-02T00:00:00Z",
+          "endUtc": "2027-04-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r05",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 5,
+      "name": "Long Beach",
+      "tags": [],
+      "circuit": {
+        "id": "long_beach",
+        "name": "Streets of Long Beach",
+        "city": "Long Beach",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-16T00:00:00Z",
+          "endUtc": "2027-04-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r06",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 6,
+      "name": "Indianapolis Road Course",
+      "tags": [],
+      "circuit": {
+        "id": "indianapolis",
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "USA",
+        "timezone": "America/Indiana/Indianapolis"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-14T00:00:00Z",
+          "endUtc": "2027-05-15T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r07",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 7,
+      "name": "Indianapolis 500",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "indianapolis",
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "USA",
+        "timezone": "America/Indiana/Indianapolis"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r07-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-05-30T00:00:00Z",
+          "endUtc": "2027-05-30T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:59.485900Z"
+    },
+    {
+      "id": "indycar-2027-r08",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 8,
+      "name": "Detroit",
+      "tags": [],
+      "circuit": {
+        "id": "detroit",
+        "name": "Streets of Detroit",
+        "city": "Detroit",
+        "country": "USA",
+        "timezone": "America/Detroit"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-04T00:00:00Z",
+          "endUtc": "2027-06-06T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r09",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 9,
+      "name": "World Wide Technology Raceway",
+      "tags": [],
+      "circuit": {
+        "id": "gateway",
+        "name": "World Wide Technology Raceway",
+        "city": "Madison",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-12T00:00:00Z",
+          "endUtc": "2027-06-13T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r10",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 10,
+      "name": "Road America",
+      "tags": [],
+      "circuit": {
+        "id": "road_america",
+        "name": "Road America",
+        "city": "Elkhart Lake",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r10-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-25T00:00:00Z",
+          "endUtc": "2027-06-27T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r11",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 11,
+      "name": "Mid-Ohio",
+      "tags": [],
+      "circuit": {
+        "id": "mid_ohio",
+        "name": "Mid-Ohio Sports Car Course",
+        "city": "Lexington",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r11-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-02T00:00:00Z",
+          "endUtc": "2027-07-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r12",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 12,
+      "name": "Barcelona",
+      "tags": [],
+      "circuit": {
+        "id": "catalunya",
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r12-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-16T00:00:00Z",
+          "endUtc": "2027-07-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r13",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 13,
+      "name": "Portland",
+      "tags": [],
+      "circuit": {
+        "id": "portland",
+        "name": "Portland International Raceway",
+        "city": "Portland",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r13-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-30T00:00:00Z",
+          "endUtc": "2027-08-01T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r14",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 14,
+      "name": "Markham",
+      "tags": [],
+      "circuit": {
+        "id": "markham",
+        "name": "Streets of Markham",
+        "city": "Markham",
+        "country": "Canada",
+        "timezone": "America/Toronto"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r14-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-13T00:00:00Z",
+          "endUtc": "2027-08-15T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r15",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 15,
+      "name": "Milwaukee Race 1",
+      "tags": [],
+      "circuit": {
+        "id": "milwaukee",
+        "name": "Milwaukee Mile",
+        "city": "West Allis",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r15-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-27T00:00:00Z",
+          "endUtc": "2027-08-28T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r16",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 16,
+      "name": "Milwaukee Race 2",
+      "tags": [],
+      "circuit": {
+        "id": "milwaukee",
+        "name": "Milwaukee Mile",
+        "city": "West Allis",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r16-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2027-08-29T00:00:00Z",
+          "endUtc": "2027-08-29T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    },
+    {
+      "id": "indycar-2027-r17",
+      "seriesId": "indycar",
+      "season": 2027,
+      "round": 17,
+      "name": "Laguna Seca",
+      "tags": [],
+      "circuit": {
+        "id": "laguna_seca",
+        "name": "WeatherTech Raceway Laguna Seca",
+        "city": "Monterey",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "indycar-2027-r17-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-03T00:00:00Z",
+          "endUtc": "2027-09-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:10:50.750611Z"
+    }
+  ]
+}
