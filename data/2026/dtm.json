@@ -2,7 +2,7 @@
   "seriesId": "dtm",
   "season": 2026,
   "source": "api.dtm.com events (season 2026)",
-  "generatedAt": "2026-12-02T23:13:24.326773Z",
+  "generatedAt": "2026-12-02T23:17:05.009068Z",
   "events": [
     {
       "id": "dtm-2026-r01",
@@ -515,6 +515,15 @@
           "status": "scheduled"
         },
         {
+          "id": "dtm-2026-r07-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-09-13T07:00:00Z",
+          "endUtc": "2026-09-13T07:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
           "id": "dtm-2026-r07-race-2",
           "type": "race",
           "name": "Race 2",
@@ -524,7 +533,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T23:12:33.238140Z"
+      "updatedAt": "2026-12-02T23:16:14.980905Z"
     },
     {
       "id": "dtm-2026-r08",
