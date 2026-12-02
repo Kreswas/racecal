@@ -19,7 +19,7 @@
   city: Sakhir
   country: Bahrain
   timezone: Asia/Bahrain
-  aliases: [bahrain]
+  aliases: [bahrain, "Circuit international de Sakhir"]
 
 - id: baku
   name: Baku City Circuit
@@ -40,14 +40,14 @@
   city: Montmeló
   country: Spain
   timezone: Europe/Madrid
-  aliases: [spanish]  # f1calendar name
+  aliases: [spanish, Barcelona]  # f1calendar name
 
 - id: cota
   name: Circuit of the Americas
   city: Austin
   country: USA
   timezone: America/Chicago
-  aliases: [united-states, usa, austin, americas]
+  aliases: [united-states, usa, austin, americas, "Circuit des Amériques"]
 
 - id: daytona
   name: Daytona International Speedway
@@ -61,6 +61,13 @@
   city: Detroit
   country: USA
   timezone: America/Detroit
+  aliases: []
+
+- id: fuji
+  name: Fuji Speedway
+  city: Oyama
+  country: Japan
+  timezone: Asia/Tokyo
   aliases: []
 
 - id: gateway
@@ -91,6 +98,13 @@
   timezone: Europe/Budapest
   aliases: [hungarian]
 
+- id: imola
+  name: Autodromo Enzo e Dino Ferrari
+  city: Imola
+  country: Italy
+  timezone: Europe/Rome
+  aliases: [Imola, emilia-romagna]
+
 - id: indianapolis
   name: Indianapolis Motor Speedway
   city: Indianapolis
@@ -103,7 +117,7 @@
   city: São Paulo
   country: Brazil
   timezone: America/Sao_Paulo
-  aliases: [sao-paulo, brazilian]
+  aliases: [sao-paulo, brazilian, Interlagos]
 
 - id: istanbul_park
   name: Istanbul Park
@@ -138,7 +152,7 @@
   city: Le Mans
   country: France
   timezone: Europe/Paris
-  aliases: []
+  aliases: ["24 Heures du Mans"]
 
 - id: long_beach
   name: Streets of Long Beach
@@ -208,7 +222,7 @@
   city: Monza
   country: Italy
   timezone: Europe/Rome
-  aliases: [italian]
+  aliases: [italian, Monza]
 
 - id: mount_panorama
   name: Mount Panorama Circuit
@@ -278,14 +292,14 @@
   city: Silverstone
   country: UK
   timezone: Europe/London
-  aliases: [british]
+  aliases: [british, Silverstone]
 
 - id: spa
   name: Circuit de Spa-Francorchamps
   city: Stavelot
   country: Belgium
   timezone: Europe/Brussels
-  aliases: [belgian]
+  aliases: [belgian, "Spa-Francorchamps"]
 
 - id: st_petersburg
   name: Streets of St. Petersburg
