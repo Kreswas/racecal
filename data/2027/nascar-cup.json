@@ -1,0 +1,982 @@
+{
+  "seriesId": "nascar-cup",
+  "season": 2027,
+  "source": "nascar.com feed https://cf.nascar.com/cacher/2027/1/race_list_basic.json",
+  "generatedAt": "2026-12-02T23:20:55.782443Z",
+  "events": [
+    {
+      "id": "nascar-cup-2027-r01",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 1,
+      "name": "DAYTONA 500",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "daytona",
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r01-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-02-21T00:00:00Z",
+          "endUtc": "2027-02-21T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r02",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 2,
+      "name": "NASCAR Cup Series Race at Atlanta",
+      "tags": [],
+      "circuit": {
+        "id": "atlanta",
+        "name": "Atlanta Motor Speedway",
+        "city": "Hampton",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r02-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-02-28T00:00:00Z",
+          "endUtc": "2027-02-28T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r03",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 3,
+      "name": "NASCAR Cup Series Race at COTA",
+      "tags": [],
+      "circuit": {
+        "id": "cota",
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r03-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-03-07T00:00:00Z",
+          "endUtc": "2027-03-07T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r04",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 4,
+      "name": "Straight Talk Wireless 500",
+      "tags": [],
+      "circuit": {
+        "id": "phoenix",
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "USA",
+        "timezone": "America/Phoenix"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r04-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-03-14T00:00:00Z",
+          "endUtc": "2027-03-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r05",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 5,
+      "name": "Pennzoil 400",
+      "tags": [],
+      "circuit": {
+        "id": "las_vegas_ms",
+        "name": "Las Vegas Motor Speedway",
+        "city": "Las Vegas",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r05-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-03-21T00:00:00Z",
+          "endUtc": "2027-03-21T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r06",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 6,
+      "name": "Goodyear 400",
+      "tags": [],
+      "circuit": {
+        "id": "darlington",
+        "name": "Darlington Raceway",
+        "city": "Darlington",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r06-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-04-04T00:00:00Z",
+          "endUtc": "2027-04-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r07",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 7,
+      "name": "Food City 500",
+      "tags": [],
+      "circuit": {
+        "id": "bristol",
+        "name": "Bristol Motor Speedway",
+        "city": "Bristol",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r07-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-04-11T00:00:00Z",
+          "endUtc": "2027-04-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r08",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 8,
+      "name": "NASCAR Cup Series Race at Martinsville",
+      "tags": [],
+      "circuit": {
+        "id": "martinsville",
+        "name": "Martinsville Speedway",
+        "city": "Ridgeway",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r08-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-04-18T00:00:00Z",
+          "endUtc": "2027-04-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r09",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 9,
+      "name": "NASCAR Cup Series Race at Talladega",
+      "tags": [],
+      "circuit": {
+        "id": "talladega",
+        "name": "Talladega Superspeedway",
+        "city": "Lincoln",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r09-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-04-25T00:00:00Z",
+          "endUtc": "2027-04-25T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r10",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 10,
+      "name": "NASCAR Cup Series Race at Texas",
+      "tags": [],
+      "circuit": {
+        "id": "texas",
+        "name": "Texas Motor Speedway",
+        "city": "Fort Worth",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r10-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-05-02T00:00:00Z",
+          "endUtc": "2027-05-02T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r11",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 11,
+      "name": "NASCAR Cup Series Race at Kansas",
+      "tags": [],
+      "circuit": {
+        "id": "kansas",
+        "name": "Kansas Speedway",
+        "city": "Kansas City",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r11-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-05-09T00:00:00Z",
+          "endUtc": "2027-05-09T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r12",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 12,
+      "name": "ECOSAVE 400",
+      "tags": [],
+      "circuit": {
+        "id": "dover",
+        "name": "Dover Motor Speedway",
+        "city": "Dover",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r12-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-05-16T00:00:00Z",
+          "endUtc": "2027-05-16T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r13",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 13,
+      "name": "Coca-Cola 600",
+      "tags": [],
+      "circuit": {
+        "id": "charlotte",
+        "name": "Charlotte Motor Speedway",
+        "city": "Concord",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r13-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-05-30T00:00:00Z",
+          "endUtc": "2027-05-30T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r14",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 14,
+      "name": "Cracker Barrel 400",
+      "tags": [],
+      "circuit": {
+        "id": "nashville_ss",
+        "name": "Nashville Superspeedway",
+        "city": "Lebanon",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r14-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-06-06T00:00:00Z",
+          "endUtc": "2027-06-06T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r15",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 15,
+      "name": "NASCAR Cup Series Race at Pocono",
+      "tags": [],
+      "circuit": {
+        "id": "pocono",
+        "name": "Pocono Raceway",
+        "city": "Long Pond",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r15-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-06-13T00:00:00Z",
+          "endUtc": "2027-06-13T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r16",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 16,
+      "name": "Firekeepers Casino 400",
+      "tags": [],
+      "circuit": {
+        "id": "michigan",
+        "name": "Michigan International Speedway",
+        "city": "Brooklyn",
+        "country": "USA",
+        "timezone": "America/Detroit"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r16-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-06-20T00:00:00Z",
+          "endUtc": "2027-06-20T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r17",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 17,
+      "name": "eero 400",
+      "tags": [],
+      "circuit": {
+        "id": "chicagoland",
+        "name": "Chicagoland Speedway",
+        "city": "Joliet",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r17-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-06-27T00:00:00Z",
+          "endUtc": "2027-06-27T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r18",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 18,
+      "name": "Iowa Corn 350 Powered by Ethanol",
+      "tags": [],
+      "circuit": {
+        "id": "iowa",
+        "name": "Iowa Speedway",
+        "city": "Newton",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r18-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-07-04T00:00:00Z",
+          "endUtc": "2027-07-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r19",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 19,
+      "name": "Toyota / Save Mart 350",
+      "tags": [],
+      "circuit": {
+        "id": "sonoma",
+        "name": "Sonoma Raceway",
+        "city": "Sonoma",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r19-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-07-11T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r20",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 20,
+      "name": "NASCAR Cup Series Race at Atlanta",
+      "tags": [],
+      "circuit": {
+        "id": "atlanta",
+        "name": "Atlanta Motor Speedway",
+        "city": "Hampton",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r20-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-07-18T00:00:00Z",
+          "endUtc": "2027-07-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r21",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 21,
+      "name": "NASCAR Cup Series Race at Indianapolis",
+      "tags": [],
+      "circuit": {
+        "id": "indianapolis",
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "USA",
+        "timezone": "America/Indiana/Indianapolis"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r21-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-07-25T00:00:00Z",
+          "endUtc": "2027-07-25T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r22",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 22,
+      "name": "Anduril 250 Race the Base",
+      "tags": [],
+      "circuit": {
+        "id": "san_diego",
+        "name": "San Diego Street Course",
+        "city": "San Diego",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r22-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-08-01T00:00:00Z",
+          "endUtc": "2027-08-01T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r23",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 23,
+      "name": "Bristol Night Race",
+      "tags": [],
+      "circuit": {
+        "id": "bristol",
+        "name": "Bristol Motor Speedway",
+        "city": "Bristol",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r23-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-08-14T00:00:00Z",
+          "endUtc": "2027-08-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r24",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 24,
+      "name": "NASCAR Cup Series Race at WWTR",
+      "tags": [],
+      "circuit": {
+        "id": "gateway",
+        "name": "World Wide Technology Raceway",
+        "city": "Madison",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r24-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-08-22T00:00:00Z",
+          "endUtc": "2027-08-22T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r25",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 25,
+      "name": "Coke Zero Sugar 400",
+      "tags": [],
+      "circuit": {
+        "id": "daytona",
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r25-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-08-28T00:00:00Z",
+          "endUtc": "2027-08-28T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r26",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 26,
+      "name": "Cook Out Southern 500",
+      "tags": [],
+      "circuit": {
+        "id": "darlington",
+        "name": "Darlington Raceway",
+        "city": "Darlington",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r26-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-09-05T00:00:00Z",
+          "endUtc": "2027-09-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r27",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 27,
+      "name": "Cook Out 400",
+      "tags": [],
+      "circuit": {
+        "id": "richmond",
+        "name": "Richmond Raceway",
+        "city": "Richmond",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r27-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-09-11T00:00:00Z",
+          "endUtc": "2027-09-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r28",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 28,
+      "name": "Busch Light at The Glen",
+      "tags": [],
+      "circuit": {
+        "id": "watkins_glen",
+        "name": "Watkins Glen International",
+        "city": "Watkins Glen",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r28-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-09-19T00:00:00Z",
+          "endUtc": "2027-09-19T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r29",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 29,
+      "name": "NASCAR Cup Series Race at New Hampshire",
+      "tags": [],
+      "circuit": {
+        "id": "new_hampshire",
+        "name": "New Hampshire Motor Speedway",
+        "city": "Loudon",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r29-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-09-26T00:00:00Z",
+          "endUtc": "2027-09-26T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r30",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 30,
+      "name": "Hollywood Casino 400",
+      "tags": [],
+      "circuit": {
+        "id": "kansas",
+        "name": "Kansas Speedway",
+        "city": "Kansas City",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r30-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-10-03T00:00:00Z",
+          "endUtc": "2027-10-03T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r31",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 31,
+      "name": "South Point 400",
+      "tags": [],
+      "circuit": {
+        "id": "las_vegas_ms",
+        "name": "Las Vegas Motor Speedway",
+        "city": "Las Vegas",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r31-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-10-10T00:00:00Z",
+          "endUtc": "2027-10-10T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r32",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 32,
+      "name": "Bank of America 400",
+      "tags": [],
+      "circuit": {
+        "id": "charlotte",
+        "name": "Charlotte Motor Speedway",
+        "city": "Concord",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r32-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-10-17T00:00:00Z",
+          "endUtc": "2027-10-17T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r33",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 33,
+      "name": "NASCAR Cup Series Race at Phoenix",
+      "tags": [],
+      "circuit": {
+        "id": "phoenix",
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "USA",
+        "timezone": "America/Phoenix"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r33-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-10-24T00:00:00Z",
+          "endUtc": "2027-10-24T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r34",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 34,
+      "name": "NASCAR Cup Series Race at Talladega",
+      "tags": [],
+      "circuit": {
+        "id": "talladega",
+        "name": "Talladega Superspeedway",
+        "city": "Lincoln",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r34-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-10-31T00:00:00Z",
+          "endUtc": "2027-10-31T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r35",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 35,
+      "name": "NASCAR Cup Series Race at Martinsville",
+      "tags": [],
+      "circuit": {
+        "id": "martinsville",
+        "name": "Martinsville Speedway",
+        "city": "Ridgeway",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r35-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-11-07T00:00:00Z",
+          "endUtc": "2027-11-07T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    },
+    {
+      "id": "nascar-cup-2027-r36",
+      "seriesId": "nascar-cup",
+      "season": 2027,
+      "round": 36,
+      "name": "NASCAR Cup Series Championship Race",
+      "tags": [],
+      "circuit": {
+        "id": "homestead",
+        "name": "Homestead-Miami Speedway",
+        "city": "Homestead",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2027-r36-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-11-14T00:00:00Z",
+          "endUtc": "2027-11-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:20:07.188611Z"
+    }
+  ]
+}

@@ -1,0 +1,1603 @@
+{
+  "seriesId": "nascar-cup",
+  "season": 2026,
+  "source": "nascar.com feed https://cf.nascar.com/cacher/2026/1/race_list_basic.json",
+  "generatedAt": "2026-12-02T23:20:06.706533Z",
+  "events": [
+    {
+      "id": "nascar-cup-2026-r01",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 1,
+      "name": "DAYTONA 500",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "daytona",
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r01-practice-1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-02-11T15:00:00Z",
+          "endUtc": "2026-02-11T15:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r01-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-02-12T01:15:00Z",
+          "endUtc": "2026-02-12T02:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r01-practice-2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-02-13T22:35:00Z",
+          "endUtc": "2026-02-13T23:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r01-practice-3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-02-14T20:00:00Z",
+          "endUtc": "2026-02-14T20:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r01-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-02-15T18:30:00Z",
+          "endUtc": "2026-02-15T21:53:56Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r02",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 2,
+      "name": "Autotrader 400",
+      "tags": [],
+      "circuit": {
+        "id": "atlanta",
+        "name": "Atlanta Motor Speedway",
+        "city": "Hampton",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r02-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-02-21T16:00:00Z",
+          "endUtc": "2026-02-21T17:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r02-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-02-22T20:00:00Z",
+          "endUtc": "2026-02-22T23:32:27Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r03",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 3,
+      "name": "DuraMAX Texas Grand Prix Powered by RelaDyne",
+      "tags": [],
+      "circuit": {
+        "id": "cota",
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r03-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-02-28T15:00:00Z",
+          "endUtc": "2026-02-28T15:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r03-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-02-28T16:10:00Z",
+          "endUtc": "2026-02-28T17:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r03-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-01T20:30:00Z",
+          "endUtc": "2026-03-01T23:28:53Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r04",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 4,
+      "name": "Straight Talk Wireless 500",
+      "tags": [],
+      "circuit": {
+        "id": "phoenix",
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "USA",
+        "timezone": "America/Phoenix"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r04-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-03-07T17:00:00Z",
+          "endUtc": "2026-03-07T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r04-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-03-07T18:10:00Z",
+          "endUtc": "2026-03-07T19:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r04-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-08T19:30:00Z",
+          "endUtc": "2026-03-08T23:02:12Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r05",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 5,
+      "name": "Pennzoil 400 presented by Jiffy Lube",
+      "tags": [],
+      "circuit": {
+        "id": "las_vegas_ms",
+        "name": "Las Vegas Motor Speedway",
+        "city": "Las Vegas",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r05-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-03-14T18:30:00Z",
+          "endUtc": "2026-03-14T19:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r05-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-03-14T19:40:00Z",
+          "endUtc": "2026-03-14T20:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r05-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-15T20:00:00Z",
+          "endUtc": "2026-03-15T22:41:17Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r06",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 6,
+      "name": "Goodyear 400",
+      "tags": [],
+      "circuit": {
+        "id": "darlington",
+        "name": "Darlington Raceway",
+        "city": "Darlington",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r06-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-03-21T18:30:00Z",
+          "endUtc": "2026-03-21T19:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r06-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-03-21T19:40:00Z",
+          "endUtc": "2026-03-21T20:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r06-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-22T19:00:00Z",
+          "endUtc": "2026-03-22T22:04:56Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r07",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 7,
+      "name": "Cook Out 400",
+      "tags": [],
+      "circuit": {
+        "id": "martinsville",
+        "name": "Martinsville Speedway",
+        "city": "Ridgeway",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r07-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-03-28T16:30:00Z",
+          "endUtc": "2026-03-28T17:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r07-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-03-28T17:40:00Z",
+          "endUtc": "2026-03-28T18:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r07-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-29T19:30:00Z",
+          "endUtc": "2026-03-29T22:17:18Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r08",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 8,
+      "name": "Food City 500",
+      "tags": [],
+      "circuit": {
+        "id": "bristol",
+        "name": "Bristol Motor Speedway",
+        "city": "Bristol",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r08-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-04-11T20:30:00Z",
+          "endUtc": "2026-04-11T21:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r08-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-04-11T21:40:00Z",
+          "endUtc": "2026-04-11T22:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r08-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-04-12T19:00:00Z",
+          "endUtc": "2026-04-12T22:01:50Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r09",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 9,
+      "name": "AdventHealth 400",
+      "tags": [],
+      "circuit": {
+        "id": "kansas",
+        "name": "Kansas Speedway",
+        "city": "Kansas City",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r09-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-04-18T20:00:00Z",
+          "endUtc": "2026-04-18T20:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r09-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-04-18T21:10:00Z",
+          "endUtc": "2026-04-18T22:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r09-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-04-19T18:00:00Z",
+          "endUtc": "2026-04-19T20:48:39Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r10",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 10,
+      "name": "Jack Link's 500",
+      "tags": [],
+      "circuit": {
+        "id": "talladega",
+        "name": "Talladega Superspeedway",
+        "city": "Lincoln",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r10-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-04-25T14:30:00Z",
+          "endUtc": "2026-04-25T15:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r10-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-04-26T19:00:00Z",
+          "endUtc": "2026-04-26T22:23:25Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r11",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 11,
+      "name": "Würth 400 presented by LIQUI MOLY",
+      "tags": [],
+      "circuit": {
+        "id": "texas",
+        "name": "Texas Motor Speedway",
+        "city": "Fort Worth",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r11-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-05-02T16:30:00Z",
+          "endUtc": "2026-05-02T17:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r11-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-05-02T17:40:00Z",
+          "endUtc": "2026-05-02T18:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r11-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-03T19:30:00Z",
+          "endUtc": "2026-05-03T22:26:17Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r12",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 12,
+      "name": "Go Bowling at The Glen",
+      "tags": [],
+      "circuit": {
+        "id": "watkins_glen",
+        "name": "Watkins Glen International",
+        "city": "Watkins Glen",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r12-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-05-09T17:00:00Z",
+          "endUtc": "2026-05-09T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r12-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-05-09T18:10:00Z",
+          "endUtc": "2026-05-09T19:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r12-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-10T19:00:00Z",
+          "endUtc": "2026-05-10T21:29:11Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r13",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 13,
+      "name": "Coca-Cola 600",
+      "tags": [],
+      "circuit": {
+        "id": "charlotte",
+        "name": "Charlotte Motor Speedway",
+        "city": "Concord",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r13-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-05-23T18:30:00Z",
+          "endUtc": "2026-05-23T19:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r13-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-05-23T18:40:00Z",
+          "endUtc": "2026-05-23T19:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r13-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-24T22:00:00Z",
+          "endUtc": "2026-05-25T02:39:56Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r14",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 14,
+      "name": "Cracker Barrel 400",
+      "tags": [],
+      "circuit": {
+        "id": "nashville_ss",
+        "name": "Nashville Superspeedway",
+        "city": "Lebanon",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r14-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-05-30T21:40:00Z",
+          "endUtc": "2026-05-30T22:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r14-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-05-30T21:40:00Z",
+          "endUtc": "2026-05-30T22:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r14-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-31T23:00:00Z",
+          "endUtc": "2026-06-01T02:44:57Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r15",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 15,
+      "name": "FireKeepers Casino 400",
+      "tags": [],
+      "circuit": {
+        "id": "michigan",
+        "name": "Michigan International Speedway",
+        "city": "Brooklyn",
+        "country": "USA",
+        "timezone": "America/Detroit"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r15-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-06T21:00:00Z",
+          "endUtc": "2026-06-06T21:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r15-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-06-06T22:10:00Z",
+          "endUtc": "2026-06-06T23:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r15-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-07T19:00:00Z",
+          "endUtc": "2026-06-07T22:13:39Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r16",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 16,
+      "name": "Great American Getaway 400 presented by VISITPA",
+      "tags": [],
+      "circuit": {
+        "id": "pocono",
+        "name": "Pocono Raceway",
+        "city": "Long Pond",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r16-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-13T17:00:00Z",
+          "endUtc": "2026-06-13T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r16-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-06-13T18:10:00Z",
+          "endUtc": "2026-06-13T19:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r16-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-14T17:00:00Z",
+          "endUtc": "2026-06-14T19:56:36Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r17",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 17,
+      "name": "Anduril 250",
+      "tags": [],
+      "circuit": {
+        "id": "san_diego",
+        "name": "San Diego Street Course",
+        "city": "San Diego",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r17-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-19T21:00:00Z",
+          "endUtc": "2026-06-19T21:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r17-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-06-20T18:30:00Z",
+          "endUtc": "2026-06-20T19:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r17-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-21T20:00:00Z",
+          "endUtc": "2026-06-21T23:36:50Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r18",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 18,
+      "name": "Toyota / Save Mart 350",
+      "tags": [],
+      "circuit": {
+        "id": "sonoma",
+        "name": "Sonoma Raceway",
+        "city": "Sonoma",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r18-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-27T18:00:00Z",
+          "endUtc": "2026-06-27T18:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r18-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-06-27T19:10:00Z",
+          "endUtc": "2026-06-27T20:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r18-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-28T19:30:00Z",
+          "endUtc": "2026-06-28T22:07:53Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r19",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 19,
+      "name": "eero 400",
+      "tags": [],
+      "circuit": {
+        "id": "chicagoland",
+        "name": "Chicagoland Speedway",
+        "city": "Joliet",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r19-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-07-03T22:00:00Z",
+          "endUtc": "2026-07-03T22:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r19-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-07-04T19:00:00Z",
+          "endUtc": "2026-07-04T20:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r19-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-05T22:00:00Z",
+          "endUtc": "2026-07-06T01:09:18Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r20",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 20,
+      "name": "Quaker State 400 Available at Walmart",
+      "tags": [],
+      "circuit": {
+        "id": "atlanta",
+        "name": "Atlanta Motor Speedway",
+        "city": "Hampton",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r20-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-07-11T20:30:00Z",
+          "endUtc": "2026-07-11T21:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r20-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-12T23:00:00Z",
+          "endUtc": "2026-07-13T02:14:25Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r21",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 21,
+      "name": "Window World 450",
+      "tags": [],
+      "circuit": {
+        "id": "north_wilkesboro",
+        "name": "North Wilkesboro Speedway",
+        "city": "North Wilkesboro",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r21-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-07-18T22:10:00Z",
+          "endUtc": "2026-07-18T23:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r21-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-07-18T22:30:00Z",
+          "endUtc": "2026-07-18T23:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r21-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-19T23:00:00Z",
+          "endUtc": "2026-07-20T01:50:54Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r22",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 22,
+      "name": "Brickyard 400 presented by PPG",
+      "tags": [],
+      "circuit": {
+        "id": "indianapolis",
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "USA",
+        "timezone": "America/Indiana/Indianapolis"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r22-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-07-24T17:00:00Z",
+          "endUtc": "2026-07-24T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r22-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-07-25T17:30:00Z",
+          "endUtc": "2026-07-25T18:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r22-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-26T18:00:00Z",
+          "endUtc": "2026-07-26T21:08:21Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r23",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 23,
+      "name": "Iowa Corn 350 Powered by Ethanol",
+      "tags": [],
+      "circuit": {
+        "id": "iowa",
+        "name": "Iowa Speedway",
+        "city": "Newton",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r23-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-08-08T18:05:00Z",
+          "endUtc": "2026-08-08T18:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r23-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-08-08T19:10:00Z",
+          "endUtc": "2026-08-08T20:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r23-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-08-09T19:30:00Z",
+          "endUtc": "2026-08-09T22:27:49Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r24",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 24,
+      "name": "Cook Out 400",
+      "tags": [],
+      "circuit": {
+        "id": "richmond",
+        "name": "Richmond Raceway",
+        "city": "Richmond",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r24-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-08-14T19:30:00Z",
+          "endUtc": "2026-08-14T20:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r24-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-08-14T20:40:00Z",
+          "endUtc": "2026-08-14T21:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r24-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-08-15T23:00:00Z",
+          "endUtc": "2026-08-16T02:03:02Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r25",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 25,
+      "name": "Dollar Tree 301",
+      "tags": [],
+      "circuit": {
+        "id": "new_hampshire",
+        "name": "New Hampshire Motor Speedway",
+        "city": "Loudon",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r25-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-08-22T14:35:00Z",
+          "endUtc": "2026-08-22T15:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r25-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-08-22T15:40:00Z",
+          "endUtc": "2026-08-22T16:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r25-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-08-23T18:00:00Z",
+          "endUtc": "2026-08-23T21:22:59Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r26",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 26,
+      "name": "Coke Zero Sugar 400",
+      "tags": [],
+      "circuit": {
+        "id": "daytona",
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r26-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-08-28T21:00:00Z",
+          "endUtc": "2026-08-28T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r26-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-08-29T23:30:00Z",
+          "endUtc": "2026-08-30T02:10:58Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r27",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 27,
+      "name": "Cook Out Southern 500",
+      "tags": [],
+      "circuit": {
+        "id": "darlington",
+        "name": "Darlington Raceway",
+        "city": "Darlington",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r27-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-09-05T20:00:00Z",
+          "endUtc": "2026-09-05T20:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r27-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-09-05T21:05:00Z",
+          "endUtc": "2026-09-05T22:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r27-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-06T21:00:00Z",
+          "endUtc": "2026-09-07T01:03:05Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r28",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 28,
+      "name": "Enjoy Illinois 300",
+      "tags": [],
+      "circuit": {
+        "id": "gateway",
+        "name": "World Wide Technology Raceway",
+        "city": "Madison",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r28-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-09-12T19:30:00Z",
+          "endUtc": "2026-09-12T20:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r28-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-09-12T20:35:00Z",
+          "endUtc": "2026-09-12T21:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r28-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-13T19:00:00Z",
+          "endUtc": "2026-09-13T22:47:23Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r29",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 29,
+      "name": "Bass Pro Shops Night Race",
+      "tags": [],
+      "circuit": {
+        "id": "bristol",
+        "name": "Bristol Motor Speedway",
+        "city": "Bristol",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r29-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-09-18T20:30:00Z",
+          "endUtc": "2026-09-18T21:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r29-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-09-18T21:35:00Z",
+          "endUtc": "2026-09-18T22:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r29-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-19T23:30:00Z",
+          "endUtc": "2026-09-20T02:32:20Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r30",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 30,
+      "name": "Hollywood Casino 400",
+      "tags": [],
+      "circuit": {
+        "id": "kansas",
+        "name": "Kansas Speedway",
+        "city": "Kansas City",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r30-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-09-26T14:00:00Z",
+          "endUtc": "2026-09-26T14:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r30-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-09-26T15:05:00Z",
+          "endUtc": "2026-09-26T16:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r30-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-27T19:00:00Z",
+          "endUtc": "2026-09-27T21:52:41Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r31",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 31,
+      "name": "South Point 400",
+      "tags": [],
+      "circuit": {
+        "id": "las_vegas_ms",
+        "name": "Las Vegas Motor Speedway",
+        "city": "Las Vegas",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r31-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-10-03T20:30:00Z",
+          "endUtc": "2026-10-03T21:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r31-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-10-03T21:35:00Z",
+          "endUtc": "2026-10-03T22:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r31-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-04T21:30:00Z",
+          "endUtc": "2026-10-05T00:13:04Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r32",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 32,
+      "name": "Bank of America 400",
+      "tags": [],
+      "circuit": {
+        "id": "charlotte",
+        "name": "Charlotte Motor Speedway",
+        "city": "Concord",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r32-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-10-10T15:00:00Z",
+          "endUtc": "2026-10-10T15:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r32-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-10-10T16:05:00Z",
+          "endUtc": "2026-10-10T17:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r32-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-11T19:00:00Z",
+          "endUtc": "2026-10-11T21:52:11Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r33",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 33,
+      "name": "Freeway Insurance 500",
+      "tags": [],
+      "circuit": {
+        "id": "phoenix",
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "USA",
+        "timezone": "America/Phoenix"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r33-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-10-17T20:30:00Z",
+          "endUtc": "2026-10-17T21:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r33-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-10-17T21:35:00Z",
+          "endUtc": "2026-10-17T22:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r33-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-18T19:00:00Z",
+          "endUtc": "2026-10-18T22:01:23Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r34",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 34,
+      "name": "YellaWood 500",
+      "tags": [],
+      "circuit": {
+        "id": "talladega",
+        "name": "Talladega Superspeedway",
+        "city": "Lincoln",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r34-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-10-24T17:00:00Z",
+          "endUtc": "2026-10-24T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r34-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-25T18:00:00Z",
+          "endUtc": "2026-10-25T21:07:54Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r35",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 35,
+      "name": "Xfinity 500",
+      "tags": [],
+      "circuit": {
+        "id": "martinsville",
+        "name": "Martinsville Speedway",
+        "city": "Ridgeway",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r35-practice-impound",
+          "type": "practice",
+          "name": "Practice (Impound)",
+          "startUtc": "2026-10-31T17:00:00Z",
+          "endUtc": "2026-10-31T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r35-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-10-31T18:05:00Z",
+          "endUtc": "2026-10-31T19:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r35-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-01T19:00:00Z",
+          "endUtc": "2026-11-01T22:19:06Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    },
+    {
+      "id": "nascar-cup-2026-r36",
+      "seriesId": "nascar-cup",
+      "season": 2026,
+      "round": 36,
+      "name": "NASCAR Cup Series Championship Race",
+      "tags": [],
+      "circuit": {
+        "id": "homestead",
+        "name": "Homestead-Miami Speedway",
+        "city": "Homestead",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "nascar-cup-2026-r36-practice",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-11-06T22:30:00Z",
+          "endUtc": "2026-11-06T23:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r36-qualifying-impound",
+          "type": "qualifying",
+          "name": "Qualifying (Impound)",
+          "startUtc": "2026-11-07T19:30:00Z",
+          "endUtc": "2026-11-07T20:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "nascar-cup-2026-r36-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-08T20:00:00Z",
+          "endUtc": "2026-11-08T23:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:19:12.210447Z"
+    }
+  ]
+}
