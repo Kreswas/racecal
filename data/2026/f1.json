@@ -1,8 +1,8 @@
 {
   "seriesId": "f1",
   "season": 2026,
-  "source": "https://api.jolpi.ca/ergast/f1",
-  "generatedAt": "2026-12-02T20:46:23.104449Z",
+  "source": "Jolpica https://api.jolpi.ca/ergast/f1/2026",
+  "generatedAt": "2026-12-02T21:58:49.145783Z",
   "events": [
     {
       "id": "f1-2026-r01",
@@ -12,6 +12,7 @@
       "name": "Australian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Albert Park Grand Prix Circuit",
         "city": "Melbourne",
         "country": "Australia",
@@ -74,6 +75,7 @@
       "name": "Chinese Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Shanghai International Circuit",
         "city": "Shanghai",
         "country": "China",
@@ -136,6 +138,7 @@
       "name": "Japanese Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Suzuka Circuit",
         "city": "Suzuka",
         "country": "Japan",
@@ -198,6 +201,7 @@
       "name": "Miami Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Miami International Autodrome",
         "city": "Miami",
         "country": "USA",
@@ -260,6 +264,7 @@
       "name": "Canadian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Circuit Gilles Villeneuve",
         "city": "Montreal",
         "country": "Canada",
@@ -322,6 +327,7 @@
       "name": "Monaco Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Circuit de Monaco",
         "city": "Monte Carlo",
         "country": "Monaco",
@@ -384,6 +390,7 @@
       "name": "Barcelona Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Circuit de Barcelona-Catalunya",
         "city": "Barcelona",
         "country": "Spain",
@@ -446,6 +453,7 @@
       "name": "Austrian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Red Bull Ring",
         "city": "Spielberg",
         "country": "Austria",
@@ -508,6 +516,7 @@
       "name": "British Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Silverstone Circuit",
         "city": "Silverstone",
         "country": "UK",
@@ -570,6 +579,7 @@
       "name": "Belgian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Circuit de Spa-Francorchamps",
         "city": "Spa",
         "country": "Belgium",
@@ -632,6 +642,7 @@
       "name": "Hungarian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Hungaroring",
         "city": "Budapest",
         "country": "Hungary",
@@ -694,6 +705,7 @@
       "name": "Dutch Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Circuit Park Zandvoort",
         "city": "Zandvoort",
         "country": "Netherlands",
@@ -756,6 +768,7 @@
       "name": "Italian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Autodromo Nazionale di Monza",
         "city": "Monza",
         "country": "Italy",
@@ -818,6 +831,7 @@
       "name": "Spanish Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Madring",
         "city": "Madrid",
         "country": "Spain",
@@ -880,6 +894,7 @@
       "name": "Azerbaijan Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Baku City Circuit",
         "city": "Baku",
         "country": "Azerbaijan",
@@ -942,6 +957,7 @@
       "name": "Bahrain Grand Prix in Malaysia",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Sepang International Circuit",
         "city": "Kuala Lumpur",
         "country": "Malaysia",
@@ -1004,6 +1020,7 @@
       "name": "Singapore Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Marina Bay Street Circuit",
         "city": "Marina Bay",
         "country": "Singapore",
@@ -1066,6 +1083,7 @@
       "name": "United States Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Circuit of the Americas",
         "city": "Austin",
         "country": "USA",
@@ -1128,6 +1146,7 @@
       "name": "Mexico City Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Autódromo Hermanos Rodríguez",
         "city": "Mexico City",
         "country": "Mexico",
@@ -1190,6 +1209,7 @@
       "name": "Brazilian Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Autódromo José Carlos Pace",
         "city": "São Paulo",
         "country": "Brazil",
@@ -1252,6 +1272,7 @@
       "name": "Las Vegas Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Las Vegas Strip Street Circuit",
         "city": "Las Vegas",
         "country": "USA",
@@ -1314,6 +1335,7 @@
       "name": "Qatar Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Lusail International Circuit",
         "city": "Lusail",
         "country": "Qatar",
@@ -1376,6 +1398,7 @@
       "name": "Abu Dhabi Grand Prix",
       "tags": [],
       "circuit": {
+        "id": null,
         "name": "Yas Marina Circuit",
         "city": "Abu Dhabi",
         "country": "UAE",
