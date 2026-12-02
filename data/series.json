@@ -1,0 +1,14 @@
+[
+  {"id": "f1", "name": "FIA Formula One World Championship", "shortName": "F1", "category": "open-wheel", "color": "#E10600", "standingsUrl": "https://www.formula1.com/en/results"},
+  {"id": "f2", "name": "FIA Formula 2 Championship", "shortName": "F2", "category": "open-wheel", "color": "#0090D0", "standingsUrl": "https://www.fiaformula2.com/Standings/Driver"},
+  {"id": "f3", "name": "FIA Formula 3 Championship", "shortName": "F3", "category": "open-wheel", "color": "#E4007E", "standingsUrl": "https://www.fiaformula3.com/Standings/Driver"},
+  {"id": "supercup", "name": "Porsche Mobil 1 Supercup", "shortName": "Supercup", "category": "gt", "color": "#B12B28"},
+  {"id": "indycar", "name": "NTT IndyCar Series", "shortName": "IndyCar", "category": "open-wheel", "color": "#1E2D5A", "standingsUrl": "https://www.indycar.com/Standings"},
+  {"id": "wec", "name": "FIA World Endurance Championship", "shortName": "WEC", "category": "endurance", "color": "#0055A4", "standingsUrl": "https://www.fiawec.com/en/season/standings"},
+  {"id": "imsa", "name": "IMSA WeatherTech SportsCar Championship", "shortName": "IMSA", "category": "endurance", "color": "#D71920", "standingsUrl": "https://www.imsa.com/weathertech/standings/"},
+  {"id": "gtwce", "name": "GT World Challenge Europe", "shortName": "GTWC EU", "category": "gt", "color": "#F5A800"},
+  {"id": "dtm", "name": "DTM", "shortName": "DTM", "category": "gt", "color": "#00205B"},
+  {"id": "supercars", "name": "Repco Supercars Championship", "shortName": "Supercars", "category": "touring", "color": "#E2231A"},
+  {"id": "nascar-cup", "name": "NASCAR Cup Series", "shortName": "NASCAR", "category": "stock-car", "color": "#FFD100", "standingsUrl": "https://www.nascar.com/standings/nascar-cup-series/"},
+  {"id": "specials", "name": "Crown Jewel Races", "shortName": "Specials", "category": "specials", "color": "#C9A227"}
+]

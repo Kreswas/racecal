@@ -1,0 +1,211 @@
+# aliases = keys other sources use for the same circuit. Keep sorted by id.
+
+- id: albert_park
+  name: Albert Park Circuit
+  city: Melbourne
+  country: Australia
+  timezone: Australia/Melbourne
+  aliases: [melbourne]
+
+- id: bahrain
+  name: Bahrain International Circuit
+  city: Sakhir
+  country: Bahrain
+  timezone: Asia/Bahrain
+  aliases: [bahrain]
+
+- id: baku
+  name: Baku City Circuit
+  city: Baku
+  country: Azerbaijan
+  timezone: Asia/Baku
+  aliases: [azerbaijan]
+
+- id: catalunya
+  name: Circuit de Barcelona-Catalunya
+  city: Montmeló
+  country: Spain
+  timezone: Europe/Madrid
+  aliases: [spanish]  # f1calendar name
+
+- id: cota
+  name: Circuit of the Americas
+  city: Austin
+  country: USA
+  timezone: America/Chicago
+  aliases: [united-states, usa, austin]
+
+- id: daytona
+  name: Daytona International Speedway
+  city: Daytona Beach
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
+- id: gilles_villeneuve
+  name: Circuit Gilles Villeneuve
+  city: Montréal
+  country: Canada
+  timezone: America/Toronto
+  aliases: [montreal, canadian]
+
+- id: hermanos_rodriguez
+  name: Autódromo Hermanos Rodríguez
+  city: Mexico City
+  country: Mexico
+  timezone: America/Mexico_City
+  aliases: [mexico, mexican, mexico-city]
+
+- id: hungaroring
+  name: Hungaroring
+  city: Mogyoród
+  country: Hungary
+  timezone: Europe/Budapest
+  aliases: [hungarian]
+
+- id: indianapolis
+  name: Indianapolis Motor Speedway
+  city: Indianapolis
+  country: USA
+  timezone: America/Indiana/Indianapolis
+  aliases: []
+
+- id: interlagos
+  name: Autódromo José Carlos Pace
+  city: São Paulo
+  country: Brazil
+  timezone: America/Sao_Paulo
+  aliases: [sao-paulo, brazilian]
+
+- id: istanbul_park
+  name: Istanbul Park
+  city: Istanbul
+  country: Türkiye
+  timezone: Europe/Istanbul
+  aliases: [turkish, istanbul]
+
+- id: jeddah
+  name: Jeddah Corniche Circuit
+  city: Jeddah
+  country: Saudi Arabia
+  timezone: Asia/Riyadh
+  aliases: [saudi-arabian, jeddah]
+
+- id: las_vegas
+  name: Las Vegas Strip Circuit
+  city: Las Vegas
+  country: USA
+  timezone: America/Los_Angeles
+  aliases: [las-vegas]
+
+- id: le_mans
+  name: Circuit de la Sarthe
+  city: Le Mans
+  country: France
+  timezone: Europe/Paris
+  aliases: []
+
+- id: lusail
+  name: Lusail International Circuit
+  city: Lusail
+  country: Qatar
+  timezone: Asia/Qatar
+  aliases: [qatar]
+
+- id: madring
+  name: Madring
+  city: Madrid
+  country: Spain
+  timezone: Europe/Madrid
+  aliases: [spanish-grand-prix, madrid]  # f1calendar name
+
+- id: marina_bay
+  name: Marina Bay Street Circuit
+  city: Singapore
+  country: Singapore
+  timezone: Asia/Singapore
+  aliases: [singapore]
+
+- id: miami
+  name: Miami International Autodrome
+  city: Miami Gardens
+  country: USA
+  timezone: America/New_York
+  aliases: [miami]
+
+- id: monaco
+  name: Circuit de Monaco
+  city: Monte Carlo
+  country: Monaco
+  timezone: Europe/Monaco
+  aliases: [monaco]
+
+- id: monza
+  name: Autodromo Nazionale Monza
+  city: Monza
+  country: Italy
+  timezone: Europe/Rome
+  aliases: [italian]
+
+- id: mount_panorama
+  name: Mount Panorama Circuit
+  city: Bathurst
+  country: Australia
+  timezone: Australia/Sydney
+  aliases: []
+
+- id: nordschleife
+  name: Nürburgring Nordschleife
+  city: Nürburg
+  country: Germany
+  timezone: Europe/Berlin
+  aliases: []
+
+- id: portimao
+  name: Autódromo Internacional do Algarve
+  city: Portimão
+  country: Portugal
+  timezone: Europe/Lisbon
+  aliases: [portuguese]
+
+- id: red_bull_ring
+  name: Red Bull Ring
+  city: Spielberg
+  country: Austria
+  timezone: Europe/Vienna
+  aliases: [austrian]
+
+- id: shanghai
+  name: Shanghai International Circuit
+  city: Shanghai
+  country: China
+  timezone: Asia/Shanghai
+  aliases: [chinese]
+
+- id: silverstone
+  name: Silverstone Circuit
+  city: Silverstone
+  country: UK
+  timezone: Europe/London
+  aliases: [british]
+
+- id: spa
+  name: Circuit de Spa-Francorchamps
+  city: Stavelot
+  country: Belgium
+  timezone: Europe/Brussels
+  aliases: [belgian]
+
+- id: suzuka
+  name: Suzuka International Racing Course
+  city: Suzuka
+  country: Japan
+  timezone: Asia/Tokyo
+  aliases: [japanese]
+
+- id: yas_marina
+  name: Yas Marina Circuit
+  city: Abu Dhabi
+  country: UAE
+  timezone: Asia/Dubai
+  aliases: [abu-dhabi]

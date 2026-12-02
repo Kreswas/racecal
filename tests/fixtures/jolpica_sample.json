@@ -1,0 +1,37 @@
+{
+  "_comment": "Invented test data in Jolpica/Ergast format. Not a real schedule.",
+  "MRData": {
+    "RaceTable": {
+      "season": "2027",
+      "Races": [
+        {
+          "season": "2027", "round": "1", "raceName": "Test Grand Prix",
+          "Circuit": {"circuitId": "albert_park", "circuitName": "Albert Park Grand Prix Circuit",
+            "Location": {"lat": "-37.8497", "long": "144.968", "locality": "Melbourne", "country": "Australia"}},
+          "date": "2027-03-14", "time": "04:00:00Z",
+          "FirstPractice": {"date": "2027-03-12", "time": "01:30:00Z"},
+          "SecondPractice": {"date": "2027-03-12", "time": "05:00:00Z"},
+          "ThirdPractice": {"date": "2027-03-13", "time": "01:30:00Z"},
+          "Qualifying": {"date": "2027-03-13", "time": "05:00:00Z"}
+        },
+        {
+          "season": "2027", "round": "2", "raceName": "Sprint Test Grand Prix",
+          "Circuit": {"circuitId": "red_bull_ring", "circuitName": "Red Bull Ring",
+            "Location": {"lat": "47.2197", "long": "14.7647", "locality": "Spielberg", "country": "Austria"}},
+          "date": "2027-06-27", "time": "13:00:00Z",
+          "FirstPractice": {"date": "2027-06-25", "time": "10:30:00Z"},
+          "SprintQualifying": {"date": "2027-06-25", "time": "14:30:00Z"},
+          "Sprint": {"date": "2027-06-26", "time": "10:00:00Z"},
+          "Qualifying": {"date": "2027-06-26", "time": "14:00:00Z"}
+        },
+        {
+          "season": "2027", "round": "3", "raceName": "Time TBC Grand Prix, \"Night Race\"",
+          "Circuit": {"circuitId": "marina_bay", "circuitName": "Marina Bay Street Circuit",
+            "Location": {"lat": "1.2914", "long": "103.864", "locality": "Marina Bay", "country": "Singapore"}},
+          "date": "2027-10-03",
+          "Qualifying": {"date": "2027-10-02"}
+        }
+      ]
+    }
+  }
+}

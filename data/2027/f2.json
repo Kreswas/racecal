@@ -1,0 +1,386 @@
+{
+  "seriesId": "f2",
+  "season": 2027,
+  "source": "manual sources/f2/2027.yaml",
+  "generatedAt": "2026-12-02T21:37:22.280172Z",
+  "events": [
+    {
+      "id": "f2-2027-r01",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 1,
+      "name": "Sakhir",
+      "tags": [],
+      "circuit": {
+        "id": "bahrain",
+        "name": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "timezone": "Asia/Bahrain"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-12T00:00:00Z",
+          "endUtc": "2027-03-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r02",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 2,
+      "name": "Jeddah",
+      "tags": [],
+      "circuit": {
+        "id": "jeddah",
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "timezone": "Asia/Riyadh"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-19T00:00:00Z",
+          "endUtc": "2027-03-21T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r03",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 3,
+      "name": "Melbourne",
+      "tags": [],
+      "circuit": {
+        "id": "albert_park",
+        "name": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-02T00:00:00Z",
+          "endUtc": "2027-04-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r04",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 4,
+      "name": "Montréal",
+      "tags": [],
+      "circuit": {
+        "id": "gilles_villeneuve",
+        "name": "Circuit Gilles Villeneuve",
+        "city": "Montréal",
+        "country": "Canada",
+        "timezone": "America/Toronto"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-20T00:00:00Z",
+          "endUtc": "2027-05-23T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r05",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 5,
+      "name": "Monaco",
+      "tags": [],
+      "circuit": {
+        "id": "monaco",
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "timezone": "Europe/Monaco"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-03T00:00:00Z",
+          "endUtc": "2027-06-06T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r06",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 6,
+      "name": "Silverstone",
+      "tags": [],
+      "circuit": {
+        "id": "silverstone",
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-02T00:00:00Z",
+          "endUtc": "2027-07-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r07",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 7,
+      "name": "Spielberg",
+      "tags": [],
+      "circuit": {
+        "id": "red_bull_ring",
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "timezone": "Europe/Vienna"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-09T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r08",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 8,
+      "name": "Monza",
+      "tags": [],
+      "circuit": {
+        "id": "monza",
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-03T00:00:00Z",
+          "endUtc": "2027-09-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r09",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 9,
+      "name": "Madrid",
+      "tags": [],
+      "circuit": {
+        "id": "madring",
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-10T00:00:00Z",
+          "endUtc": "2027-09-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r10",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 10,
+      "name": "Baku",
+      "tags": [],
+      "circuit": {
+        "id": "baku",
+        "name": "Baku City Circuit",
+        "city": "Baku",
+        "country": "Azerbaijan",
+        "timezone": "Asia/Baku"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r10-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-24T00:00:00Z",
+          "endUtc": "2027-09-26T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r11",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 11,
+      "name": "Istanbul",
+      "tags": [],
+      "circuit": {
+        "id": "istanbul_park",
+        "name": "Istanbul Park",
+        "city": "Istanbul",
+        "country": "Türkiye",
+        "timezone": "Europe/Istanbul"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r11-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-01T00:00:00Z",
+          "endUtc": "2027-10-03T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r12",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 12,
+      "name": "Mexico City",
+      "tags": [],
+      "circuit": {
+        "id": "hermanos_rodriguez",
+        "name": "Autódromo Hermanos Rodríguez",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "timezone": "America/Mexico_City"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r12-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-29T00:00:00Z",
+          "endUtc": "2027-10-31T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r13",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 13,
+      "name": "Lusail",
+      "tags": [],
+      "circuit": {
+        "id": "lusail",
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "timezone": "Asia/Qatar"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r13-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-12-03T00:00:00Z",
+          "endUtc": "2027-12-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    },
+    {
+      "id": "f2-2027-r14",
+      "seriesId": "f2",
+      "season": 2027,
+      "round": 14,
+      "name": "Yas Marina",
+      "tags": [],
+      "circuit": {
+        "id": "yas_marina",
+        "name": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "timezone": "Asia/Dubai"
+      },
+      "sessions": [
+        {
+          "id": "f2-2027-r14-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-12-10T00:00:00Z",
+          "endUtc": "2027-12-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:21.801726Z"
+    }
+  ]
+}

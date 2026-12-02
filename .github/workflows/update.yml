@@ -1,0 +1,91 @@
+name: update
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["racecal/**", "sources/**", "data/series.json", "tests/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e ".[dev]"
+
+      - name: Test
+        run: pytest -q
+
+      - name: Update all series
+        id: update
+        run: |
+          Y=$(date -u +%Y)
+          status=0
+          python -m racecal.cli update all --season "$Y"            || status=1
+          python -m racecal.cli update all --season "$((Y + 1))"   || status=1
+          echo "failed=$status" >> "$GITHUB_OUTPUT"
+
+      - name: Commit changed data
+        run: |
+          git config user.name  "racecal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "data: scheduled update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Build feeds and site
+        run: |
+          Y=$(date -u +%Y)
+          python -m racecal.cli ics --season "$Y" "$((Y + 1))"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Report failed sources
+        if: steps.update.outputs.failed == '1'
+        run: |
+          echo "::warning::At least one source failed; see the 'Update all series' step."
+    outputs:
+      failed: ${{ steps.update.outputs.failed }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  alert:
+    needs: [build, deploy]
+    if: needs.build.outputs.failed == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "A source failed during the scheduled update (details in the build job log)."
+          exit 1

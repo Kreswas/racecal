@@ -1,0 +1,28 @@
+# Dates only, from the official calendar (16 Sep 2026). Used until Jolpica has 2027.
+series: f1
+season: 2027
+events:
+  - {round: 1,  name: Bahrain Grand Prix,        circuit: bahrain,            dates: [2027-03-12, 2027-03-14], tags: [sprint]}
+  - {round: 2,  name: Saudi Arabian Grand Prix,  circuit: jeddah,             dates: [2027-03-19, 2027-03-21]}
+  - {round: 3,  name: Australian Grand Prix,     circuit: albert_park,        dates: [2027-04-02, 2027-04-04], tags: [sprint]}
+  - {round: 4,  name: Japanese Grand Prix,       circuit: suzuka,             dates: [2027-04-09, 2027-04-11], tags: [sprint]}
+  - {round: 5,  name: Chinese Grand Prix,        circuit: shanghai,           dates: [2027-04-16, 2027-04-18]}
+  - {round: 6,  name: Miami Grand Prix,          circuit: miami,              dates: [2027-04-30, 2027-05-02]}
+  - {round: 7,  name: Canadian Grand Prix,       circuit: gilles_villeneuve,  dates: [2027-05-21, 2027-05-23], tags: [sprint]}
+  - {round: 8,  name: Monaco Grand Prix,         circuit: monaco,             dates: [2027-06-04, 2027-06-06], tags: [sprint]}
+  - {round: 9,  name: Portuguese Grand Prix,     circuit: portimao,           dates: [2027-06-18, 2027-06-20]}
+  - {round: 10, name: British Grand Prix,        circuit: silverstone,        dates: [2027-07-02, 2027-07-04], tags: [sprint]}
+  - {round: 11, name: Austrian Grand Prix,       circuit: red_bull_ring,      dates: [2027-07-09, 2027-07-11]}
+  - {round: 12, name: Belgian Grand Prix,        circuit: spa,                dates: [2027-07-23, 2027-07-25]}
+  - {round: 13, name: Hungarian Grand Prix,      circuit: hungaroring,        dates: [2027-07-30, 2027-08-01]}
+  - {round: 14, name: Italian Grand Prix,        circuit: monza,              dates: [2027-09-03, 2027-09-05], tags: [sprint]}
+  - {round: 15, name: Spanish Grand Prix,        circuit: madring,            dates: [2027-09-10, 2027-09-12]}
+  - {round: 16, name: Azerbaijan Grand Prix,     circuit: baku,               dates: [2027-09-24, 2027-09-26]}
+  - {round: 17, name: Turkish Grand Prix,        circuit: istanbul_park,      dates: [2027-10-01, 2027-10-03]}  # pending homologation
+  - {round: 18, name: Singapore Grand Prix,      circuit: marina_bay,         dates: [2027-10-08, 2027-10-10]}
+  - {round: 19, name: United States Grand Prix,  circuit: cota,               dates: [2027-10-22, 2027-10-24]}
+  - {round: 20, name: Mexico City Grand Prix,    circuit: hermanos_rodriguez, dates: [2027-10-29, 2027-10-31]}
+  - {round: 21, name: São Paulo Grand Prix,      circuit: interlagos,         dates: [2027-11-05, 2027-11-07], tags: [sprint]}
+  - {round: 22, name: Las Vegas Grand Prix,      circuit: las_vegas,          dates: [2027-11-18, 2027-11-20]}
+  - {round: 23, name: Qatar Grand Prix,          circuit: lusail,             dates: [2027-12-03, 2027-12-05], tags: [sprint]}
+  - {round: 24, name: Abu Dhabi Grand Prix,      circuit: yas_marina,         dates: [2027-12-10, 2027-12-12], tags: [sprint]}

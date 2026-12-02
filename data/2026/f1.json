@@ -1,0 +1,1434 @@
+{
+  "seriesId": "f1",
+  "season": 2026,
+  "source": "https://api.jolpi.ca/ergast/f1",
+  "generatedAt": "2026-12-02T20:46:23.104449Z",
+  "events": [
+    {
+      "id": "f1-2026-r01",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 1,
+      "name": "Australian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Albert Park Grand Prix Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r01-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-03-06T01:30:00Z",
+          "endUtc": "2026-03-06T02:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r01-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-03-06T05:00:00Z",
+          "endUtc": "2026-03-06T06:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r01-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-03-07T01:30:00Z",
+          "endUtc": "2026-03-07T02:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r01-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-03-07T05:00:00Z",
+          "endUtc": "2026-03-07T06:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r01-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-08T04:00:00Z",
+          "endUtc": "2026-03-08T06:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r02",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 2,
+      "name": "Chinese Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China",
+        "timezone": "Asia/Shanghai"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r02-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-03-13T03:30:00Z",
+          "endUtc": "2026-03-13T04:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r02-sq",
+          "type": "sprint-qualifying",
+          "name": "Sprint Qualifying",
+          "startUtc": "2026-03-13T07:30:00Z",
+          "endUtc": "2026-03-13T08:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r02-sprint",
+          "type": "sprint",
+          "name": "Sprint",
+          "startUtc": "2026-03-14T03:00:00Z",
+          "endUtc": "2026-03-14T04:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r02-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-03-14T07:00:00Z",
+          "endUtc": "2026-03-14T08:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r02-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-15T07:00:00Z",
+          "endUtc": "2026-03-15T09:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r03",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 3,
+      "name": "Japanese Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Suzuka Circuit",
+        "city": "Suzuka",
+        "country": "Japan",
+        "timezone": "Asia/Tokyo"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r03-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-03-27T02:30:00Z",
+          "endUtc": "2026-03-27T03:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r03-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-03-27T06:00:00Z",
+          "endUtc": "2026-03-27T07:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r03-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-03-28T02:30:00Z",
+          "endUtc": "2026-03-28T03:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r03-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-03-28T06:00:00Z",
+          "endUtc": "2026-03-28T07:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r03-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-03-29T05:00:00Z",
+          "endUtc": "2026-03-29T07:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r04",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 4,
+      "name": "Miami Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Miami International Autodrome",
+        "city": "Miami",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r04-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-05-01T16:00:00Z",
+          "endUtc": "2026-05-01T17:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r04-sq",
+          "type": "sprint-qualifying",
+          "name": "Sprint Qualifying",
+          "startUtc": "2026-05-01T20:30:00Z",
+          "endUtc": "2026-05-01T21:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r04-sprint",
+          "type": "sprint",
+          "name": "Sprint",
+          "startUtc": "2026-05-02T16:00:00Z",
+          "endUtc": "2026-05-02T17:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r04-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-05-02T20:00:00Z",
+          "endUtc": "2026-05-02T21:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r04-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-03T20:00:00Z",
+          "endUtc": "2026-05-03T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r05",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 5,
+      "name": "Canadian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Circuit Gilles Villeneuve",
+        "city": "Montreal",
+        "country": "Canada",
+        "timezone": "America/Toronto"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r05-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-05-22T16:30:00Z",
+          "endUtc": "2026-05-22T17:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r05-sq",
+          "type": "sprint-qualifying",
+          "name": "Sprint Qualifying",
+          "startUtc": "2026-05-22T20:30:00Z",
+          "endUtc": "2026-05-22T21:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r05-sprint",
+          "type": "sprint",
+          "name": "Sprint",
+          "startUtc": "2026-05-23T16:00:00Z",
+          "endUtc": "2026-05-23T17:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r05-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-05-23T20:00:00Z",
+          "endUtc": "2026-05-23T21:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r05-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-24T20:00:00Z",
+          "endUtc": "2026-05-24T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r06",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 6,
+      "name": "Monaco Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "timezone": "Europe/Monaco"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r06-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-06-05T11:30:00Z",
+          "endUtc": "2026-06-05T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r06-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-06-05T15:00:00Z",
+          "endUtc": "2026-06-05T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r06-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-06-06T10:30:00Z",
+          "endUtc": "2026-06-06T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r06-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-06-06T14:00:00Z",
+          "endUtc": "2026-06-06T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r06-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-07T13:00:00Z",
+          "endUtc": "2026-06-07T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r07",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 7,
+      "name": "Barcelona Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Barcelona",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r07-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-06-12T11:30:00Z",
+          "endUtc": "2026-06-12T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r07-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-06-12T15:00:00Z",
+          "endUtc": "2026-06-12T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r07-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-06-13T10:30:00Z",
+          "endUtc": "2026-06-13T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r07-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-06-13T14:00:00Z",
+          "endUtc": "2026-06-13T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r07-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-14T13:00:00Z",
+          "endUtc": "2026-06-14T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r08",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 8,
+      "name": "Austrian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "timezone": "Europe/Vienna"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r08-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-06-26T11:30:00Z",
+          "endUtc": "2026-06-26T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r08-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-06-26T15:00:00Z",
+          "endUtc": "2026-06-26T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r08-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-06-27T10:30:00Z",
+          "endUtc": "2026-06-27T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r08-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-06-27T14:00:00Z",
+          "endUtc": "2026-06-27T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r08-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-28T13:00:00Z",
+          "endUtc": "2026-06-28T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r09",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 9,
+      "name": "British Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r09-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-07-03T11:30:00Z",
+          "endUtc": "2026-07-03T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r09-sq",
+          "type": "sprint-qualifying",
+          "name": "Sprint Qualifying",
+          "startUtc": "2026-07-03T15:30:00Z",
+          "endUtc": "2026-07-03T16:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r09-sprint",
+          "type": "sprint",
+          "name": "Sprint",
+          "startUtc": "2026-07-04T11:00:00Z",
+          "endUtc": "2026-07-04T12:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r09-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-07-04T15:00:00Z",
+          "endUtc": "2026-07-04T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r09-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-05T14:00:00Z",
+          "endUtc": "2026-07-05T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r10",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 10,
+      "name": "Belgian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Spa",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r10-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-07-17T11:30:00Z",
+          "endUtc": "2026-07-17T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r10-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-07-17T15:00:00Z",
+          "endUtc": "2026-07-17T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r10-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-07-18T10:30:00Z",
+          "endUtc": "2026-07-18T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r10-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-07-18T14:00:00Z",
+          "endUtc": "2026-07-18T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r10-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-19T13:00:00Z",
+          "endUtc": "2026-07-19T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r11",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 11,
+      "name": "Hungarian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Hungaroring",
+        "city": "Budapest",
+        "country": "Hungary",
+        "timezone": "Europe/Budapest"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r11-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-07-24T11:30:00Z",
+          "endUtc": "2026-07-24T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r11-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-07-24T15:00:00Z",
+          "endUtc": "2026-07-24T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r11-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-07-25T10:30:00Z",
+          "endUtc": "2026-07-25T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r11-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-07-25T14:00:00Z",
+          "endUtc": "2026-07-25T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r11-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-26T13:00:00Z",
+          "endUtc": "2026-07-26T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r12",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 12,
+      "name": "Dutch Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Circuit Park Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands",
+        "timezone": "Europe/Amsterdam"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r12-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-08-21T10:30:00Z",
+          "endUtc": "2026-08-21T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r12-sq",
+          "type": "sprint-qualifying",
+          "name": "Sprint Qualifying",
+          "startUtc": "2026-08-21T14:30:00Z",
+          "endUtc": "2026-08-21T15:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r12-sprint",
+          "type": "sprint",
+          "name": "Sprint",
+          "startUtc": "2026-08-22T10:00:00Z",
+          "endUtc": "2026-08-22T11:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r12-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-08-22T14:00:00Z",
+          "endUtc": "2026-08-22T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r12-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-08-23T13:00:00Z",
+          "endUtc": "2026-08-23T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r13",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 13,
+      "name": "Italian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Autodromo Nazionale di Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r13-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-09-04T10:30:00Z",
+          "endUtc": "2026-09-04T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r13-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-09-04T14:00:00Z",
+          "endUtc": "2026-09-04T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r13-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-09-05T10:30:00Z",
+          "endUtc": "2026-09-05T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r13-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-09-05T14:00:00Z",
+          "endUtc": "2026-09-05T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r13-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-06T13:00:00Z",
+          "endUtc": "2026-09-06T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r14",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 14,
+      "name": "Spanish Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r14-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-09-11T11:30:00Z",
+          "endUtc": "2026-09-11T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r14-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-09-11T15:00:00Z",
+          "endUtc": "2026-09-11T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r14-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-09-12T10:30:00Z",
+          "endUtc": "2026-09-12T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r14-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-09-12T14:00:00Z",
+          "endUtc": "2026-09-12T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r14-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-13T13:00:00Z",
+          "endUtc": "2026-09-13T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r15",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 15,
+      "name": "Azerbaijan Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Baku City Circuit",
+        "city": "Baku",
+        "country": "Azerbaijan",
+        "timezone": "Asia/Baku"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r15-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-09-24T08:30:00Z",
+          "endUtc": "2026-09-24T09:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r15-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-09-24T12:00:00Z",
+          "endUtc": "2026-09-24T13:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r15-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-09-25T08:30:00Z",
+          "endUtc": "2026-09-25T09:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r15-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-09-25T12:00:00Z",
+          "endUtc": "2026-09-25T13:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r15-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-26T11:00:00Z",
+          "endUtc": "2026-09-26T13:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r16",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 16,
+      "name": "Bahrain Grand Prix in Malaysia",
+      "tags": [],
+      "circuit": {
+        "name": "Sepang International Circuit",
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r16-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-10-02T04:30:00Z",
+          "endUtc": "2026-10-02T05:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r16-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-10-02T08:00:00Z",
+          "endUtc": "2026-10-02T09:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r16-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-10-03T04:30:00Z",
+          "endUtc": "2026-10-03T05:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r16-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-10-03T08:00:00Z",
+          "endUtc": "2026-10-03T09:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r16-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-04T07:00:00Z",
+          "endUtc": "2026-10-04T09:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r17",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 17,
+      "name": "Singapore Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Marina Bay Street Circuit",
+        "city": "Marina Bay",
+        "country": "Singapore",
+        "timezone": "Asia/Singapore"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r17-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-10-09T08:30:00Z",
+          "endUtc": "2026-10-09T09:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r17-sq",
+          "type": "sprint-qualifying",
+          "name": "Sprint Qualifying",
+          "startUtc": "2026-10-09T12:30:00Z",
+          "endUtc": "2026-10-09T13:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r17-sprint",
+          "type": "sprint",
+          "name": "Sprint",
+          "startUtc": "2026-10-10T09:00:00Z",
+          "endUtc": "2026-10-10T10:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r17-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-10-10T13:00:00Z",
+          "endUtc": "2026-10-10T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r17-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-11T12:00:00Z",
+          "endUtc": "2026-10-11T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r18",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 18,
+      "name": "United States Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r18-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-10-23T17:30:00Z",
+          "endUtc": "2026-10-23T18:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r18-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-10-23T21:00:00Z",
+          "endUtc": "2026-10-23T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r18-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-10-24T17:30:00Z",
+          "endUtc": "2026-10-24T18:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r18-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-10-24T21:00:00Z",
+          "endUtc": "2026-10-24T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r18-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-25T20:00:00Z",
+          "endUtc": "2026-10-25T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r19",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 19,
+      "name": "Mexico City Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Autódromo Hermanos Rodríguez",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "timezone": "America/Mexico_City"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r19-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-10-30T18:30:00Z",
+          "endUtc": "2026-10-30T19:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r19-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-10-30T22:00:00Z",
+          "endUtc": "2026-10-30T23:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r19-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-10-31T17:30:00Z",
+          "endUtc": "2026-10-31T18:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r19-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-10-31T21:00:00Z",
+          "endUtc": "2026-10-31T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r19-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-01T20:00:00Z",
+          "endUtc": "2026-11-01T22:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r20",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 20,
+      "name": "Brazilian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Autódromo José Carlos Pace",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "timezone": "America/Sao_Paulo"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r20-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-11-06T15:30:00Z",
+          "endUtc": "2026-11-06T16:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r20-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-11-06T19:00:00Z",
+          "endUtc": "2026-11-06T20:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r20-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-11-07T14:30:00Z",
+          "endUtc": "2026-11-07T15:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r20-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-11-07T18:00:00Z",
+          "endUtc": "2026-11-07T19:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r20-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-08T17:00:00Z",
+          "endUtc": "2026-11-08T19:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r21",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 21,
+      "name": "Las Vegas Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Las Vegas Strip Street Circuit",
+        "city": "Las Vegas",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r21-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-11-20T00:30:00Z",
+          "endUtc": "2026-11-20T01:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r21-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-11-20T04:00:00Z",
+          "endUtc": "2026-11-20T05:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r21-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-11-21T00:30:00Z",
+          "endUtc": "2026-11-21T01:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r21-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-11-21T04:00:00Z",
+          "endUtc": "2026-11-21T05:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r21-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-22T04:00:00Z",
+          "endUtc": "2026-11-22T06:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r22",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 22,
+      "name": "Qatar Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "timezone": "Asia/Qatar"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r22-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-11-27T13:30:00Z",
+          "endUtc": "2026-11-27T14:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r22-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-11-27T17:00:00Z",
+          "endUtc": "2026-11-27T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r22-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-11-28T14:30:00Z",
+          "endUtc": "2026-11-28T15:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r22-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-11-28T18:00:00Z",
+          "endUtc": "2026-11-28T19:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r22-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-29T16:00:00Z",
+          "endUtc": "2026-11-29T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    },
+    {
+      "id": "f1-2026-r23",
+      "seriesId": "f1",
+      "season": 2026,
+      "round": 23,
+      "name": "Abu Dhabi Grand Prix",
+      "tags": [],
+      "circuit": {
+        "name": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "timezone": "Asia/Dubai"
+      },
+      "sessions": [
+        {
+          "id": "f1-2026-r23-fp1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2026-12-04T09:30:00Z",
+          "endUtc": "2026-12-04T10:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r23-fp2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2026-12-04T13:00:00Z",
+          "endUtc": "2026-12-04T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r23-fp3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2026-12-05T10:30:00Z",
+          "endUtc": "2026-12-05T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r23-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-12-05T14:00:00Z",
+          "endUtc": "2026-12-05T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f1-2026-r23-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-12-06T13:00:00Z",
+          "endUtc": "2026-12-06T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T20:15:22.871667Z"
+    }
+  ]
+}

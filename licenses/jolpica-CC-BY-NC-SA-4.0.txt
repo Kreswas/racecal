@@ -1,0 +1,12 @@
+Applies to F1 data obtained from the Jolpica-F1 API (https://github.com/jolpica/jolpica-f1):
+data/*/f1.json when its "source" field names Jolpica, and the matching published
+F1 feed and JSON.
+
+Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+Terms of use: https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md
+
+Changes made by racecal: converted to the racecal format, session end times
+estimated from typical session lengths, circuit time zones added.
+
+Non-commercial use only. Commercial use requires permission from Jolpica (admin@jolpi.ca).

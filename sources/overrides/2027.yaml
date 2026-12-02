@@ -1,0 +1,9 @@
+# Times are local to the track. Examples:
+# events:
+#   wec-2027-r04: {tags: [special]}
+# sessions:
+#   f2-2027-r07-sprint: {start: "2027-07-10 10:15", duration: 45m}
+#   f2-2027-r11-weekend: {status: postponed}
+
+events: {}
+sessions: {}

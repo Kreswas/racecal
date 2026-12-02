@@ -1,0 +1,676 @@
+{
+  "seriesId": "f1",
+  "season": 2027,
+  "source": "manual sources/f1/2027.yaml",
+  "generatedAt": "2026-12-02T21:41:27.695615Z",
+  "events": [
+    {
+      "id": "f1-2027-r01",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 1,
+      "name": "Bahrain Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "bahrain",
+        "name": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "timezone": "Asia/Bahrain"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-12T00:00:00Z",
+          "endUtc": "2027-03-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r02",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 2,
+      "name": "Saudi Arabian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "jeddah",
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "timezone": "Asia/Riyadh"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-19T00:00:00Z",
+          "endUtc": "2027-03-21T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r03",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 3,
+      "name": "Australian Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "albert_park",
+        "name": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-02T00:00:00Z",
+          "endUtc": "2027-04-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r04",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 4,
+      "name": "Japanese Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "suzuka",
+        "name": "Suzuka International Racing Course",
+        "city": "Suzuka",
+        "country": "Japan",
+        "timezone": "Asia/Tokyo"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-09T00:00:00Z",
+          "endUtc": "2027-04-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r05",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 5,
+      "name": "Chinese Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "shanghai",
+        "name": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China",
+        "timezone": "Asia/Shanghai"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-16T00:00:00Z",
+          "endUtc": "2027-04-18T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r06",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 6,
+      "name": "Miami Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "miami",
+        "name": "Miami International Autodrome",
+        "city": "Miami Gardens",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-30T00:00:00Z",
+          "endUtc": "2027-05-02T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r07",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 7,
+      "name": "Canadian Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "gilles_villeneuve",
+        "name": "Circuit Gilles Villeneuve",
+        "city": "Montréal",
+        "country": "Canada",
+        "timezone": "America/Toronto"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-21T00:00:00Z",
+          "endUtc": "2027-05-23T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r08",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 8,
+      "name": "Monaco Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "monaco",
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "timezone": "Europe/Monaco"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-04T00:00:00Z",
+          "endUtc": "2027-06-06T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r09",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 9,
+      "name": "Portuguese Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "portimao",
+        "name": "Autódromo Internacional do Algarve",
+        "city": "Portimão",
+        "country": "Portugal",
+        "timezone": "Europe/Lisbon"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-18T00:00:00Z",
+          "endUtc": "2027-06-20T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r10",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 10,
+      "name": "British Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "silverstone",
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r10-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-02T00:00:00Z",
+          "endUtc": "2027-07-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r11",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 11,
+      "name": "Austrian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "red_bull_ring",
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "timezone": "Europe/Vienna"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r11-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-09T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r12",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 12,
+      "name": "Belgian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "spa",
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r12-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-23T00:00:00Z",
+          "endUtc": "2027-07-25T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r13",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 13,
+      "name": "Hungarian Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "hungaroring",
+        "name": "Hungaroring",
+        "city": "Mogyoród",
+        "country": "Hungary",
+        "timezone": "Europe/Budapest"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r13-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-30T00:00:00Z",
+          "endUtc": "2027-08-01T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r14",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 14,
+      "name": "Italian Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "monza",
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r14-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-03T00:00:00Z",
+          "endUtc": "2027-09-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r15",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 15,
+      "name": "Spanish Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "madring",
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r15-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-10T00:00:00Z",
+          "endUtc": "2027-09-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r16",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 16,
+      "name": "Azerbaijan Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "baku",
+        "name": "Baku City Circuit",
+        "city": "Baku",
+        "country": "Azerbaijan",
+        "timezone": "Asia/Baku"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r16-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-24T00:00:00Z",
+          "endUtc": "2027-09-26T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r17",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 17,
+      "name": "Turkish Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "istanbul_park",
+        "name": "Istanbul Park",
+        "city": "Istanbul",
+        "country": "Türkiye",
+        "timezone": "Europe/Istanbul"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r17-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-01T00:00:00Z",
+          "endUtc": "2027-10-03T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r18",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 18,
+      "name": "Singapore Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "marina_bay",
+        "name": "Marina Bay Street Circuit",
+        "city": "Singapore",
+        "country": "Singapore",
+        "timezone": "Asia/Singapore"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r18-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-08T00:00:00Z",
+          "endUtc": "2027-10-10T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r19",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 19,
+      "name": "United States Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "cota",
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r19-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-22T00:00:00Z",
+          "endUtc": "2027-10-24T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r20",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 20,
+      "name": "Mexico City Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "hermanos_rodriguez",
+        "name": "Autódromo Hermanos Rodríguez",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "timezone": "America/Mexico_City"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r20-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-29T00:00:00Z",
+          "endUtc": "2027-10-31T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r21",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 21,
+      "name": "São Paulo Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "interlagos",
+        "name": "Autódromo José Carlos Pace",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "timezone": "America/Sao_Paulo"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r21-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-11-05T00:00:00Z",
+          "endUtc": "2027-11-07T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r22",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 22,
+      "name": "Las Vegas Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "las_vegas",
+        "name": "Las Vegas Strip Circuit",
+        "city": "Las Vegas",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r22-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-11-18T00:00:00Z",
+          "endUtc": "2027-11-20T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r23",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 23,
+      "name": "Qatar Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "lusail",
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "timezone": "Asia/Qatar"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r23-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-12-03T00:00:00Z",
+          "endUtc": "2027-12-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    },
+    {
+      "id": "f1-2027-r24",
+      "seriesId": "f1",
+      "season": 2027,
+      "round": 24,
+      "name": "Abu Dhabi Grand Prix",
+      "tags": [
+        "sprint"
+      ],
+      "circuit": {
+        "id": "yas_marina",
+        "name": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "timezone": "Asia/Dubai"
+      },
+      "sessions": [
+        {
+          "id": "f1-2027-r24-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-12-10T00:00:00Z",
+          "endUtc": "2027-12-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:41:27.411586Z"
+    }
+  ]
+}

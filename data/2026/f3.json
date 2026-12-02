@@ -1,0 +1,494 @@
+{
+  "seriesId": "f3",
+  "season": 2026,
+  "source": "f1calendar https://raw.githubusercontent.com/sportstimes/f1/main/_db/f3/2026.json",
+  "generatedAt": "2026-12-02T21:37:20.563195Z",
+  "events": [
+    {
+      "id": "f3-2026-r01",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 1,
+      "name": "Melbourne",
+      "tags": [],
+      "circuit": {
+        "id": "albert_park",
+        "name": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r01-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-03-05T21:50:00Z",
+          "endUtc": "2026-03-05T22:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r01-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-03-06T03:00:00Z",
+          "endUtc": "2026-03-06T03:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r01-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-03-07T00:15:00Z",
+          "endUtc": "2026-03-07T00:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r01-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-03-07T21:50:00Z",
+          "endUtc": "2026-03-07T22:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r02",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 2,
+      "name": "Monte Carlo",
+      "tags": [],
+      "circuit": {
+        "id": "monaco",
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "timezone": "Europe/Monaco"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r02-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-04T11:25:00Z",
+          "endUtc": "2026-06-04T12:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r02-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-06-05T09:05:00Z",
+          "endUtc": "2026-06-05T09:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r02-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-06-06T08:45:00Z",
+          "endUtc": "2026-06-06T09:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r02-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-06-07T05:45:00Z",
+          "endUtc": "2026-06-07T06:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r03",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 3,
+      "name": "Catalunya",
+      "tags": [],
+      "circuit": {
+        "id": "catalunya",
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r03-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-12T07:55:00Z",
+          "endUtc": "2026-06-12T08:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r03-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-06-12T13:00:00Z",
+          "endUtc": "2026-06-12T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r03-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-06-13T08:05:00Z",
+          "endUtc": "2026-06-13T08:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r03-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-06-14T06:40:00Z",
+          "endUtc": "2026-06-14T07:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r04",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 4,
+      "name": "Spielberg",
+      "tags": [],
+      "circuit": {
+        "id": "red_bull_ring",
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "timezone": "Europe/Vienna"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r04-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-06-26T07:55:00Z",
+          "endUtc": "2026-06-26T08:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r04-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-06-26T13:00:00Z",
+          "endUtc": "2026-06-26T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r04-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-06-27T08:05:00Z",
+          "endUtc": "2026-06-27T08:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r04-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-06-28T06:40:00Z",
+          "endUtc": "2026-06-28T07:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r05",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 5,
+      "name": "Silverstone",
+      "tags": [],
+      "circuit": {
+        "id": "silverstone",
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r05-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-07-03T07:50:00Z",
+          "endUtc": "2026-07-03T08:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r05-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-07-03T13:00:00Z",
+          "endUtc": "2026-07-03T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r05-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-07-04T08:35:00Z",
+          "endUtc": "2026-07-04T09:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r05-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-07-05T07:25:00Z",
+          "endUtc": "2026-07-05T08:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r06",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 6,
+      "name": "Spa-Francorchamps",
+      "tags": [],
+      "circuit": {
+        "id": "spa",
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r06-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-07-17T07:55:00Z",
+          "endUtc": "2026-07-17T08:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r06-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-07-17T13:00:00Z",
+          "endUtc": "2026-07-17T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r06-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-07-18T08:00:00Z",
+          "endUtc": "2026-07-18T08:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r06-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-07-19T06:30:00Z",
+          "endUtc": "2026-07-19T07:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r07",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 7,
+      "name": "Budapest",
+      "tags": [],
+      "circuit": {
+        "id": "hungaroring",
+        "name": "Hungaroring",
+        "city": "Mogyoród",
+        "country": "Hungary",
+        "timezone": "Europe/Budapest"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r07-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-07-24T07:55:00Z",
+          "endUtc": "2026-07-24T08:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r07-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-07-24T13:00:00Z",
+          "endUtc": "2026-07-24T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r07-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-07-25T08:05:00Z",
+          "endUtc": "2026-07-25T08:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r07-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-07-26T06:40:00Z",
+          "endUtc": "2026-07-26T07:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r08",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 8,
+      "name": "Monza",
+      "tags": [],
+      "circuit": {
+        "id": "monza",
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r08-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-09-04T06:35:00Z",
+          "endUtc": "2026-09-04T07:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r08-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-09-04T12:00:00Z",
+          "endUtc": "2026-09-04T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r08-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-09-05T07:30:00Z",
+          "endUtc": "2026-09-05T08:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r08-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-09-06T06:15:00Z",
+          "endUtc": "2026-09-06T07:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    },
+    {
+      "id": "f3-2026-r09",
+      "seriesId": "f3",
+      "season": 2026,
+      "round": 9,
+      "name": "Madrid",
+      "tags": [],
+      "circuit": {
+        "id": "madring",
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "f3-2026-r09-fp",
+          "type": "practice",
+          "name": "Practice",
+          "startUtc": "2026-09-11T07:55:00Z",
+          "endUtc": "2026-09-11T08:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r09-quali",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2026-09-11T16:25:00Z",
+          "endUtc": "2026-09-11T16:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r09-sprint",
+          "type": "sprint",
+          "name": "Sprint Race",
+          "startUtc": "2026-09-12T09:05:00Z",
+          "endUtc": "2026-09-12T09:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "f3-2026-r09-feature",
+          "type": "race",
+          "name": "Feature Race",
+          "startUtc": "2026-09-13T07:45:00Z",
+          "endUtc": "2026-09-13T08:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T21:37:19.941140Z"
+    }
+  ]
+}
