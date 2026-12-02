@@ -59,18 +59,19 @@ def cmd_ics(args: argparse.Namespace) -> int:
     out = OUT_DIR / "ics"
     out.mkdir(parents=True, exist_ok=True)
     everything = []
+    feeds: list[tuple[str, str]] = []
     for sid, s in series.items():
         pairs = []
         for season in seasons:
             sf = store.load_season(store.season_path(DATA_DIR, season, sid))
             if sf is not None:
                 pairs += [(s, e) for e in sf.events]
-        if not pairs:
-            continue
         everything += pairs
+        if not pairs or sid == "specials":  # the specials series only feeds specials.ics
+            continue
         (out / f"{sid}.ics").write_text(ics.build_calendar(s.shortName, pairs), encoding="utf-8", newline="")
+        feeds.append((sid, s.name))
         print(f"wrote ics/{sid}.ics ({sum(len(e.sessions) for _, e in pairs)} sessions, seasons {seasons})")
-    feeds = [(sid, s.name) for sid, s in series.items() if (out / f"{sid}.ics").exists()]
     specials = [(s, e) for s, e in everything if e.is_special]
     if specials:
         (out / "specials.ics").write_text(ics.build_calendar("Crown Jewels", specials), encoding="utf-8", newline="")

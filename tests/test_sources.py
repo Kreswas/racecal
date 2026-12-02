@@ -1,4 +1,5 @@
 import json
+import re
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
@@ -201,3 +202,22 @@ sessions:
     assert spielberg.is_special
     assert events[8].sessions[-1].status == Status.cancelled
     assert any("f2-2026-r99-feature" in w for w in ctx.warnings)
+
+
+def test_index_lists_each_feed_once(tmp_path, monkeypatch):
+    from racecal import cli
+    data = tmp_path / "data"; (data / "2027").mkdir(parents=True)
+    shutil.copy(ROOT / "data" / "series.json", data / "series.json")
+    c = Context(root=ROOT, circuits=CircuitRegistry.load(ROOT / "sources" / "circuits.yaml"), now=NOW)
+    for sid in ("indycar", "f2"):
+        r = manual.load(sid, 2027, c)
+        from racecal import store
+        store.write_season(data, sid, 2027, r.source, r.events)
+    monkeypatch.setattr(cli, "DATA_DIR", data)
+    monkeypatch.setattr(cli, "OUT_DIR", tmp_path / "public")
+    (tmp_path / "public" / "ics").mkdir(parents=True)
+    (tmp_path / "public" / "ics" / "old.ics").write_text("stale")
+    cli.cmd_ics(type("A", (), {"season": [2027]})())
+    html = (tmp_path / "public" / "index.html").read_text(encoding="utf-8")
+    feeds = re.findall(r'data-feed="([^"]+)"', html)
+    assert feeds == ["ics/f2.ics", "ics/indycar.ics", "ics/specials.ics"]

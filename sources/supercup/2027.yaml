@@ -1,0 +1,12 @@
+# Dates only, from the official calendar on racing.porsche.com. Runs on F1 weekends.
+series: supercup
+season: 2027
+events:
+  - {round: 1, name: Monaco,     circuit: monaco,        dates: [2027-06-03, 2027-06-06]}
+  - {round: 2, name: Portimão,   circuit: portimao,      dates: [2027-06-18, 2027-06-20]}
+  - {round: 3, name: Spielberg,  circuit: red_bull_ring, dates: [2027-07-09, 2027-07-11]}
+  - {round: 4, name: Spa,        circuit: spa,           dates: [2027-07-23, 2027-07-25]}
+  - {round: 5, name: Budapest,   circuit: hungaroring,   dates: [2027-07-30, 2027-08-01]}
+  - {round: 6, name: Monza,      circuit: monza,         dates: [2027-09-03, 2027-09-05]}
+  - {round: 7, name: Madrid,     circuit: madring,       dates: [2027-09-10, 2027-09-12]}
+  - {round: 8, name: Istanbul,   circuit: istanbul_park, dates: [2027-10-01, 2027-10-03]}

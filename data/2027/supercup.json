@@ -1,0 +1,224 @@
+{
+  "seriesId": "supercup",
+  "season": 2027,
+  "source": "manual sources/supercup/2027.yaml",
+  "generatedAt": "2026-12-02T22:13:09.430414Z",
+  "events": [
+    {
+      "id": "supercup-2027-r01",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 1,
+      "name": "Monaco",
+      "tags": [],
+      "circuit": {
+        "id": "monaco",
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "timezone": "Europe/Monaco"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-03T00:00:00Z",
+          "endUtc": "2027-06-06T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r02",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 2,
+      "name": "Portimão",
+      "tags": [],
+      "circuit": {
+        "id": "portimao",
+        "name": "Autódromo Internacional do Algarve",
+        "city": "Portimão",
+        "country": "Portugal",
+        "timezone": "Europe/Lisbon"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-18T00:00:00Z",
+          "endUtc": "2027-06-20T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r03",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 3,
+      "name": "Spielberg",
+      "tags": [],
+      "circuit": {
+        "id": "red_bull_ring",
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "timezone": "Europe/Vienna"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-09T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r04",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 4,
+      "name": "Spa",
+      "tags": [],
+      "circuit": {
+        "id": "spa",
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-23T00:00:00Z",
+          "endUtc": "2027-07-25T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r05",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 5,
+      "name": "Budapest",
+      "tags": [],
+      "circuit": {
+        "id": "hungaroring",
+        "name": "Hungaroring",
+        "city": "Mogyoród",
+        "country": "Hungary",
+        "timezone": "Europe/Budapest"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-30T00:00:00Z",
+          "endUtc": "2027-08-01T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r06",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 6,
+      "name": "Monza",
+      "tags": [],
+      "circuit": {
+        "id": "monza",
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-03T00:00:00Z",
+          "endUtc": "2027-09-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r07",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 7,
+      "name": "Madrid",
+      "tags": [],
+      "circuit": {
+        "id": "madring",
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-10T00:00:00Z",
+          "endUtc": "2027-09-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    },
+    {
+      "id": "supercup-2027-r08",
+      "seriesId": "supercup",
+      "season": 2027,
+      "round": 8,
+      "name": "Istanbul",
+      "tags": [],
+      "circuit": {
+        "id": "istanbul_park",
+        "name": "Istanbul Park",
+        "city": "Istanbul",
+        "country": "Türkiye",
+        "timezone": "Europe/Istanbul"
+      },
+      "sessions": [
+        {
+          "id": "supercup-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-01T00:00:00Z",
+          "endUtc": "2027-10-03T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:13:09.412504Z"
+    }
+  ]
+}
