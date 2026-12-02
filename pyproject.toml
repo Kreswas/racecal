@@ -12,6 +12,7 @@ dependencies = [
     "pydantic>=2.6",
     "timezonefinder>=6.5",
     "pyyaml>=6.0",
+    "beautifulsoup4>=4.12",
     "tzdata",   # Windows has no system time zone database; zoneinfo needs this there
 ]
 

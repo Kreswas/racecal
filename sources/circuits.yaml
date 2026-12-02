@@ -35,6 +35,13 @@
   timezone: America/Chicago
   aliases: []
 
+- id: brands_hatch
+  name: Brands Hatch
+  city: West Kingsdown
+  country: UK
+  timezone: Europe/London
+  aliases: [brands-hatch]
+
 - id: catalunya
   name: Circuit de Barcelona-Catalunya
   city: Montmeló
@@ -96,7 +103,7 @@
   city: Mogyoród
   country: Hungary
   timezone: Europe/Budapest
-  aliases: [hungarian]
+  aliases: [hungarian, Budapest]
 
 - id: imola
   name: Autodromo Enzo e Dino Ferrari
@@ -175,6 +182,13 @@
   timezone: Europe/Madrid
   aliases: [spanish-grand-prix, madrid]  # f1calendar name
 
+- id: magny_cours
+  name: Circuit de Nevers Magny-Cours
+  city: Magny-Cours
+  country: France
+  timezone: Europe/Paris
+  aliases: [magny-cours]
+
 - id: marina_bay
   name: Marina Bay Street Circuit
   city: Singapore
@@ -208,6 +222,13 @@
   city: West Allis
   country: USA
   timezone: America/Chicago
+  aliases: []
+
+- id: misano
+  name: Misano World Circuit
+  city: Misano Adriatico
+  country: Italy
+  timezone: Europe/Rome
   aliases: []
 
 - id: monaco
@@ -244,6 +265,20 @@
   country: Germany
   timezone: Europe/Berlin
   aliases: []
+
+- id: nurburgring
+  name: Nürburgring GP-Strecke
+  city: Nürburg
+  country: Germany
+  timezone: Europe/Berlin
+  aliases: [nürburgring]
+
+- id: paul_ricard
+  name: Circuit Paul Ricard
+  city: Le Castellet
+  country: France
+  timezone: Europe/Paris
+  aliases: [circuit-paul-ricard]
 
 - id: phoenix
   name: Phoenix Raceway
@@ -320,7 +355,7 @@
   city: Stavelot
   country: Belgium
   timezone: Europe/Brussels
-  aliases: [belgian, "Spa-Francorchamps"]
+  aliases: [belgian, "Spa-Francorchamps", crowdstrike-24-hours-of-spa, "24 Hours of Spa"]
 
 - id: st_petersburg
   name: Streets of St. Petersburg

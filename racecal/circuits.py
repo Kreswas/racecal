@@ -21,7 +21,7 @@ class CircuitRegistry:
             ZoneInfo(e["timezone"])  # validates the name
             c = Circuit(id=e["id"], name=e["name"], city=e.get("city"),
                         country=e["country"], timezone=e["timezone"])
-            for key in dict.fromkeys([e["id"], *e.get("aliases", [])]):
+            for key in dict.fromkeys(k.casefold() for k in [e["id"], *e.get("aliases", [])]):
                 if key in self._by_key:
                     raise ValueError(f"circuits.yaml: key '{key}' used twice")
                 self._by_key[key] = c
@@ -32,12 +32,12 @@ class CircuitRegistry:
 
     def get(self, key: str) -> Circuit:
         try:
-            return self._by_key[key]
+            return self._by_key[key.casefold()]
         except KeyError:
             raise UnknownCircuit(f"circuit '{key}' is not in sources/circuits.yaml") from None
 
     def find(self, key: str) -> Circuit | None:
-        return self._by_key.get(key)
+        return self._by_key.get(key.casefold())
 
     def find_by_name(self, name: str) -> Circuit | None:
         wanted = name.casefold().strip()
