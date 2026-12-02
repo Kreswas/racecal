@@ -14,13 +14,15 @@ ROOT = Path(__file__).resolve().parent.parent
 NOW = datetime(2026, 12, 2, 20, 0, tzinfo=timezone.utc)
 
 
-def card(path, name, texts, start, end):
+def card(path, name, texts, start, end, broken=False):
     s = "".join(f'<span class="calendar__date-{k}">{v}</span>' for k, v in (("number", start[0]), ("month", start[1]), ("year", start[2])))
     e = "".join(f'<span class="calendar__date-{k}">{v}</span>' for k, v in (("number", end[0]), ("month", end[1]), ("year", end[2])))
     t = "".join(f'<span class="calendar__race-text">{x}</span>' for x in texts)
-    return (f'<li class="calendar__list-item"><div class="calendar__date"><div class="calendar__date-start">{s}</div>'
-            f'<div class="calendar__date-end">{e}</div></div><h3 class="calendar__race-header">{name}</h3>{t}'
-            f'<a href="{path}">Event Info</a><a href="/feed/get_event_calendar?meeting_id=1">Save Date</a></li>')
+    head = (f'<li class="calendar__list-item"><div class="calendar__summary"><div class="calendar__date">'
+            f'<div class="calendar__date-start">{s}</div><div class="calendar__date-end">{e}</div></div>'
+            f'<div class="calendar__details"><h3 class="calendar__race-header">{name}</h3>{t}</div></div>'
+            f'<div class="calendar__footer"><ul><li class="calendar__footer-list-item"><a href="{path}">Event Info</a></li></ul>')
+    return head if broken else head + "</div></li>"   # the real 2026 test-day card lacks its closing tags
 
 
 def calendar(year, cards):
@@ -37,7 +39,7 @@ def timetable(days):
 
 
 CAL_2026 = calendar(2026, [
-    card("/event/244/official-test-days", "Official Test Days - Prologue", ["Test Day"], ("08", "APR", "2026"), ("09", "APR", "2026")),
+    card("/event/244/official-test-days", "Official Test Days - Prologue", ["Test Day"], ("08", "APR", "2026"), ("09", "APR", "2026"), broken=True),
     card("/event/246/circuit-paul-ricard", "Circuit Paul Ricard", ["Round 1", "GT World Challenge Europe Endurance Cup"], ("10", "APR", "2026"), ("12", "APR", "2026")),
     card("/event/247/brands-hatch", "Brands Hatch", ["Round 2", "GT World Challenge Europe Sprint Cup"], ("02", "MAY", "2026"), ("03", "MAY", "2026")),
     card("/event/249/crowdstrike-24-hours-of-spa", "CrowdStrike 24 Hours of Spa", ["Round 4", "GT World Challenge Europe Endurance Cup"], ("23", "JUN", "2026"), ("28", "JUN", "2026")),

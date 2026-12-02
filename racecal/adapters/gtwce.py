@@ -67,8 +67,7 @@ def load(series_id: str, season: int, ctx: Context) -> Result | None:
     return Result(events, f"gt-world-challenge-europe.com {BASE_URL}/calendar (season {season})") if events else None
 
 
-def _card_date(li, which: str) -> date | None:
-    box = li.select_one(f".calendar__date-{which}")
+def _card_date(box) -> date | None:
     if box is None:
         return None
     parts = [s.get_text(strip=True) for s in box.find_all("span")]
@@ -80,18 +79,21 @@ def _card_date(li, which: str) -> date | None:
 
 
 def parse_calendar(html: str, season: int) -> list[Card]:
+    """Cards are read starting from each heading, not from the <li>: some cards on the site
+    are missing their closing tags, which makes a parser nest the next card inside them."""
     soup = BeautifulSoup(html, "html.parser")
     title = soup.title.get_text() if soup.title else ""
     if str(season) not in title:
         return []          # the site falls back to the current season for unknown ones
     cards = []
-    for li in soup.select("li.calendar__list-item"):
-        texts = [s.get_text(strip=True) for s in li.select(".calendar__race-text")]
+    for header in soup.select(".calendar__race-header"):
+        details = header.find_parent(class_="calendar__details") or header.parent
+        texts = [s.get_text(strip=True) for s in details.select(".calendar__race-text")]
         rnd = next((int(m[1]) for t in texts if (m := _ROUND_RE.search(t))), None)
-        link = li.find("a", href=_EVENT_RE)
-        header = li.select_one(".calendar__race-header")
-        first, last = _card_date(li, "start"), _card_date(li, "end")
-        if rnd is None or not link or not header or not first:
+        link = header.find_next("a", href=_EVENT_RE)
+        first = _card_date(header.find_previous(class_="calendar__date-start"))
+        last = _card_date(header.find_previous(class_="calendar__date-end"))
+        if rnd is None or not link or not first:
             continue
         cup = "sprint" if any("sprint" in t.lower() for t in texts) else "endurance"
         cards.append(Card(link["href"], _EVENT_RE.match(link["href"])[1], header.get_text(strip=True),
