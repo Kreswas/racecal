@@ -1,0 +1,757 @@
+{
+  "seriesId": "wec",
+  "season": 2026,
+  "source": "fiawec.com https://www.fiawec.com/en/season/2026",
+  "generatedAt": "2026-12-02T22:26:51.660238Z",
+  "events": [
+    {
+      "id": "wec-2026-r01",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 1,
+      "name": "6 Hours of Imola",
+      "tags": [],
+      "circuit": {
+        "id": "imola",
+        "name": "Autodromo Enzo e Dino Ferrari",
+        "city": "Imola",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r01-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-04-17T08:15:00Z",
+          "endUtc": "2026-04-17T09:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-04-17T13:15:00Z",
+          "endUtc": "2026-04-17T14:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-04-18T08:30:00Z",
+          "endUtc": "2026-04-18T10:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-04-18T12:30:00Z",
+          "endUtc": "2026-04-18T12:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-04-18T12:50:00Z",
+          "endUtc": "2026-04-18T13:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-04-18T13:10:00Z",
+          "endUtc": "2026-04-18T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-04-18T13:30:00Z",
+          "endUtc": "2026-04-18T13:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r01-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-04-19T11:00:00Z",
+          "endUtc": "2026-04-19T17:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r02",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 2,
+      "name": "TotalEnergies 6 Hours of Spa-Francorchamps",
+      "tags": [],
+      "circuit": {
+        "id": "spa",
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r02-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-05-07T09:00:00Z",
+          "endUtc": "2026-05-07T10:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-05-07T13:40:00Z",
+          "endUtc": "2026-05-07T15:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-05-08T08:10:00Z",
+          "endUtc": "2026-05-08T09:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-05-08T12:30:00Z",
+          "endUtc": "2026-05-08T12:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-05-08T12:55:00Z",
+          "endUtc": "2026-05-08T13:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-05-08T13:20:00Z",
+          "endUtc": "2026-05-08T13:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-05-08T13:45:00Z",
+          "endUtc": "2026-05-08T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r02-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-05-09T12:00:00Z",
+          "endUtc": "2026-05-09T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r03",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 3,
+      "name": "24 Hours of Le Mans",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "le_mans",
+        "name": "Circuit de la Sarthe",
+        "city": "Le Mans",
+        "country": "France",
+        "timezone": "Europe/Paris"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r03-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-06-10T12:00:00Z",
+          "endUtc": "2026-06-10T13:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-qualifying-lmp2-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMP2 & LMGT3)",
+          "startUtc": "2026-06-10T16:45:00Z",
+          "endUtc": "2026-06-10T17:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-06-10T17:30:00Z",
+          "endUtc": "2026-06-10T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-06-10T20:00:00Z",
+          "endUtc": "2026-06-10T21:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-06-11T12:45:00Z",
+          "endUtc": "2026-06-11T14:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-hyperpole-1-lmp2-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole 1 (LMP2 & LMGT3)",
+          "startUtc": "2026-06-11T18:00:00Z",
+          "endUtc": "2026-06-11T18:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-hyperpole-2-lmp2-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole 2 (LMP2 & LMGT3)",
+          "startUtc": "2026-06-11T18:35:00Z",
+          "endUtc": "2026-06-11T18:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-hyperpole-1-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole 1 (HYPERCAR)",
+          "startUtc": "2026-06-11T19:05:00Z",
+          "endUtc": "2026-06-11T19:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-hyperpole-2-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole 2 (HYPERCAR)",
+          "startUtc": "2026-06-11T19:40:00Z",
+          "endUtc": "2026-06-11T19:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-free-practice-4",
+          "type": "practice",
+          "name": "Free Practice 4",
+          "startUtc": "2026-06-11T21:00:00Z",
+          "endUtc": "2026-06-11T22:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-warm-up",
+          "type": "warmup",
+          "name": "Warm-up",
+          "startUtc": "2026-06-13T10:00:00Z",
+          "endUtc": "2026-06-13T10:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r03-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-06-13T14:00:00Z",
+          "endUtc": "2026-06-14T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r04",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 4,
+      "name": "ROLEX 6 Hours of São Paulo",
+      "tags": [],
+      "circuit": {
+        "id": "interlagos",
+        "name": "Autódromo José Carlos Pace",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "timezone": "America/Sao_Paulo"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r04-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-07-10T14:00:00Z",
+          "endUtc": "2026-07-10T15:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-07-10T18:50:00Z",
+          "endUtc": "2026-07-10T20:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-07-11T13:10:00Z",
+          "endUtc": "2026-07-11T14:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-07-11T17:30:00Z",
+          "endUtc": "2026-07-11T17:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-07-11T17:50:00Z",
+          "endUtc": "2026-07-11T18:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-07-11T18:10:00Z",
+          "endUtc": "2026-07-11T18:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-07-11T18:30:00Z",
+          "endUtc": "2026-07-11T18:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r04-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-07-12T14:30:00Z",
+          "endUtc": "2026-07-12T20:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r05",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 5,
+      "name": "Lone Star Le Mans",
+      "tags": [],
+      "circuit": {
+        "id": "cota",
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r05-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2026-09-04T00:00:00Z",
+          "endUtc": "2026-09-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-09-04T16:30:00Z",
+          "endUtc": "2026-09-04T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-09-05T16:00:00Z",
+          "endUtc": "2026-09-05T17:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-09-05T20:00:00Z",
+          "endUtc": "2026-09-05T20:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-09-05T20:20:00Z",
+          "endUtc": "2026-09-05T20:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-09-05T20:40:00Z",
+          "endUtc": "2026-09-05T21:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-06T18:00:00Z",
+          "endUtc": "2026-09-07T00:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r06",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 6,
+      "name": "6 Hours of Fuji",
+      "tags": [],
+      "circuit": {
+        "id": "fuji",
+        "name": "Fuji Speedway",
+        "city": "Oyama",
+        "country": "Japan",
+        "timezone": "Asia/Tokyo"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r06-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-09-25T01:15:00Z",
+          "endUtc": "2026-09-25T02:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-09-25T05:30:00Z",
+          "endUtc": "2026-09-25T07:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-09-26T00:30:00Z",
+          "endUtc": "2026-09-26T02:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-09-26T05:00:00Z",
+          "endUtc": "2026-09-26T05:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-09-26T05:20:00Z",
+          "endUtc": "2026-09-26T05:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-09-26T05:40:00Z",
+          "endUtc": "2026-09-26T06:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-09-26T06:00:00Z",
+          "endUtc": "2026-09-26T06:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r06-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-09-27T02:00:00Z",
+          "endUtc": "2026-09-27T08:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r07",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 7,
+      "name": "6 Hours of Barcelona",
+      "tags": [],
+      "circuit": {
+        "id": "catalunya",
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "timezone": "Europe/Madrid"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r07-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-10-16T09:30:00Z",
+          "endUtc": "2026-10-16T11:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-10-16T14:30:00Z",
+          "endUtc": "2026-10-16T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-free-practice-3-lmgt3",
+          "type": "practice",
+          "name": "Free Practice 3 (LMGT3)",
+          "startUtc": "2026-10-17T06:50:00Z",
+          "endUtc": "2026-10-17T08:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-10-17T09:50:00Z",
+          "endUtc": "2026-10-17T10:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-10-17T10:10:00Z",
+          "endUtc": "2026-10-17T10:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-free-practice-3-hypercar",
+          "type": "practice",
+          "name": "Free Practice 3 (Hypercar)",
+          "startUtc": "2026-10-17T10:40:00Z",
+          "endUtc": "2026-10-17T12:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-10-17T13:40:00Z",
+          "endUtc": "2026-10-17T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-10-17T14:00:00Z",
+          "endUtc": "2026-10-17T14:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r07-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-10-18T10:00:00Z",
+          "endUtc": "2026-10-18T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    },
+    {
+      "id": "wec-2026-r08",
+      "seriesId": "wec",
+      "season": 2026,
+      "round": 8,
+      "name": "6 Hours of Monza",
+      "tags": [],
+      "circuit": {
+        "id": "monza",
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "wec-2026-r08-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2026-11-06T00:00:00Z",
+          "endUtc": "2026-11-07T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-11-06T13:30:00Z",
+          "endUtc": "2026-11-06T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-qualifying-lmgt3",
+          "type": "qualifying",
+          "name": "Qualifying (LMGT3)",
+          "startUtc": "2026-11-07T13:20:00Z",
+          "endUtc": "2026-11-07T13:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-hyperpole-lmgt3",
+          "type": "qualifying",
+          "name": "Hyperpole (LMGT3)",
+          "startUtc": "2026-11-07T13:40:00Z",
+          "endUtc": "2026-11-07T13:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-qualifying-hypercar",
+          "type": "qualifying",
+          "name": "Qualifying (HYPERCAR)",
+          "startUtc": "2026-11-07T14:00:00Z",
+          "endUtc": "2026-11-07T14:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-11-07T14:20:00Z",
+          "endUtc": "2026-11-07T14:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2026-11-08T10:00:00Z",
+          "endUtc": "2026-11-08T16:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:34.268068Z"
+    }
+  ]
+}

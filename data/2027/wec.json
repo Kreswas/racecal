@@ -1,0 +1,298 @@
+{
+  "seriesId": "wec",
+  "season": 2027,
+  "source": "fiawec.com https://www.fiawec.com/en/season/2027",
+  "generatedAt": "2026-12-02T22:27:09.845246Z",
+  "events": [
+    {
+      "id": "wec-2027-r01",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 1,
+      "name": "Qatar 1812km",
+      "tags": [],
+      "circuit": {
+        "id": "lusail",
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "timezone": "Asia/Qatar"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r01-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2027-03-25T00:00:00Z",
+          "endUtc": "2027-03-26T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2027-r01-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-03-27T10:00:00Z",
+          "endUtc": "2027-03-27T20:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r02",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 2,
+      "name": "6 Hours of Imola",
+      "tags": [],
+      "circuit": {
+        "id": "imola",
+        "name": "Autodromo Enzo e Dino Ferrari",
+        "city": "Imola",
+        "country": "Italy",
+        "timezone": "Europe/Rome"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r02-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2027-04-09T00:00:00Z",
+          "endUtc": "2027-04-10T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2027-r02-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-04-11T11:00:00Z",
+          "endUtc": "2027-04-11T17:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r03",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 3,
+      "name": "6 Hours of Silverstone",
+      "tags": [],
+      "circuit": {
+        "id": "silverstone",
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r03-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2027-04-23T00:00:00Z",
+          "endUtc": "2027-04-24T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2027-r03-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-04-25T12:00:00Z",
+          "endUtc": "2027-04-25T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r04",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 4,
+      "name": "TotalEnergies 6 Hours of Spa-Francorchamps",
+      "tags": [],
+      "circuit": {
+        "id": "spa",
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "timezone": "Europe/Brussels"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r04-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2027-05-13T00:00:00Z",
+          "endUtc": "2027-05-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2027-r04-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-05-15T12:00:00Z",
+          "endUtc": "2027-05-15T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r05",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 5,
+      "name": "24 Hours of Le Mans",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "le_mans",
+        "name": "Circuit de la Sarthe",
+        "city": "Le Mans",
+        "country": "France",
+        "timezone": "Europe/Paris"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r05-weekend",
+          "type": "other",
+          "name": "Practice & qualifying",
+          "startUtc": "2027-06-06T00:00:00Z",
+          "endUtc": "2027-06-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2027-r05-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-06-12T14:00:00Z",
+          "endUtc": "2027-06-13T14:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r06",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 6,
+      "name": "ROLEX 6 Hours of São Paulo",
+      "tags": [],
+      "circuit": {
+        "id": "interlagos",
+        "name": "Autódromo José Carlos Pace",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "timezone": "America/Sao_Paulo"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-09T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r07",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 7,
+      "name": "Lone Star Le Mans",
+      "tags": [],
+      "circuit": {
+        "id": "cota",
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-10T00:00:00Z",
+          "endUtc": "2027-09-12T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r08",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 8,
+      "name": "6 Hours of Fuji",
+      "tags": [],
+      "circuit": {
+        "id": "fuji",
+        "name": "Fuji Speedway",
+        "city": "Oyama",
+        "country": "Japan",
+        "timezone": "Asia/Tokyo"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-24T00:00:00Z",
+          "endUtc": "2027-09-26T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    },
+    {
+      "id": "wec-2027-r09",
+      "seriesId": "wec",
+      "season": 2027,
+      "round": 9,
+      "name": "Bapco Energies 8 Hours of Bahrain",
+      "tags": [],
+      "circuit": {
+        "id": "bahrain",
+        "name": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "timezone": "Asia/Bahrain"
+      },
+      "sessions": [
+        {
+          "id": "wec-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-11-04T00:00:00Z",
+          "endUtc": "2027-11-06T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:26:52.043595Z"
+    }
+  ]
+}
