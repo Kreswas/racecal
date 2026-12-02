@@ -1,0 +1,388 @@
+{
+  "seriesId": "supercars",
+  "season": 2027,
+  "source": "manual sources/supercars/2027.yaml",
+  "generatedAt": "2026-12-02T23:13:59.105595Z",
+  "events": [
+    {
+      "id": "supercars-2027-r01",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 1,
+      "name": "Sydney Super 440",
+      "tags": [],
+      "circuit": {
+        "id": "sydney_motorsport_park",
+        "name": "Sydney Motorsport Park",
+        "city": "Eastern Creek",
+        "country": "Australia",
+        "timezone": "Australia/Sydney"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-02-26T00:00:00Z",
+          "endUtc": "2027-02-28T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r02",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 2,
+      "name": "Tasmania Super 440",
+      "tags": [],
+      "circuit": {
+        "id": "symmons_plains",
+        "name": "Symmons Plains Raceway",
+        "city": "Launceston",
+        "country": "Australia",
+        "timezone": "Australia/Hobart"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-12T00:00:00Z",
+          "endUtc": "2027-03-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r03",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 3,
+      "name": "Melbourne SuperSprint",
+      "tags": [],
+      "circuit": {
+        "id": "albert_park",
+        "name": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-01T00:00:00Z",
+          "endUtc": "2027-04-04T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r04",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 4,
+      "name": "Christchurch Super 440",
+      "tags": [],
+      "circuit": {
+        "id": "ruapuna",
+        "name": "Euromarque Motorsport Park",
+        "city": "Christchurch",
+        "country": "New Zealand",
+        "timezone": "Pacific/Auckland"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-07T00:00:00Z",
+          "endUtc": "2027-05-09T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r05",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 5,
+      "name": "Taupō Super 440",
+      "tags": [],
+      "circuit": {
+        "id": "taupo",
+        "name": "Taupō International Motorsport Park",
+        "city": "Taupō",
+        "country": "New Zealand",
+        "timezone": "Pacific/Auckland"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-14T00:00:00Z",
+          "endUtc": "2027-05-16T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r06",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 6,
+      "name": "Darwin Triple Crown",
+      "tags": [],
+      "circuit": {
+        "id": "hidden_valley",
+        "name": "Hidden Valley Raceway",
+        "city": "Darwin",
+        "country": "Australia",
+        "timezone": "Australia/Darwin"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-18T00:00:00Z",
+          "endUtc": "2027-06-20T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r07",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 7,
+      "name": "Townsville 500",
+      "tags": [],
+      "circuit": {
+        "id": "townsville",
+        "name": "Reid Park Street Circuit",
+        "city": "Townsville",
+        "country": "Australia",
+        "timezone": "Australia/Brisbane"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-09T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r08",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 8,
+      "name": "Perth Super 440",
+      "tags": [],
+      "circuit": {
+        "id": "wanneroo",
+        "name": "Wanneroo Raceway",
+        "city": "Perth",
+        "country": "Australia",
+        "timezone": "Australia/Perth"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-06T00:00:00Z",
+          "endUtc": "2027-08-08T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r09",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 9,
+      "name": "Sandown 500",
+      "tags": [],
+      "circuit": {
+        "id": "sandown",
+        "name": "Sandown Raceway",
+        "city": "Melbourne",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-27T00:00:00Z",
+          "endUtc": "2027-08-29T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r10",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 10,
+      "name": "The Bend 500",
+      "tags": [],
+      "circuit": {
+        "id": "the_bend",
+        "name": "The Bend Motorsport Park",
+        "city": "Tailem Bend",
+        "country": "Australia",
+        "timezone": "Australia/Adelaide"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r10-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-17T00:00:00Z",
+          "endUtc": "2027-09-19T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r11",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 11,
+      "name": "Bathurst 1000",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "mount_panorama",
+        "name": "Mount Panorama Circuit",
+        "city": "Bathurst",
+        "country": "Australia",
+        "timezone": "Australia/Sydney"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r11-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-07T00:00:00Z",
+          "endUtc": "2027-10-10T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r12",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 12,
+      "name": "Gold Coast 500",
+      "tags": [],
+      "circuit": {
+        "id": "surfers_paradise",
+        "name": "Surfers Paradise Street Circuit",
+        "city": "Gold Coast",
+        "country": "Australia",
+        "timezone": "Australia/Brisbane"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r12-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-22T00:00:00Z",
+          "endUtc": "2027-10-24T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r13",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 13,
+      "name": "Phillip Island 500",
+      "tags": [],
+      "circuit": {
+        "id": "phillip_island",
+        "name": "Phillip Island Grand Prix Circuit",
+        "city": "Phillip Island",
+        "country": "Australia",
+        "timezone": "Australia/Melbourne"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r13-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-11-05T00:00:00Z",
+          "endUtc": "2027-11-07T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    },
+    {
+      "id": "supercars-2027-r14",
+      "seriesId": "supercars",
+      "season": 2027,
+      "round": 14,
+      "name": "Adelaide Grand Final",
+      "tags": [],
+      "circuit": {
+        "id": "adelaide_street",
+        "name": "Adelaide Street Circuit",
+        "city": "Adelaide",
+        "country": "Australia",
+        "timezone": "Australia/Adelaide"
+      },
+      "sessions": [
+        {
+          "id": "supercars-2027-r14-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-11-25T00:00:00Z",
+          "endUtc": "2027-11-28T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:13:59.088146Z"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Dates only, from supercars.com/calendar (read 3 Dec 2026). Session times on supercars.com
+# are only loaded by its own scripts, so this file is maintained by hand. The Mallala round
+# is Super2 only and not included. Sydney venue assumed to be Sydney Motorsport Park.
+series: supercars
+season: 2027
+events:
+  - {round: 1,  name: Sydney Super 440,             circuit: sydney_motorsport_park, dates: [2027-02-26, 2027-02-28]}
+  - {round: 2,  name: Tasmania Super 440,           circuit: symmons_plains,         dates: [2027-03-12, 2027-03-14]}
+  - {round: 3,  name: Melbourne SuperSprint,        circuit: albert_park,            dates: [2027-04-01, 2027-04-04]}
+  - {round: 4,  name: Christchurch Super 440,       circuit: ruapuna,                dates: [2027-05-07, 2027-05-09]}
+  - {round: 5,  name: Taupō Super 440,              circuit: taupo,                  dates: [2027-05-14, 2027-05-16]}
+  - {round: 6,  name: Darwin Triple Crown,          circuit: hidden_valley,          dates: [2027-06-18, 2027-06-20]}
+  - {round: 7,  name: Townsville 500,               circuit: townsville,             dates: [2027-07-09, 2027-07-11]}
+  - {round: 8,  name: Perth Super 440,              circuit: wanneroo,               dates: [2027-08-06, 2027-08-08]}
+  - {round: 9,  name: Sandown 500,                  circuit: sandown,                dates: [2027-08-27, 2027-08-29]}
+  - {round: 10, name: The Bend 500,                 circuit: the_bend,               dates: [2027-09-17, 2027-09-19]}
+  - {round: 11, name: Bathurst 1000,                circuit: mount_panorama,         dates: [2027-10-07, 2027-10-10], tags: [special]}
+  - {round: 12, name: Gold Coast 500,               circuit: surfers_paradise,       dates: [2027-10-22, 2027-10-24]}
+  - {round: 13, name: Phillip Island 500,           circuit: phillip_island,         dates: [2027-11-05, 2027-11-07]}
+  - {round: 14, name: Adelaide Grand Final,         circuit: adelaide_street,        dates: [2027-11-25, 2027-11-28]}

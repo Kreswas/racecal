@@ -1,5 +1,12 @@
 # aliases = keys other sources use for the same circuit. Keep sorted by id.
 
+- id: adelaide_street
+  name: Adelaide Street Circuit
+  city: Adelaide
+  country: Australia
+  timezone: Australia/Adelaide
+  aliases: []
+
 - id: albert_park
   name: Albert Park Circuit
   city: Melbourne
@@ -97,6 +104,13 @@
   country: Mexico
   timezone: America/Mexico_City
   aliases: [mexico, mexican, mexico-city, rodriguez]
+
+- id: hidden_valley
+  name: Hidden Valley Raceway
+  city: Darwin
+  country: Australia
+  timezone: Australia/Darwin
+  aliases: []
 
 - id: hockenheim
   name: Hockenheimring
@@ -308,6 +322,13 @@
   timezone: Europe/Paris
   aliases: [circuit-paul-ricard]
 
+- id: phillip_island
+  name: Phillip Island Grand Prix Circuit
+  city: Phillip Island
+  country: Australia
+  timezone: Australia/Melbourne
+  aliases: []
+
 - id: phoenix
   name: Phoenix Raceway
   city: Avondale
@@ -350,11 +371,25 @@
   timezone: America/New_York
   aliases: []
 
+- id: ruapuna
+  name: Euromarque Motorsport Park
+  city: Christchurch
+  country: New Zealand
+  timezone: Pacific/Auckland
+  aliases: []
+
 - id: sachsenring
   name: Sachsenring
   city: Hohenstein-Ernstthal
   country: Germany
   timezone: Europe/Berlin
+  aliases: []
+
+- id: sandown
+  name: Sandown Raceway
+  city: Melbourne
+  country: Australia
+  timezone: Australia/Melbourne
   aliases: []
 
 - id: sebring
@@ -399,6 +434,13 @@
   timezone: America/New_York
   aliases: []
 
+- id: surfers_paradise
+  name: Surfers Paradise Street Circuit
+  city: Gold Coast
+  country: Australia
+  timezone: Australia/Brisbane
+  aliases: []
+
 - id: suzuka
   name: Suzuka International Racing Course
   city: Suzuka
@@ -406,12 +448,54 @@
   timezone: Asia/Tokyo
   aliases: [japanese]
 
+- id: sydney_motorsport_park
+  name: Sydney Motorsport Park
+  city: Eastern Creek
+  country: Australia
+  timezone: Australia/Sydney
+  aliases: []
+
+- id: symmons_plains
+  name: Symmons Plains Raceway
+  city: Launceston
+  country: Australia
+  timezone: Australia/Hobart
+  aliases: []
+
+- id: taupo
+  name: Taupō International Motorsport Park
+  city: Taupō
+  country: New Zealand
+  timezone: Pacific/Auckland
+  aliases: []
+
+- id: the_bend
+  name: The Bend Motorsport Park
+  city: Tailem Bend
+  country: Australia
+  timezone: Australia/Adelaide
+  aliases: []
+
+- id: townsville
+  name: Reid Park Street Circuit
+  city: Townsville
+  country: Australia
+  timezone: Australia/Brisbane
+  aliases: []
+
 - id: vir
   name: Virginia International Raceway
   city: Alton
   country: USA
   timezone: America/New_York
   aliases: ["VIRginia International Raceway"]
+
+- id: wanneroo
+  name: Wanneroo Raceway
+  city: Perth
+  country: Australia
+  timezone: Australia/Perth
+  aliases: []
 
 - id: watkins_glen
   name: Watkins Glen International

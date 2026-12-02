@@ -23,7 +23,7 @@ API = "https://api.dtm.com/data"
 
 SESSION_TYPES = [
     ("practice", SessionType.practice),
-    ("qualifying", SessionType.qualifying),
+    ("quali", SessionType.qualifying),       # also matches the source's "Qualiyfing" typo
     ("warm", SessionType.warmup),
     ("race", SessionType.race),
 ]
@@ -83,7 +83,7 @@ def transform(listing: list[dict], details: dict[str, dict], season: int, ctx: C
         for row in details.get(ev["slug"], {}).get("timetable") or []:
             if not _is_dtm(row) or not row.get("start"):
                 continue
-            label = (row.get("label") or "").strip()
+            label = re.sub(r"^quali\w*", "Qualifying", (row.get("label") or "").strip(), flags=re.I)  # "Qualiyfing 2"
             stype = next((t for key, t in SESSION_TYPES if key in label.lower()), None)
             if stype is None:
                 ctx.warn(f"dtm: unknown session '{label}' at {ev['name']}, skipped")
