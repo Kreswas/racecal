@@ -1,0 +1,602 @@
+{
+  "seriesId": "dtm",
+  "season": 2026,
+  "source": "api.dtm.com events (season 2026)",
+  "generatedAt": "2026-12-02T23:13:24.326773Z",
+  "events": [
+    {
+      "id": "dtm-2026-r01",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 1,
+      "name": "Red Bull Ring by VKB-Bank",
+      "tags": [],
+      "circuit": {
+        "id": "red_bull_ring",
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "timezone": "Europe/Vienna"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r01-free-practice-1",
+          "type": "practice",
+          "name": "Free practice 1",
+          "startUtc": "2026-04-24T08:25:00Z",
+          "endUtc": "2026-04-24T09:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r01-free-practice-2",
+          "type": "practice",
+          "name": "Free practice 2",
+          "startUtc": "2026-04-24T10:15:00Z",
+          "endUtc": "2026-04-24T10:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r01-free-practice-3",
+          "type": "practice",
+          "name": "Free practice 3",
+          "startUtc": "2026-04-24T14:00:00Z",
+          "endUtc": "2026-04-24T14:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r01-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-04-25T07:40:00Z",
+          "endUtc": "2026-04-25T08:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r01-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-04-25T11:30:00Z",
+          "endUtc": "2026-04-25T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r01-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-04-26T07:30:00Z",
+          "endUtc": "2026-04-26T07:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r01-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-04-26T11:30:00Z",
+          "endUtc": "2026-04-26T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r02",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 2,
+      "name": "Circuit Zandvoort",
+      "tags": [],
+      "circuit": {
+        "id": "zandvoort",
+        "name": "Circuit Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands",
+        "timezone": "Europe/Amsterdam"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r02-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-05-22T10:00:00Z",
+          "endUtc": "2026-05-22T10:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r02-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-05-22T14:20:00Z",
+          "endUtc": "2026-05-22T15:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r02-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-05-23T07:45:00Z",
+          "endUtc": "2026-05-23T08:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r02-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-05-23T11:35:00Z",
+          "endUtc": "2026-05-23T12:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r02-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-05-24T07:40:00Z",
+          "endUtc": "2026-05-24T08:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r02-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-05-24T11:30:00Z",
+          "endUtc": "2026-05-24T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r03",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 3,
+      "name": "Dekra Lausitzring",
+      "tags": [],
+      "circuit": {
+        "id": "lausitzring",
+        "name": "DEKRA Lausitzring",
+        "city": "Klettwitz",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r03-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-06-19T09:40:00Z",
+          "endUtc": "2026-06-19T10:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r03-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-06-19T14:10:00Z",
+          "endUtc": "2026-06-19T14:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r03-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-06-20T07:00:00Z",
+          "endUtc": "2026-06-20T07:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r03-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-06-20T11:30:00Z",
+          "endUtc": "2026-06-20T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r03-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-06-21T07:05:00Z",
+          "endUtc": "2026-06-21T07:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r03-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-06-21T11:30:00Z",
+          "endUtc": "2026-06-21T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r04",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 4,
+      "name": "Norisring",
+      "tags": [],
+      "circuit": {
+        "id": "norisring",
+        "name": "Norisring",
+        "city": "Nuremberg",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r04-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-07-03T09:30:00Z",
+          "endUtc": "2026-07-03T10:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-07-03T14:00:00Z",
+          "endUtc": "2026-07-03T14:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-qualifying-1-group-a",
+          "type": "qualifying",
+          "name": "Qualifying 1 Group A",
+          "startUtc": "2026-07-04T07:35:00Z",
+          "endUtc": "2026-07-04T07:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-qualifying-1-group-b",
+          "type": "qualifying",
+          "name": "Qualifying 1 Group B",
+          "startUtc": "2026-07-04T08:00:00Z",
+          "endUtc": "2026-07-04T08:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-07-04T11:30:00Z",
+          "endUtc": "2026-07-04T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-qualifying-2-group-b",
+          "type": "qualifying",
+          "name": "Qualifying 2 Group B",
+          "startUtc": "2026-07-05T07:10:00Z",
+          "endUtc": "2026-07-05T07:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-qualifying-2-group-a",
+          "type": "qualifying",
+          "name": "Qualifying 2 Group A",
+          "startUtc": "2026-07-05T07:35:00Z",
+          "endUtc": "2026-07-05T07:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r04-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-07-05T11:45:00Z",
+          "endUtc": "2026-07-05T12:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r05",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 5,
+      "name": "Motorsport Arena Oschersleben",
+      "tags": [],
+      "circuit": {
+        "id": "oschersleben",
+        "name": "Motorsport Arena Oschersleben",
+        "city": "Oschersleben",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r05-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-07-24T09:00:00Z",
+          "endUtc": "2026-07-24T09:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r05-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-07-24T13:35:00Z",
+          "endUtc": "2026-07-24T14:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r05-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-07-25T07:45:00Z",
+          "endUtc": "2026-07-25T08:05:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r05-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-07-25T11:30:00Z",
+          "endUtc": "2026-07-25T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r05-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-07-26T07:25:00Z",
+          "endUtc": "2026-07-26T07:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r05-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-07-26T11:30:00Z",
+          "endUtc": "2026-07-26T11:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r06",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 6,
+      "name": "Nürburgring",
+      "tags": [],
+      "circuit": {
+        "id": "nurburgring",
+        "name": "Nürburgring GP-Strecke",
+        "city": "Nürburg",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r06-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-08-14T09:30:00Z",
+          "endUtc": "2026-08-14T10:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r06-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-08-14T14:00:00Z",
+          "endUtc": "2026-08-14T14:45:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r06-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-08-15T07:55:00Z",
+          "endUtc": "2026-08-15T08:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r06-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-08-15T11:30:00Z",
+          "endUtc": "2026-08-15T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r06-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-08-16T07:10:00Z",
+          "endUtc": "2026-08-16T07:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r06-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-08-16T11:30:00Z",
+          "endUtc": "2026-08-16T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r07",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 7,
+      "name": "Sachsenring",
+      "tags": [],
+      "circuit": {
+        "id": "sachsenring",
+        "name": "Sachsenring",
+        "city": "Hohenstein-Ernstthal",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r07-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-09-11T09:30:00Z",
+          "endUtc": "2026-09-11T10:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r07-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-09-11T13:50:00Z",
+          "endUtc": "2026-09-11T14:35:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r07-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-09-12T07:55:00Z",
+          "endUtc": "2026-09-12T08:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r07-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-09-12T11:30:00Z",
+          "endUtc": "2026-09-12T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r07-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-09-13T11:30:00Z",
+          "endUtc": "2026-09-13T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    },
+    {
+      "id": "dtm-2026-r08",
+      "seriesId": "dtm",
+      "season": 2026,
+      "round": 8,
+      "name": "Hockenheimring",
+      "tags": [],
+      "circuit": {
+        "id": "hockenheim",
+        "name": "Hockenheimring",
+        "city": "Hockenheim",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "dtm-2026-r08-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-10-09T10:05:00Z",
+          "endUtc": "2026-10-09T11:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r08-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-10-09T13:30:00Z",
+          "endUtc": "2026-10-09T14:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r08-qualifying-1",
+          "type": "qualifying",
+          "name": "Qualifying 1",
+          "startUtc": "2026-10-10T07:35:00Z",
+          "endUtc": "2026-10-10T07:55:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r08-race-1",
+          "type": "race",
+          "name": "Race 1",
+          "startUtc": "2026-10-10T11:30:00Z",
+          "endUtc": "2026-10-10T12:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r08-qualifying-2",
+          "type": "qualifying",
+          "name": "Qualifying 2",
+          "startUtc": "2026-10-11T07:30:00Z",
+          "endUtc": "2026-10-11T07:50:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "dtm-2026-r08-race-2",
+          "type": "race",
+          "name": "Race 2",
+          "startUtc": "2026-10-11T14:30:00Z",
+          "endUtc": "2026-10-11T15:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:12:33.238140Z"
+    }
+  ]
+}
