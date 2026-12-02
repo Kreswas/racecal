@@ -2,7 +2,7 @@
   "seriesId": "wec",
   "season": 2026,
   "source": "fiawec.com https://www.fiawec.com/en/season/2026",
-  "generatedAt": "2026-12-02T22:26:51.660238Z",
+  "generatedAt": "2026-12-02T22:30:37.072800Z",
   "events": [
     {
       "id": "wec-2026-r01",
@@ -418,20 +418,20 @@
       },
       "sessions": [
         {
-          "id": "wec-2026-r05-weekend",
-          "type": "other",
-          "name": "Practice & qualifying",
-          "startUtc": "2026-09-04T00:00:00Z",
-          "endUtc": "2026-09-05T00:00:00Z",
-          "timeConfirmed": false,
-          "status": "scheduled"
-        },
-        {
           "id": "wec-2026-r05-free-practice-1",
           "type": "practice",
           "name": "Free Practice 1",
           "startUtc": "2026-09-04T16:30:00Z",
           "endUtc": "2026-09-04T18:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r05-free-practice-2",
+          "type": "practice",
+          "name": "Free Practice 2",
+          "startUtc": "2026-09-04T21:00:00Z",
+          "endUtc": "2026-09-04T22:30:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -472,6 +472,15 @@
           "status": "scheduled"
         },
         {
+          "id": "wec-2026-r05-hyperpole-hypercar",
+          "type": "qualifying",
+          "name": "Hyperpole (HYPERCAR)",
+          "startUtc": "2026-09-05T21:00:00Z",
+          "endUtc": "2026-09-05T21:15:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
           "id": "wec-2026-r05-race",
           "type": "race",
           "name": "Race",
@@ -481,7 +490,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T22:26:34.268068Z"
+      "updatedAt": "2026-12-02T22:30:17.331380Z"
     },
     {
       "id": "wec-2026-r06",
@@ -688,12 +697,12 @@
       },
       "sessions": [
         {
-          "id": "wec-2026-r08-weekend",
-          "type": "other",
-          "name": "Practice & qualifying",
-          "startUtc": "2026-11-06T00:00:00Z",
-          "endUtc": "2026-11-07T00:00:00Z",
-          "timeConfirmed": false,
+          "id": "wec-2026-r08-free-practice-1",
+          "type": "practice",
+          "name": "Free Practice 1",
+          "startUtc": "2026-11-06T09:30:00Z",
+          "endUtc": "2026-11-06T11:00:00Z",
+          "timeConfirmed": true,
           "status": "scheduled"
         },
         {
@@ -702,6 +711,15 @@
           "name": "Free Practice 2",
           "startUtc": "2026-11-06T13:30:00Z",
           "endUtc": "2026-11-06T15:00:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "wec-2026-r08-free-practice-3",
+          "type": "practice",
+          "name": "Free Practice 3",
+          "startUtc": "2026-11-07T09:30:00Z",
+          "endUtc": "2026-11-07T11:00:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -751,7 +769,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T22:26:34.268068Z"
+      "updatedAt": "2026-12-02T22:30:17.331380Z"
     }
   ]
 }
