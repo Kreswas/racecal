@@ -21,9 +21,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -37,10 +37,12 @@ jobs:
       - name: Update all series
         id: update
         run: |
+          set -o pipefail
           Y=$(date -u +%Y)
           status=0
-          python -m racecal.cli update all --season "$Y"            || status=1
-          python -m racecal.cli update all --season "$((Y + 1))"   || status=1
+          python -m racecal.cli update all --season "$Y" 2>&1 | tee -a update.log            || status=1
+          python -m racecal.cli update all --season "$((Y + 1))" 2>&1 | tee -a update.log   || status=1
+          grep -E "FAILED|warning:" update.log | sed 's/^ *//; s/^/::warning title=update::/' || true
           echo "failed=$status" >> "$GITHUB_OUTPUT"
 
       - name: Commit changed data

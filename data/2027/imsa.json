@@ -1,0 +1,345 @@
+{
+  "seriesId": "imsa",
+  "season": 2027,
+  "source": "manual sources/imsa/2027.yaml",
+  "generatedAt": "2026-12-02T22:48:35.939756Z",
+  "events": [
+    {
+      "id": "imsa-2027-r01",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 1,
+      "name": "Rolex 24 At Daytona",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "daytona",
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r01-practice-1",
+          "type": "practice",
+          "name": "Practice 1",
+          "startUtc": "2027-01-28T14:55:00Z",
+          "endUtc": "2027-01-28T16:10:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "imsa-2027-r01-qualifying",
+          "type": "qualifying",
+          "name": "Qualifying",
+          "startUtc": "2027-01-28T19:10:00Z",
+          "endUtc": "2027-01-28T20:25:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "imsa-2027-r01-practice-2",
+          "type": "practice",
+          "name": "Practice 2",
+          "startUtc": "2027-01-28T23:15:00Z",
+          "endUtc": "2027-01-29T00:30:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "imsa-2027-r01-practice-3",
+          "type": "practice",
+          "name": "Practice 3",
+          "startUtc": "2027-01-29T16:05:00Z",
+          "endUtc": "2027-01-29T17:20:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        },
+        {
+          "id": "imsa-2027-r01-race",
+          "type": "race",
+          "name": "Race",
+          "startUtc": "2027-01-30T18:40:00Z",
+          "endUtc": "2027-01-31T18:40:00Z",
+          "timeConfirmed": true,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r02",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 2,
+      "name": "Mobil 1 Twelve Hours of Sebring",
+      "tags": [
+        "special"
+      ],
+      "circuit": {
+        "id": "sebring",
+        "name": "Sebring International Raceway",
+        "city": "Sebring",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-03-17T00:00:00Z",
+          "endUtc": "2027-03-20T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r03",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 3,
+      "name": "Acura Grand Prix of Long Beach",
+      "tags": [],
+      "circuit": {
+        "id": "long_beach",
+        "name": "Streets of Long Beach",
+        "city": "Long Beach",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r03-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-16T00:00:00Z",
+          "endUtc": "2027-04-17T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r04",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 4,
+      "name": "WeatherTech Raceway Laguna Seca",
+      "tags": [],
+      "circuit": {
+        "id": "laguna_seca",
+        "name": "WeatherTech Raceway Laguna Seca",
+        "city": "Monterey",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r04-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-04-30T00:00:00Z",
+          "endUtc": "2027-05-02T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r05",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 5,
+      "name": "Chevrolet Detroit Sports Car Classic",
+      "tags": [],
+      "circuit": {
+        "id": "detroit",
+        "name": "Streets of Detroit",
+        "city": "Detroit",
+        "country": "USA",
+        "timezone": "America/Detroit"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r05-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-04T00:00:00Z",
+          "endUtc": "2027-06-05T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r06",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 6,
+      "name": "Sahlen's Six Hours of The Glen",
+      "tags": [],
+      "circuit": {
+        "id": "watkins_glen",
+        "name": "Watkins Glen International",
+        "city": "Watkins Glen",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r06-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-06-24T00:00:00Z",
+          "endUtc": "2027-06-27T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r07",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 7,
+      "name": "Chevrolet Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "mosport",
+        "name": "Canadian Tire Motorsport Park",
+        "city": "Bowmanville",
+        "country": "Canada",
+        "timezone": "America/Toronto"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r07-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-07-09T00:00:00Z",
+          "endUtc": "2027-07-11T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r08",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 8,
+      "name": "Motul SportsCar Endurance Grand Prix",
+      "tags": [],
+      "circuit": {
+        "id": "road_america",
+        "name": "Road America",
+        "city": "Elkhart Lake",
+        "country": "USA",
+        "timezone": "America/Chicago"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r08-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-05T00:00:00Z",
+          "endUtc": "2027-08-08T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r09",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 9,
+      "name": "Michelin GT Challenge at VIR",
+      "tags": [],
+      "circuit": {
+        "id": "vir",
+        "name": "Virginia International Raceway",
+        "city": "Alton",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r09-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-08-20T00:00:00Z",
+          "endUtc": "2027-08-22T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r10",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 10,
+      "name": "TireRack.com Battle on The Bricks",
+      "tags": [],
+      "circuit": {
+        "id": "indianapolis",
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "USA",
+        "timezone": "America/Indiana/Indianapolis"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r10-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-09-17T00:00:00Z",
+          "endUtc": "2027-09-19T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    },
+    {
+      "id": "imsa-2027-r11",
+      "seriesId": "imsa",
+      "season": 2027,
+      "round": 11,
+      "name": "Motul Petit Le Mans",
+      "tags": [],
+      "circuit": {
+        "id": "road_atlanta",
+        "name": "Michelin Raceway Road Atlanta",
+        "city": "Braselton",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "sessions": [
+        {
+          "id": "imsa-2027-r11-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-10-06T00:00:00Z",
+          "endUtc": "2027-10-09T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T22:48:35.924340Z"
+    }
+  ]
+}
