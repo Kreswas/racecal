@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from racecal.adapters import dtm, f1, f1calendar, gtwce, manual, wec
+from racecal.adapters import dtm, f1, f1calendar, gtwce, manual, nascar, wec
 from racecal.adapters.base import Context, Result
 from racecal.models import Event, Status
 
@@ -23,7 +23,7 @@ SOURCES: dict[str, list[ModuleType]] = {
     "gtwce": [gtwce, manual],
     "dtm": [dtm, manual],
     "supercars": [manual],
-    "nascar-cup": [manual],
+    "nascar-cup": [nascar, manual],
     "specials": [manual],
 }
 

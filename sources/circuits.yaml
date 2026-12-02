@@ -21,6 +21,13 @@
   timezone: America/Chicago
   aliases: []
 
+- id: atlanta
+  name: Atlanta Motor Speedway
+  city: Hampton
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: bahrain
   name: Bahrain International Circuit
   city: Sakhir
@@ -49,6 +56,13 @@
   timezone: Europe/London
   aliases: [brands-hatch]
 
+- id: bristol
+  name: Bristol Motor Speedway
+  city: Bristol
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: catalunya
   name: Circuit de Barcelona-Catalunya
   city: Montmeló
@@ -56,12 +70,33 @@
   timezone: Europe/Madrid
   aliases: [spanish, Barcelona]  # f1calendar name
 
+- id: charlotte
+  name: Charlotte Motor Speedway
+  city: Concord
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
+- id: chicagoland
+  name: Chicagoland Speedway
+  city: Joliet
+  country: USA
+  timezone: America/Chicago
+  aliases: []
+
 - id: cota
   name: Circuit of the Americas
   city: Austin
   country: USA
   timezone: America/Chicago
   aliases: [united-states, usa, austin, americas, "Circuit des Amériques"]
+
+- id: darlington
+  name: Darlington Raceway
+  city: Darlington
+  country: USA
+  timezone: America/New_York
+  aliases: []
 
 - id: daytona
   name: Daytona International Speedway
@@ -76,6 +111,13 @@
   country: USA
   timezone: America/Detroit
   aliases: ["Detroit Street Circuit"]
+
+- id: dover
+  name: Dover Motor Speedway
+  city: Dover
+  country: USA
+  timezone: America/New_York
+  aliases: []
 
 - id: fuji
   name: Fuji Speedway
@@ -119,6 +161,13 @@
   timezone: Europe/Berlin
   aliases: []
 
+- id: homestead
+  name: Homestead-Miami Speedway
+  city: Homestead
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: hungaroring
   name: Hungaroring
   city: Mogyoród
@@ -147,6 +196,13 @@
   timezone: America/Sao_Paulo
   aliases: [sao-paulo, brazilian, Interlagos]
 
+- id: iowa
+  name: Iowa Speedway
+  city: Newton
+  country: USA
+  timezone: America/Chicago
+  aliases: []
+
 - id: istanbul_park
   name: Istanbul Park
   city: Istanbul
@@ -161,6 +217,13 @@
   timezone: Asia/Riyadh
   aliases: [saudi-arabian, jeddah]
 
+- id: kansas
+  name: Kansas Speedway
+  city: Kansas City
+  country: USA
+  timezone: America/Chicago
+  aliases: []
+
 - id: laguna_seca
   name: WeatherTech Raceway Laguna Seca
   city: Monterey
@@ -174,6 +237,13 @@
   country: USA
   timezone: America/Los_Angeles
   aliases: [las-vegas, vegas]
+
+- id: las_vegas_ms
+  name: Las Vegas Motor Speedway
+  city: Las Vegas
+  country: USA
+  timezone: America/Los_Angeles
+  aliases: []
 
 - id: lausitzring
   name: DEKRA Lausitzring
@@ -231,12 +301,26 @@
   timezone: America/Toronto
   aliases: []
 
+- id: martinsville
+  name: Martinsville Speedway
+  city: Ridgeway
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: miami
   name: Miami International Autodrome
   city: Miami Gardens
   country: USA
   timezone: America/New_York
   aliases: [miami]
+
+- id: michigan
+  name: Michigan International Speedway
+  city: Brooklyn
+  country: USA
+  timezone: America/Detroit
+  aliases: []
 
 - id: mid_ohio
   name: Mid-Ohio Sports Car Course
@@ -287,6 +371,20 @@
   timezone: Australia/Sydney
   aliases: []
 
+- id: nashville_ss
+  name: Nashville Superspeedway
+  city: Lebanon
+  country: USA
+  timezone: America/Chicago
+  aliases: []
+
+- id: new_hampshire
+  name: New Hampshire Motor Speedway
+  city: Loudon
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: nordschleife
   name: Nürburgring Nordschleife
   city: Nürburg
@@ -299,6 +397,13 @@
   city: Nuremberg
   country: Germany
   timezone: Europe/Berlin
+  aliases: []
+
+- id: north_wilkesboro
+  name: North Wilkesboro Speedway
+  city: North Wilkesboro
+  country: USA
+  timezone: America/New_York
   aliases: []
 
 - id: nurburgring
@@ -336,6 +441,13 @@
   timezone: America/Phoenix
   aliases: []
 
+- id: pocono
+  name: Pocono Raceway
+  city: Long Pond
+  country: USA
+  timezone: America/New_York
+  aliases: []
+
 - id: portimao
   name: Autódromo Internacional do Algarve
   city: Portimão
@@ -356,6 +468,13 @@
   country: Austria
   timezone: Europe/Vienna
   aliases: [austrian]
+
+- id: richmond
+  name: Richmond Raceway
+  city: Richmond
+  country: USA
+  timezone: America/New_York
+  aliases: []
 
 - id: road_america
   name: Road America
@@ -383,6 +502,13 @@
   city: Hohenstein-Ernstthal
   country: Germany
   timezone: Europe/Berlin
+  aliases: []
+
+- id: san_diego
+  name: San Diego Street Course
+  city: San Diego
+  country: USA
+  timezone: America/Los_Angeles
   aliases: []
 
 - id: sandown
@@ -419,6 +545,13 @@
   country: UK
   timezone: Europe/London
   aliases: [british, Silverstone]
+
+- id: sonoma
+  name: Sonoma Raceway
+  city: Sonoma
+  country: USA
+  timezone: America/Los_Angeles
+  aliases: []
 
 - id: spa
   name: Circuit de Spa-Francorchamps
@@ -462,11 +595,25 @@
   timezone: Australia/Hobart
   aliases: []
 
+- id: talladega
+  name: Talladega Superspeedway
+  city: Lincoln
+  country: USA
+  timezone: America/Chicago
+  aliases: []
+
 - id: taupo
   name: Taupō International Motorsport Park
   city: Taupō
   country: New Zealand
   timezone: Pacific/Auckland
+  aliases: []
+
+- id: texas
+  name: Texas Motor Speedway
+  city: Fort Worth
+  country: USA
+  timezone: America/Chicago
   aliases: []
 
 - id: the_bend

@@ -35,7 +35,9 @@ A failing source prints `FAILED`, keeps its previous file, and doesn't stop the 
 | IMSA | manual only: imsa.com blocks automated requests |
 | GT World Challenge Europe | gt-world-challenge-europe.com timetables, then manual |
 | DTM | api.dtm.com (the JSON API behind dtm.com), then manual |
-| everything else | manual (until it gets its own adapter) |
+| NASCAR Cup | cf.nascar.com race list feed (used by nascar.com's schedule page), then manual |
+| Supercars | manual only: supercars.com loads timetables through a private content API |
+| IndyCar, Porsche Supercup, Specials | manual |
 
 ## Files you edit
 
@@ -94,6 +96,7 @@ Third-party **data** keeps its own license:
 | WEC schedules (`data/*/wec.json`, test fixture) | [fiawec.com](https://www.fiawec.com) | Dates and times are facts |
 | GT World Challenge Europe schedules (`data/*/gtwce.json`) | [gt-world-challenge-europe.com](https://www.gt-world-challenge-europe.com) | Dates and times are facts |
 | DTM schedules (`data/*/dtm.json`) | [dtm.com](https://www.dtm.com) | Dates and times are facts |
+| NASCAR schedules (`data/*/nascar-cup.json`) | [nascar.com](https://www.nascar.com) | Dates and times are facts |
 | Hand-written schedules (`sources/`) | Official calendar announcements by the series and the FIA | Dates and times are facts |
 
 Because of the Jolpica terms, the F1 data here may only be used non-commercially. Anything
