@@ -2,7 +2,7 @@
   "seriesId": "f1",
   "season": 2026,
   "source": "Jolpica https://api.jolpi.ca/ergast/f1/2026",
-  "generatedAt": "2026-12-02T21:58:49.145783Z",
+  "generatedAt": "2026-12-02T22:09:07.828324Z",
   "events": [
     {
       "id": "f1-2026-r01",
@@ -12,8 +12,8 @@
       "name": "Australian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
-        "name": "Albert Park Grand Prix Circuit",
+        "id": "albert_park",
+        "name": "Albert Park Circuit",
         "city": "Melbourne",
         "country": "Australia",
         "timezone": "Australia/Melbourne"
@@ -65,7 +65,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r02",
@@ -75,7 +75,7 @@
       "name": "Chinese Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "shanghai",
         "name": "Shanghai International Circuit",
         "city": "Shanghai",
         "country": "China",
@@ -128,7 +128,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r03",
@@ -138,8 +138,8 @@
       "name": "Japanese Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
-        "name": "Suzuka Circuit",
+        "id": "suzuka",
+        "name": "Suzuka International Racing Course",
         "city": "Suzuka",
         "country": "Japan",
         "timezone": "Asia/Tokyo"
@@ -191,7 +191,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r04",
@@ -201,9 +201,9 @@
       "name": "Miami Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "miami",
         "name": "Miami International Autodrome",
-        "city": "Miami",
+        "city": "Miami Gardens",
         "country": "USA",
         "timezone": "America/New_York"
       },
@@ -254,7 +254,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r05",
@@ -264,9 +264,9 @@
       "name": "Canadian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "gilles_villeneuve",
         "name": "Circuit Gilles Villeneuve",
-        "city": "Montreal",
+        "city": "Montréal",
         "country": "Canada",
         "timezone": "America/Toronto"
       },
@@ -317,7 +317,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r06",
@@ -327,7 +327,7 @@
       "name": "Monaco Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "monaco",
         "name": "Circuit de Monaco",
         "city": "Monte Carlo",
         "country": "Monaco",
@@ -380,7 +380,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r07",
@@ -390,9 +390,9 @@
       "name": "Barcelona Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "catalunya",
         "name": "Circuit de Barcelona-Catalunya",
-        "city": "Barcelona",
+        "city": "Montmeló",
         "country": "Spain",
         "timezone": "Europe/Madrid"
       },
@@ -443,7 +443,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r08",
@@ -453,7 +453,7 @@
       "name": "Austrian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "red_bull_ring",
         "name": "Red Bull Ring",
         "city": "Spielberg",
         "country": "Austria",
@@ -506,7 +506,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r09",
@@ -516,7 +516,7 @@
       "name": "British Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "silverstone",
         "name": "Silverstone Circuit",
         "city": "Silverstone",
         "country": "UK",
@@ -569,7 +569,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r10",
@@ -579,9 +579,9 @@
       "name": "Belgian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "spa",
         "name": "Circuit de Spa-Francorchamps",
-        "city": "Spa",
+        "city": "Stavelot",
         "country": "Belgium",
         "timezone": "Europe/Brussels"
       },
@@ -632,7 +632,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r11",
@@ -642,9 +642,9 @@
       "name": "Hungarian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "hungaroring",
         "name": "Hungaroring",
-        "city": "Budapest",
+        "city": "Mogyoród",
         "country": "Hungary",
         "timezone": "Europe/Budapest"
       },
@@ -695,7 +695,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r12",
@@ -705,8 +705,8 @@
       "name": "Dutch Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
-        "name": "Circuit Park Zandvoort",
+        "id": "zandvoort",
+        "name": "Circuit Zandvoort",
         "city": "Zandvoort",
         "country": "Netherlands",
         "timezone": "Europe/Amsterdam"
@@ -758,7 +758,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r13",
@@ -768,8 +768,8 @@
       "name": "Italian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
-        "name": "Autodromo Nazionale di Monza",
+        "id": "monza",
+        "name": "Autodromo Nazionale Monza",
         "city": "Monza",
         "country": "Italy",
         "timezone": "Europe/Rome"
@@ -821,7 +821,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r14",
@@ -831,7 +831,7 @@
       "name": "Spanish Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "madring",
         "name": "Madring",
         "city": "Madrid",
         "country": "Spain",
@@ -884,7 +884,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r15",
@@ -894,7 +894,7 @@
       "name": "Azerbaijan Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "baku",
         "name": "Baku City Circuit",
         "city": "Baku",
         "country": "Azerbaijan",
@@ -947,7 +947,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r16",
@@ -957,9 +957,9 @@
       "name": "Bahrain Grand Prix in Malaysia",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "sepang",
         "name": "Sepang International Circuit",
-        "city": "Kuala Lumpur",
+        "city": "Sepang",
         "country": "Malaysia",
         "timezone": "Asia/Kuala_Lumpur"
       },
@@ -1010,7 +1010,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r17",
@@ -1020,9 +1020,9 @@
       "name": "Singapore Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "marina_bay",
         "name": "Marina Bay Street Circuit",
-        "city": "Marina Bay",
+        "city": "Singapore",
         "country": "Singapore",
         "timezone": "Asia/Singapore"
       },
@@ -1073,7 +1073,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r18",
@@ -1083,7 +1083,7 @@
       "name": "United States Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "cota",
         "name": "Circuit of the Americas",
         "city": "Austin",
         "country": "USA",
@@ -1136,7 +1136,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r19",
@@ -1146,7 +1146,7 @@
       "name": "Mexico City Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "hermanos_rodriguez",
         "name": "Autódromo Hermanos Rodríguez",
         "city": "Mexico City",
         "country": "Mexico",
@@ -1199,7 +1199,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r20",
@@ -1209,7 +1209,7 @@
       "name": "Brazilian Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "interlagos",
         "name": "Autódromo José Carlos Pace",
         "city": "São Paulo",
         "country": "Brazil",
@@ -1262,7 +1262,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r21",
@@ -1272,8 +1272,8 @@
       "name": "Las Vegas Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
-        "name": "Las Vegas Strip Street Circuit",
+        "id": "las_vegas",
+        "name": "Las Vegas Strip Circuit",
         "city": "Las Vegas",
         "country": "USA",
         "timezone": "America/Los_Angeles"
@@ -1325,7 +1325,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r22",
@@ -1335,7 +1335,7 @@
       "name": "Qatar Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "lusail",
         "name": "Lusail International Circuit",
         "city": "Lusail",
         "country": "Qatar",
@@ -1388,7 +1388,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     },
     {
       "id": "f1-2026-r23",
@@ -1398,7 +1398,7 @@
       "name": "Abu Dhabi Grand Prix",
       "tags": [],
       "circuit": {
-        "id": null,
+        "id": "yas_marina",
         "name": "Yas Marina Circuit",
         "city": "Abu Dhabi",
         "country": "UAE",
@@ -1451,7 +1451,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T20:15:22.871667Z"
+      "updatedAt": "2026-12-02T22:09:07.418814Z"
     }
   ]
 }
