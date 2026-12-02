@@ -1,0 +1,8 @@
+# Crown jewel races outside the followed series. Dates only until race times are published.
+# Bathurst 12 Hour: 11-14 Feb 2027, race on Sunday 14 Feb (bathurst12hour.com.au).
+# Nürburgring 24 Hours: 27-30 May 2027 (ADAC Nordrhein, 2027 calendar).
+series: specials
+season: 2027
+events:
+  - {round: 1, name: Bathurst 12 Hour,      circuit: mount_panorama, dates: [2027-02-11, 2027-02-14]}
+  - {round: 2, name: Nürburgring 24 Hours,  circuit: nordschleife,   dates: [2027-05-27, 2027-05-30]}

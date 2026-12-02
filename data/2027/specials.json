@@ -1,0 +1,62 @@
+{
+  "seriesId": "specials",
+  "season": 2027,
+  "source": "manual sources/specials/2027.yaml",
+  "generatedAt": "2026-12-02T23:23:53.022030Z",
+  "events": [
+    {
+      "id": "specials-2027-r01",
+      "seriesId": "specials",
+      "season": 2027,
+      "round": 1,
+      "name": "Bathurst 12 Hour",
+      "tags": [],
+      "circuit": {
+        "id": "mount_panorama",
+        "name": "Mount Panorama Circuit",
+        "city": "Bathurst",
+        "country": "Australia",
+        "timezone": "Australia/Sydney"
+      },
+      "sessions": [
+        {
+          "id": "specials-2027-r01-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-02-11T00:00:00Z",
+          "endUtc": "2027-02-14T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:23:53.009998Z"
+    },
+    {
+      "id": "specials-2027-r02",
+      "seriesId": "specials",
+      "season": 2027,
+      "round": 2,
+      "name": "Nürburgring 24 Hours",
+      "tags": [],
+      "circuit": {
+        "id": "nordschleife",
+        "name": "Nürburgring Nordschleife",
+        "city": "Nürburg",
+        "country": "Germany",
+        "timezone": "Europe/Berlin"
+      },
+      "sessions": [
+        {
+          "id": "specials-2027-r02-weekend",
+          "type": "other",
+          "name": "Race weekend",
+          "startUtc": "2027-05-27T00:00:00Z",
+          "endUtc": "2027-05-30T00:00:00Z",
+          "timeConfirmed": false,
+          "status": "scheduled"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:23:53.009998Z"
+    }
+  ]
+}
