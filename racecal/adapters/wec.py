@@ -4,7 +4,7 @@ Each race page has a schema.org SportsEvent (JSON-LD) with one subEvent per sess
 Quirks:
 - Clock times are track-local, but every offset is Paris time (+01:00/+02:00), even
   in Japan or Brazil. So the offset is dropped and the circuit's time zone applied.
-- Unpublished times are placeholders: midnight, or several sessions at the same minute.
+- Unpublished times are placeholders: midnight, or several sessions at the exact same minute.
 - Race length is only in the event name ("6 Hours of ...").
 """
 
@@ -128,11 +128,14 @@ def transform(pages: dict[str, dict | None], season: int, ctx: Context) -> list[
     for rnd, (_, slug, ev, circuit) in enumerate(sorted(parsed), start=1):
         tz = ZoneInfo(circuit.timezone)
         name = _display_name(ev["name"])
-        clocks = [_clock(s["startDate"]) for s in ev["subEvent"]]
+        stamps = [s["startDate"] for s in ev["subEvent"]]
+        # Two sessions at the exact same minute means placeholder times; every session
+        # at that clock time is then unconfirmed (that catches a lone race at 12:00 too).
+        placeholder = {"00:00"} | {_clock(s) for s in stamps if stamps.count(s) > 1}
         confirmed, tbc_days = [], []
-        for sub, clock in zip(ev["subEvent"], clocks):
+        for sub in ev["subEvent"]:
             label, cls = _label(sub["name"])
-            if clock == "00:00" or clocks.count(clock) > 1:
+            if _clock(sub["startDate"]) in placeholder:
                 tbc_days.append(date.fromisoformat(sub["startDate"][:10]))
                 continue
             spec = next((l for l in LABELS if label.startswith(l[0])), None)

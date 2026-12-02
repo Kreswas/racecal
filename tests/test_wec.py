@@ -99,3 +99,12 @@ def test_load_end_to_end(ctx, monkeypatch):
     ctx._client = httpx.Client(transport=httpx.MockTransport(handler))
     result = pipeline.run("wec", 2026, ctx)
     assert result.source.startswith("fiawec.com") and len(result.events) == 1
+
+
+def test_same_clock_on_different_days_is_real(ctx):
+    monza = {"6-hours-of-monza-2026": {"name": "WEC 6 Hours of Monza 2026", "location": {"name": "Monza"}, "subEvent": [
+        {"name": "Free Practice 1 - 6 Hours of Monza", "startDate": "2026-11-06T10:30:00+01:00"},
+        {"name": "Free Practice 3 - 6 Hours of Monza", "startDate": "2026-11-07T10:30:00+01:00"},
+        {"name": "Race - 6 Hours of Monza", "startDate": "2026-11-08T11:00:00+01:00"}]}}
+    e = wec.transform(monza, 2026, ctx)[0]
+    assert len(e.sessions) == 3 and all(s.timeConfirmed for s in e.sessions)
