@@ -38,3 +38,7 @@ class CircuitRegistry:
 
     def find(self, key: str) -> Circuit | None:
         return self._by_key.get(key)
+
+    def find_by_name(self, name: str) -> Circuit | None:
+        wanted = name.casefold().strip()
+        return next((c for c in self._by_key.values() if c.name.casefold() == wanted), None)

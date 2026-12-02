@@ -3,6 +3,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from racecal import ics, store
+from racecal.circuits import CircuitRegistry
 from racecal.adapters import f1
 from racecal.models import Series, SessionType
 
@@ -71,3 +72,16 @@ def test_unchanged_run_leaves_file_untouched_and_removals_count(tmp_path):
     assert path.read_bytes() == before
     _, changed = store.write_season(tmp_path, "f1", 2027, "test", events()[:2])
     assert changed == 1
+
+
+def test_circuits_come_from_registry():
+    reg = CircuitRegistry.load(Path(__file__).parent.parent / "sources" / "circuits.yaml")
+    warnings = []
+    payload = json.loads(json.dumps(FIXTURE))
+    payload["MRData"]["RaceTable"]["Races"][2]["Circuit"]["circuitId"] = "not_a_real_id"
+    payload["MRData"]["RaceTable"]["Races"][2]["Circuit"]["circuitName"] = "Somewhere Raceway"
+    ev = f1.transform(payload, now=NOW, circuits=reg, warn=warnings.append)
+    assert ev[0].circuit.id == "albert_park" and ev[0].circuit.name == "Albert Park Circuit"
+    assert ev[1].circuit.id == "red_bull_ring"
+    assert ev[2].circuit.id is None and ev[2].circuit.timezone == "Asia/Singapore"
+    assert len(warnings) == 1 and "not_a_real_id" in warnings[0]

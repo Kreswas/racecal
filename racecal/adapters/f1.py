@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
-from typing import Any
+from typing import Any, Callable
 
 from timezonefinder import TimezoneFinder
 
 from racecal.adapters.base import Context, Result
+from racecal.circuits import CircuitRegistry
 from racecal.models import Circuit, Event, Session, SessionType, session_id
 
 SERIES_ID = "f1"
@@ -31,7 +32,7 @@ _tf = TimezoneFinder()
 def load(series_id: str, season: int, ctx: Context) -> Result | None:
     r = ctx.client.get(f"{BASE_URL}/{season}.json", params={"limit": 100})
     r.raise_for_status()
-    events = transform(r.json(), now=ctx.now)
+    events = transform(r.json(), now=ctx.now, circuits=ctx.circuits, warn=ctx.warn)
     return Result(events, f"Jolpica {BASE_URL}/{season}") if events else None
 
 
@@ -43,13 +44,19 @@ def _parse_dt(block: dict[str, str]) -> tuple[datetime, bool]:
     return datetime.fromisoformat(f"{date}T{time.replace('Z', '+00:00')}").astimezone(timezone.utc), True
 
 
-def _circuit(raw: dict[str, Any]) -> Circuit:
+def _circuit(raw: dict[str, Any], circuits: CircuitRegistry | None, warn: Callable[[str], None]) -> Circuit:
+    if circuits is not None:
+        found = circuits.find(raw.get("circuitId", "")) or circuits.find_by_name(raw["circuitName"])
+        if found:
+            return found
+        warn(f"Jolpica circuit '{raw.get('circuitId')}' not in circuits.yaml; time zone guessed from coordinates")
     loc = raw["Location"]
     tz = _tf.timezone_at(lat=float(loc["lat"]), lng=float(loc["long"])) or "UTC"
     return Circuit(name=raw["circuitName"], city=loc.get("locality"), country=loc["country"], timezone=tz)
 
 
-def transform(payload: dict[str, Any], now: datetime | None = None) -> list[Event]:
+def transform(payload: dict[str, Any], now: datetime | None = None,
+              circuits: CircuitRegistry | None = None, warn: Callable[[str], None] = lambda _: None) -> list[Event]:
     now = now or datetime.now(timezone.utc)
     races = payload["MRData"]["RaceTable"]["Races"]
     events: list[Event] = []
@@ -80,7 +87,7 @@ def transform(payload: dict[str, Any], now: datetime | None = None) -> list[Even
             id=f"{SERIES_ID}-{season}-r{rnd:02d}",
             seriesId=SERIES_ID, season=season, round=rnd,
             name=race["raceName"],
-            circuit=_circuit(race["Circuit"]),
+            circuit=_circuit(race["Circuit"], circuits, warn),
             sessions=sessions,
             updatedAt=now,
         ))

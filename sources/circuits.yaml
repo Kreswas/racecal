@@ -33,7 +33,7 @@
   city: Austin
   country: USA
   timezone: America/Chicago
-  aliases: [united-states, usa, austin]
+  aliases: [united-states, usa, austin, americas]
 
 - id: daytona
   name: Daytona International Speedway
@@ -47,14 +47,14 @@
   city: Montréal
   country: Canada
   timezone: America/Toronto
-  aliases: [montreal, canadian]
+  aliases: [montreal, canadian, villeneuve]
 
 - id: hermanos_rodriguez
   name: Autódromo Hermanos Rodríguez
   city: Mexico City
   country: Mexico
   timezone: America/Mexico_City
-  aliases: [mexico, mexican, mexico-city]
+  aliases: [mexico, mexican, mexico-city, rodriguez]
 
 - id: hungaroring
   name: Hungaroring
@@ -96,7 +96,7 @@
   city: Las Vegas
   country: USA
   timezone: America/Los_Angeles
-  aliases: [las-vegas]
+  aliases: [las-vegas, vegas]
 
 - id: le_mans
   name: Circuit de la Sarthe
@@ -110,7 +110,7 @@
   city: Lusail
   country: Qatar
   timezone: Asia/Qatar
-  aliases: [qatar]
+  aliases: [qatar, losail]
 
 - id: madring
   name: Madring
@@ -175,6 +175,13 @@
   timezone: Europe/Vienna
   aliases: [austrian]
 
+- id: sepang
+  name: Sepang International Circuit
+  city: Sepang
+  country: Malaysia
+  timezone: Asia/Kuala_Lumpur
+  aliases: [malaysian]
+
 - id: shanghai
   name: Shanghai International Circuit
   city: Shanghai
@@ -209,3 +216,10 @@
   country: UAE
   timezone: Asia/Dubai
   aliases: [abu-dhabi]
+
+- id: zandvoort
+  name: Circuit Zandvoort
+  city: Zandvoort
+  country: Netherlands
+  timezone: Europe/Amsterdam
+  aliases: [dutch]
