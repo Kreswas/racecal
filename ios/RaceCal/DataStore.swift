@@ -20,12 +20,12 @@ final class DataStore {
 
     private static let decoder: JSONDecoder = {
         let d = JSONDecoder()
-        let plain = ISO8601DateFormatter()
-        let fractional = ISO8601DateFormatter()
-        fractional.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        // FormatStyle is Sendable, ISO8601DateFormatter isn't (Swift 6 complains)
+        let plain = Date.ISO8601FormatStyle()
+        let fractional = Date.ISO8601FormatStyle(includingFractionalSeconds: true)
         d.dateDecodingStrategy = .custom { decoder in
             let text = try decoder.singleValueContainer().decode(String.self)
-            if let date = plain.date(from: text) ?? fractional.date(from: text) { return date }
+            if let date = (try? plain.parse(text)) ?? (try? fractional.parse(text)) { return date }
             throw DecodingError.dataCorrupted(.init(codingPath: decoder.codingPath, debugDescription: "Bad date \(text)"))
         }
         return d
