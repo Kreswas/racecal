@@ -9,9 +9,11 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import os
 import shutil
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 from racecal import ics, pipeline, store
@@ -86,10 +88,14 @@ def _copy_data(seasons: list[int]) -> None:
     dest = OUT_DIR / "data"
     dest.mkdir(parents=True, exist_ok=True)
     shutil.copy2(DATA_DIR / "series.json", dest / "series.json")
+    files: dict[str, list[str]] = {}
     for season in seasons:
         src = DATA_DIR / str(season)
         if src.is_dir():
             shutil.copytree(src, dest / str(season), dirs_exist_ok=True)
+            files[str(season)] = sorted(f.stem for f in src.glob("*.json"))
+    index = {"seasons": seasons, "files": files, "generatedAt": datetime.now(timezone.utc).isoformat()}
+    (dest / "index.json").write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
 
 
 def _write_index(feeds: list[tuple[str, str]]) -> None:

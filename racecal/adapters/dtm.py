@@ -1,10 +1,7 @@
-"""DTM from the JSON API behind dtm.com.
+"""DTM, via the JSON api the website itself uses.
 
-  api.dtm.com/data?query=events&lang=en            all events, every year and series
-  api.dtm.com/data?query=eventDetails&slug=<slug>   one event incl. timetable
-
-Timetable rows have start and end in UTC; DTM's own rows have raceSeries "DTM",
-support series are in the same list. Event start/end are local midnight in UTC.
+query=events        -> every event, all years/series
+query=eventDetails  -> timetable (UTC start+end). Support series are mixed in, DTM rows have raceSeries "DTM".
 """
 
 from __future__ import annotations
@@ -23,7 +20,7 @@ API = "https://api.dtm.com/data"
 
 SESSION_TYPES = [
     ("practice", SessionType.practice),
-    ("quali", SessionType.qualifying),       # also matches the source's "Qualiyfing" typo
+    ("quali", SessionType.qualifying),  # not "qualifying", see Sachsenring
     ("warm", SessionType.warmup),
     ("race", SessionType.race),
 ]
@@ -83,7 +80,8 @@ def transform(listing: list[dict], details: dict[str, dict], season: int, ctx: C
         for row in details.get(ev["slug"], {}).get("timetable") or []:
             if not _is_dtm(row) or not row.get("start"):
                 continue
-            label = re.sub(r"^quali\w*", "Qualifying", (row.get("label") or "").strip(), flags=re.I)  # "Qualiyfing 2"
+            # they really wrote "Qualiyfing 2" once
+            label = re.sub(r"^quali\w*", "Qualifying", (row.get("label") or "").strip(), flags=re.I)
             stype = next((t for key, t in SESSION_TYPES if key in label.lower()), None)
             if stype is None:
                 ctx.warn(f"dtm: unknown session '{label}' at {ev['name']}, skipped")

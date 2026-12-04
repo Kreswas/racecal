@@ -1,11 +1,7 @@
-"""NASCAR Cup Series from the public feed behind nascar.com's schedule page.
+"""NASCAR Cup, from the feed nascar.com's schedule page loads (series 1 = Cup).
 
-  cf.nascar.com/cacher/<year>/1/race_list_basic.json   (series 1 = Cup)
-
-One request per season. Each race has a "schedule" list with run_type
-1 practice, 2 qualifying, 3 race, 0 anything else (garage hours, meetings).
-Only start times are given; finished races carry total_race_time.
-Exhibitions (Clash, Duels, All-Star) have race_type_id 2 and are left out.
+run_type: 1 practice, 2 quali, 3 race, 0 = garage hours/meetings/etc.
+race_type_id 2 = exhibition (Clash, Duels, All-Star), skipped.
 """
 
 from __future__ import annotations
@@ -42,7 +38,7 @@ def race_length(race: dict[str, Any]) -> timedelta:
     if m:
         return timedelta(hours=int(m[1]), minutes=int(m[2]), seconds=int(m[3]))
     miles = float(race.get("scheduled_distance") or 0)
-    minutes = max(150, round(miles / AVERAGE_MPH * 60 / 15) * 15)   # estimate, at least 2h30
+    minutes = max(150, round(miles / AVERAGE_MPH * 60 / 15) * 15)  # rough guess, min 2.5h
     return timedelta(minutes=minutes)
 
 

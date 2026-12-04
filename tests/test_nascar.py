@@ -59,23 +59,23 @@ def ctx():
 
 
 def test_2026_points_races_only(ctx):
-    d500, sonoma = pipeline.run("nascar-cup", 2026, ctx).events      # Clash (exhibition) left out
+    d500, sonoma = pipeline.run("nascar-cup", 2026, ctx).events  # Clash (exhibition) left out
     assert (d500.round, d500.circuit.id, d500.is_special) == (1, "daytona", True)
     assert [s.name for s in d500.sessions] == ["Practice 1", "Qualifying (Impound)", "Practice 2", "Race"]
     race = d500.sessions[-1]
     assert race.id == "nascar-cup-2026-r01-race" and race.startUtc == datetime(2026, 2, 15, 18, 30, tzinfo=timezone.utc)
-    assert race.endUtc - race.startUtc == timedelta(hours=3, minutes=23, seconds=56)   # actual race time
+    assert race.endUtc - race.startUtc == timedelta(hours=3, minutes=23, seconds=56)  # actual race time
     assert sonoma.round == 2 and sonoma.circuit.id == "sonoma" and not sonoma.is_special
 
 
 def test_estimated_length_for_future_races():
     assert nascar.race_length({"scheduled_distance": 600}) == timedelta(hours=4, minutes=30)
-    assert nascar.race_length({"scheduled_distance": 218.9}) == timedelta(hours=2, minutes=30)   # minimum
+    assert nascar.race_length({"scheduled_distance": 218.9}) == timedelta(hours=2, minutes=30)  # minimum
 
 
 def test_2027_without_schedule(ctx):
     tal, clt = pipeline.run("nascar-cup", 2027, ctx).events
-    assert tal.name == "NASCAR Cup Series Race at Talladega"        # source typo fixed
+    assert tal.name == "NASCAR Cup Series Race at Talladega"  # source typo fixed
     assert [s.name for s in clt.sessions] == ["Race"] and not clt.sessions[0].timeConfirmed
     assert clt.sessions[0].startUtc.date().isoformat() == "2027-05-30"
 

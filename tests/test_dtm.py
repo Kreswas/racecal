@@ -39,7 +39,7 @@ DETAILS = {
         row("2026-04-24T10:15:00+00:00", "2026-04-24T10:35:00+00:00", "Free practice 2"),
         row("2026-04-25T07:40:00+00:00", "2026-04-25T08:00:00+00:00", "Qualifying 1"),
         row("2026-04-25T11:30:00+00:00", "2026-04-25T12:30:00+00:00", "Race 1"),
-        row("2026-04-26T07:30:00+00:00", "2026-04-26T07:50:00+00:00", "Qualiyfing 2"),   # real typo seen at Sachsenring
+        row("2026-04-26T07:30:00+00:00", "2026-04-26T07:50:00+00:00", "Qualiyfing 2"),  # sic, Sachsenring 2026
         row("2026-04-26T11:30:00+00:00", "2026-04-26T12:30:00+00:00", "Race 2")],
     "norisring-2026": [
         row("2026-07-04T07:35:00+00:00", "2026-07-04T07:55:00+00:00", "Qualifying 1 Group A"),
@@ -77,7 +77,7 @@ def test_2026(ctx):
     rbr, nori = pipeline.run("dtm", 2026, ctx).events
     assert (rbr.round, rbr.circuit.id, nori.round, nori.circuit.id) == (1, "red_bull_ring", 4, "norisring")
     assert [s.name for s in rbr.sessions] == ["Free practice 1", "Free practice 2", "Qualifying 1", "Race 1",
-                                              "Qualifying 2", "Race 2"]      # GT4 row filtered out, typo fixed
+                                              "Qualifying 2", "Race 2"]  # no GT4, typo fixed
     fp1 = rbr.sessions[0]
     assert fp1.startUtc == utc(2026, 4, 24, 8, 25) and fp1.endUtc == utc(2026, 4, 24, 9, 0)
     race2 = rbr.sessions[-1]
@@ -89,5 +89,5 @@ def test_2027_weekend_dates_are_local(ctx):
     (rbr,) = pipeline.run("dtm", 2027, ctx).events
     weekend = rbr.sessions[0]
     assert weekend.name == "Race weekend" and not weekend.timeConfirmed
-    # 2027-04-22T22:01Z is already 23 April in Austria
+    # 22:01Z on the 22nd is already the 23rd in Austria
     assert (weekend.startUtc.date().isoformat(), weekend.endUtc.date().isoformat()) == ("2027-04-23", "2027-04-25")

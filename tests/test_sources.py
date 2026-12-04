@@ -221,3 +221,5 @@ def test_index_lists_each_feed_once(tmp_path, monkeypatch):
     html = (tmp_path / "public" / "index.html").read_text(encoding="utf-8")
     feeds = re.findall(r'data-feed="([^"]+)"', html)
     assert feeds == ["ics/f2.ics", "ics/indycar.ics", "ics/specials.ics"]
+    index = json.loads((tmp_path / "public" / "data" / "index.json").read_text(encoding="utf-8"))
+    assert index["seasons"] == [2027] and index["files"]["2027"] == ["f2", "indycar"]

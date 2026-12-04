@@ -4,3 +4,10 @@ __pycache__/
 *.egg-info/
 public/
 scratch/
+
+# iOS
+ios/*.xcodeproj/
+ios/build/
+xcuserdata/
+.DS_Store
+ios/RaceCal/Info.plist

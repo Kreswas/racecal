@@ -1,6 +1,5 @@
-# Dates only, from supercars.com/calendar (read 3 Dec 2026). Session times on supercars.com
-# are only loaded by its own scripts, so this file is maintained by hand. The Mallala round
-# is Super2 only and not included. Sydney venue assumed to be Sydney Motorsport Park.
+# by hand, from supercars.com/calendar (3 Dec 2026). Mallala is Super2 only, left out.
+# Sydney round: assuming SMP.
 series: supercars
 season: 2027
 events:

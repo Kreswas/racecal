@@ -1,11 +1,8 @@
-"""WEC from fiawec.com.
+"""WEC (fiawec.com). Race pages have schema.org JSON-LD, one subEvent per session.
 
-Each race page has a schema.org SportsEvent (JSON-LD) with one subEvent per session.
-Quirks:
-- Clock times are track-local, but every offset is Paris time (+01:00/+02:00), even
-  in Japan or Brazil. So the offset is dropped and the circuit's time zone applied.
-- Unpublished times are placeholders: midnight, or several sessions at the exact same minute.
-- Race length is only in the event name ("6 Hours of ...").
+Watch out: every timestamp carries a Paris offset, even at Fuji or Interlagos, but the
+clock time is track-local. So drop the offset and use the circuit's zone instead.
+Unpublished sessions are placeholders (00:00, or several at the same minute).
 """
 
 from __future__ import annotations
@@ -29,7 +26,7 @@ _LD_RE = re.compile(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script
 _HOURS_RE = re.compile(r"(\d+)\s*Hours?", re.I)
 NAMED_DURATIONS = {"1812km": timedelta(hours=10), "Lone Star Le Mans": timedelta(hours=6)}
 
-# label prefix -> (type, suffix, default duration)
+# prefix, type, id suffix, guessed length
 LABELS: list[tuple[str, SessionType, str, timedelta]] = [
     ("Free Practice", SessionType.practice, "fp", timedelta(minutes=90)),
     ("Qualifying", SessionType.qualifying, "quali", timedelta(minutes=20)),
@@ -58,7 +55,7 @@ def load(series_id: str, season: int, ctx: Context) -> Result | None:
 
 
 def season_slugs(html: str, season: int) -> list[str]:
-    """The season page also links next year's races, so filter by the year suffix."""
+    # season page also lists next year's races
     seen = dict.fromkeys(_SLUG_RE.findall(html))
     return [s for s in seen if s.endswith(f"-{season}") and not any(w in s for w in SKIP_SLUG_WORDS)]
 
@@ -84,7 +81,7 @@ def _clock(iso: str) -> str:
 
 
 def _label(name: str) -> tuple[str, str | None]:
-    """'Hyperpole 1 - LMP2 & LMGT3 - 24 Hours of Le Mans' -> ('Hyperpole 1', 'LMP2 & LMGT3')"""
+    # "Hyperpole 1 - LMP2 & LMGT3 - 24 Hours of Le Mans" -> ("Hyperpole 1", "LMP2 & LMGT3")
     parts = [p.strip() for p in name.split(" - ")]
     return parts[0], (parts[1] if len(parts) > 2 else None)
 
@@ -129,8 +126,7 @@ def transform(pages: dict[str, dict | None], season: int, ctx: Context) -> list[
         tz = ZoneInfo(circuit.timezone)
         name = _display_name(ev["name"])
         stamps = [s["startDate"] for s in ev["subEvent"]]
-        # Two sessions at the exact same minute means placeholder times; every session
-        # at that clock time is then unconfirmed (that catches a lone race at 12:00 too).
+        # same minute twice = placeholder. Anything at that clock time is TBC (also catches the lone 12:00 race)
         placeholder = {"00:00"} | {_clock(s) for s in stamps if stamps.count(s) > 1}
         confirmed, tbc_days = [], []
         for sub in ev["subEvent"]:

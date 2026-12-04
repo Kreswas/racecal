@@ -1,6 +1,5 @@
-# From imsa.com/2027/schedule (read 2 Dec 2026). imsa.com blocks automated access, so this
-# file is maintained by hand. Times are local (Eastern for Daytona). Session lengths except
-# the race are estimates.
+# by hand, imsa.com blocks scripts. From their 2027 schedule page, 2 Dec 2026.
+# Local times. Practice/quali lengths are guesses.
 series: imsa
 season: 2027
 events:

@@ -52,7 +52,7 @@ def test_le_mans(ctx):
 def test_offset_is_ignored_and_track_time_used(ctx):
     fuji = wec.transform(season(2026), 2026, ctx)[1]
     race = next(s for s in fuji.sessions if s.type == SessionType.race)
-    assert race.startUtc == utc(2026, 9, 27, 2, 0)   # 11:00 in Japan, not 11:00 Paris
+    assert race.startUtc == utc(2026, 9, 27, 2, 0)  # 11:00 in Japan, not 11:00 Paris
 
 
 def test_class_split_practice(ctx):
@@ -68,14 +68,14 @@ def test_placeholders_2027(ctx):
     assert qatar.name == "Qatar 1812km"
     q_race = next(s for s in qatar.sessions if s.type == SessionType.race)
     assert q_race.endUtc - q_race.startUtc == timedelta(hours=10)
-    assert q_race.startUtc == utc(2027, 3, 27, 10, 0)          # 13:00 in Qatar (UTC+3)
+    assert q_race.startUtc == utc(2027, 3, 27, 10, 0)  # 13:00 in Qatar (UTC+3)
 
     assert [s.name for s in imola.sessions] == ["Practice & qualifying", "Race"]
     block = imola.sessions[0]
     assert not block.timeConfirmed and block.startUtc.date().isoformat() == "2027-04-09"
     assert block.endUtc.date().isoformat() == "2027-04-10"
 
-    assert [s.name for s in fuji.sessions] == ["Race weekend"]   # 12:00 everywhere = placeholder
+    assert [s.name for s in fuji.sessions] == ["Race weekend"]  # 12:00 everywhere = placeholder
     assert fuji.sessions[0].endUtc.date().isoformat() == "2027-09-26"
 
 

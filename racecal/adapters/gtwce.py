@@ -1,9 +1,7 @@
-"""GT World Challenge Europe from gt-world-challenge-europe.com (SRO).
+"""GT World Challenge Europe (SRO site).
 
-/calendar?filter_season_id=<yy> lists the rounds ("Round N"; test days have none).
-Each /event/<id>/<slug> page has one table.timetable__table per day, captioned
-"Thursday, 25 June", with columns Session | Local Time | GMT. GMT is used directly.
-Timetables appear a few weeks before a round; until then the weekend dates are used.
+/calendar?filter_season_id=27 -> rounds, /event/<id>/<slug> -> one timetable table per day
+(Session | Local | GMT). We just take the GMT column.
 """
 
 from __future__ import annotations
@@ -22,7 +20,7 @@ SERIES_ID = "gtwce"
 BASE_URL = "https://www.gt-world-challenge-europe.com"
 
 SKIP = ("test", "parade", "pit walk", "autograph", "grid walk", "pre-qualifying")
-_IN_RACE_MARKER = re.compile(r"\bafter\b", re.I)   # "Main Race after 1h 30": a point during the race
+_IN_RACE_MARKER = re.compile(r"\bafter\b", re.I)  # "Main Race after 1h 30" isn't a session
 SESSION_TYPES = [
     ("practice", SessionType.practice, timedelta(minutes=60)),
     ("qualifying", SessionType.qualifying, timedelta(minutes=20)),
@@ -32,7 +30,7 @@ SESSION_TYPES = [
 ]
 SPRINT_RACE = timedelta(hours=1)
 ENDURANCE_RACE = timedelta(hours=3)
-NAMED_RACE = {"24 hours": timedelta(hours=24), "paul ricard": timedelta(hours=6)}  # Paul Ricard: 1000 km
+NAMED_RACE = {"24 hours": timedelta(hours=24), "paul ricard": timedelta(hours=6)}  # ricard = 1000km
 SPECIAL_WORDS = ("24 hours of spa",)
 
 _MONTHS = {m: i for i, m in enumerate(
@@ -50,7 +48,7 @@ class Card:
     cup: str
     first: date
     last: date
-    rows: list[tuple[date, str, str]] = field(default_factory=list)   # (day, session, "HH:MM" GMT)
+    rows: list[tuple[date, str, str]] = field(default_factory=list)  # (day, session, GMT "HH:MM")
 
 
 def load(series_id: str, season: int, ctx: Context) -> Result | None:
@@ -80,12 +78,12 @@ def _card_date(box) -> date | None:
 
 
 def parse_calendar(html: str, season: int) -> list[Card]:
-    """Cards are read starting from each heading, not from the <li>: some cards on the site
-    are missing their closing tags, which makes a parser nest the next card inside them."""
+    # Go by headings, not <li>. Some cards (2026 test days) never close their tags,
+    # so the parser nests the next card inside and the test day "gets" Round 1.
     soup = BeautifulSoup(html, "html.parser")
     title = soup.title.get_text() if soup.title else ""
     if str(season) not in title:
-        return []          # the site falls back to the current season for unknown ones
+        return []  # unknown season -> site quietly shows the current one
     cards = []
     for header in soup.select(".calendar__race-header"):
         details = header.find_parent(class_="calendar__details") or header.parent
@@ -118,7 +116,7 @@ def parse_timetable(html: str, first: date) -> list[tuple[date, str, str]]:
 
 
 def _caption_date(text: str, first: date) -> date | None:
-    """'Thursday, 25 June' -> date, year taken from the weekend's first day."""
+    # "Thursday, 25 June" has no year, borrow it from the weekend
     m = re.search(r"(\d{1,2})\s+([A-Za-z]+)", text)
     if not m or m[2][:3].lower() not in _MONTHS:
         return None

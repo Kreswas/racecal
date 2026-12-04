@@ -22,7 +22,7 @@ def card(path, name, texts, start, end, broken=False):
             f'<div class="calendar__date-start">{s}</div><div class="calendar__date-end">{e}</div></div>'
             f'<div class="calendar__details"><h3 class="calendar__race-header">{name}</h3>{t}</div></div>'
             f'<div class="calendar__footer"><ul><li class="calendar__footer-list-item"><a href="{path}">Event Info</a></li></ul>')
-    return head if broken else head + "</div></li>"   # the real 2026 test-day card lacks its closing tags
+    return head if broken else head + "</div></li>"  # like the real 2026 test-day card
 
 
 def calendar(year, cards):
@@ -108,7 +108,7 @@ def test_2026(ctx):
 
     assert [s.name for s in brands.sessions][-2:] == ["Race 1", "Race 2"]
     assert all(r.endUtc - r.startUtc == timedelta(hours=1) for r in brands.sessions if r.type == SessionType.race)
-    assert brands.sessions[-1].startUtc == utc(2026, 5, 3, 14, 45)      # GMT column, UK summer time
+    assert brands.sessions[-1].startUtc == utc(2026, 5, 3, 14, 45)  # GMT column, UK summer time
     assert "Pit Walk" not in [s.name for s in brands.sessions]
 
     assert spa.is_special and spa.circuit.id == "spa" and spa.round == 4
