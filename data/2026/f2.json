@@ -2,7 +2,7 @@
   "seriesId": "f2",
   "season": 2026,
   "source": "f1calendar https://raw.githubusercontent.com/sportstimes/f1/main/_db/f2/2026.json",
-  "generatedAt": "2026-12-02T21:37:20.391936Z",
+  "generatedAt": "2026-12-06T07:40:11.197190Z",
   "events": [
     {
       "id": "f2-2026-r01",
@@ -671,8 +671,8 @@
           "id": "f2-2026-r13-fp",
           "type": "practice",
           "name": "Practice",
-          "startUtc": "2026-11-27T09:00:00Z",
-          "endUtc": "2026-11-27T09:45:00Z",
+          "startUtc": "2026-11-27T08:00:00Z",
+          "endUtc": "2026-11-27T08:45:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -680,8 +680,8 @@
           "id": "f2-2026-r13-quali",
           "type": "qualifying",
           "name": "Qualifying",
-          "startUtc": "2026-11-27T13:00:00Z",
-          "endUtc": "2026-11-27T13:30:00Z",
+          "startUtc": "2026-11-27T12:00:00Z",
+          "endUtc": "2026-11-27T12:30:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -689,8 +689,8 @@
           "id": "f2-2026-r13-sprint",
           "type": "sprint",
           "name": "Sprint Race",
-          "startUtc": "2026-11-28T10:00:00Z",
-          "endUtc": "2026-11-28T10:45:00Z",
+          "startUtc": "2026-11-28T13:15:00Z",
+          "endUtc": "2026-11-28T14:00:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -704,7 +704,7 @@
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T21:37:19.941140Z"
+      "updatedAt": "2026-12-06T07:40:10.546342Z"
     },
     {
       "id": "f2-2026-r14",
@@ -725,8 +725,8 @@
           "id": "f2-2026-r14-fp",
           "type": "practice",
           "name": "Practice",
-          "startUtc": "2026-12-04T07:55:00Z",
-          "endUtc": "2026-12-04T08:40:00Z",
+          "startUtc": "2026-12-04T07:05:00Z",
+          "endUtc": "2026-12-04T07:50:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -734,8 +734,8 @@
           "id": "f2-2026-r14-quali",
           "type": "qualifying",
           "name": "Qualifying",
-          "startUtc": "2026-12-04T11:55:00Z",
-          "endUtc": "2026-12-04T12:25:00Z",
+          "startUtc": "2026-12-04T11:00:00Z",
+          "endUtc": "2026-12-04T11:30:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -743,8 +743,8 @@
           "id": "f2-2026-r14-sprint",
           "type": "sprint",
           "name": "Sprint Race",
-          "startUtc": "2026-12-05T06:35:00Z",
-          "endUtc": "2026-12-05T07:20:00Z",
+          "startUtc": "2026-12-05T12:15:00Z",
+          "endUtc": "2026-12-05T13:00:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         },
@@ -752,13 +752,13 @@
           "id": "f2-2026-r14-feature",
           "type": "race",
           "name": "Feature Race",
-          "startUtc": "2026-12-06T06:40:00Z",
-          "endUtc": "2026-12-06T07:40:00Z",
+          "startUtc": "2026-12-06T09:15:00Z",
+          "endUtc": "2026-12-06T10:15:00Z",
           "timeConfirmed": true,
           "status": "scheduled"
         }
       ],
-      "updatedAt": "2026-12-02T21:37:19.941140Z"
+      "updatedAt": "2026-12-06T07:40:10.546342Z"
     }
   ]
 }
